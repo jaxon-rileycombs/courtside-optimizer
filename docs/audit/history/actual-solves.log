@@ -1,0 +1,41 @@
+baseline OPTIMAL 438.97613899980036
+shooting_priority OPTIMAL 536.2259999999999
+scouted_defense OPTIMAL 460.5129286051262
+player_unavailable OPTIMAL 427.04672328394236
+individual_cap OPTIMAL 431.2777349582047
+shorter_play_runs OPTIMAL 426.8853077758304
+longer_rest OPTIMAL 442.6347459876661
+three_shooters INFEASIBLE None
+three_shooters_longer_runs OPTIMAL 467.2972948752639
+handler_qualification INFEASIBLE None
+interior_qualification OPTIMAL 438.7553073522367
+high_continuity OPTIMAL 372.8873738408555
+short_horizon OPTIMAL 220.29172883520044
+full_regulation OPTIMAL 1092.177409758541
+lock_next OPTIMAL 438.6479886816361
+sit_next OPTIMAL 438.97613899980036
+fouled_out INFEASIBLE None
+four_available INFEASIBLE None
+six_locks INFEASIBLE None
+conflicting_lock INFEASIBLE None
+insufficient_capacity INFEASIBLE None
+opponent_18134 OPTIMAL 441.3621185398045
+opponent_18135 OPTIMAL 441.609945941989
+opponent_18136 OPTIMAL 441.85598911044383
+opponent_18137 OPTIMAL 439.82933333333335
+opponent_18138 OPTIMAL 439.9143876086518
+opponent_18139 OPTIMAL 440.75953151948863
+opponent_18140 OPTIMAL 440.8941417081969
+opponent_18141 OPTIMAL 441.4383868431061
+opponent_18142 OPTIMAL 438.97613899980036
+opponent_season:uca OPTIMAL 440.6859976686552
+opponent_season:calpoly OPTIMAL 439.9499201609285
+opponent_season:purdue OPTIMAL 440.1703613298316
+Traceback (most recent call last):
+  File "/Users/jax/Documents/Codex/2026-12-07/files-mentioned-by-the-user-projectguidelines/outputs/basketball-optimization/tools/audit_final.py", line 110, in <module>
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--output',type=Path,required=True);a=p.parse_args();audit(a.output)
+                                                                                                                       ^^^^^^^^^^^^^^^
+  File "/Users/jax/Documents/Codex/2026-12-07/files-mentioned-by-the-user-projectguidelines/outputs/basketball-optimization/tools/audit_final.py", line 88, in audit
+    assert failed['result']['status']=='UNSUCCESSFUL' and not public_state(state)['pairs']
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

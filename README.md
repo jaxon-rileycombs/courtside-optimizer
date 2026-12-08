@@ -65,7 +65,7 @@ python cu_experiments.py
 python experiments.py
 ```
 
-The combined suite has **50 passing Python tests** plus **10 frontend reconciliation tests**: exact lineup comparisons, a seven-player/two-stint exhaustive rotation, pre-overhaul objective regressions, independent objective/entry audits, input failures, infeasibility, full regulation accounting, real scenario changes and Streamlit state/error interactions. See [V4 preservation and verification](docs/V4_REPORT.md), [V3 findings](docs/V3_REPORT.md) and [V2 verification evidence](docs/V2_VERIFICATION.md) for executed checks and browser coverage. `v3_results.json` contains 33 new actual scenario bundles; `v2_results.json` contains sixteen reproduced workstation/continuity/manual records; `overhaul_results.json` preserves earlier cases. CU and fictional scripts preserve earlier experiments. Runtime and tied optimal lineups can vary.
+The combined suite has **57 passing Python tests** plus **10 frontend reconciliation tests**: exact lineup comparisons, a seven-player/two-stint exhaustive rotation, pre-overhaul objective regressions, independent objective/entry audits, input failures, infeasibility, full regulation accounting, real scenario changes and Streamlit state/error interactions. See [V4 preservation and verification](docs/V4_REPORT.md), [V3 findings](docs/V3_REPORT.md) and [V2 verification evidence](docs/V2_VERIFICATION.md) for executed checks and browser coverage. `v3_results.json` contains 33 new actual scenario bundles; `v2_results.json` contains sixteen reproduced workstation/continuity/manual records; `overhaul_results.json` preserves earlier cases. CU and fictional scripts preserve earlier experiments. Runtime and tied optimal lineups can vary.
 
 ## Frontend development
 
@@ -99,3 +99,7 @@ Team members should review and understand the model, record a 10–15-minute liv
 The final memo names Jaxon Riley Combs, James McKenzie, and Bashar Alallawi. Its approved five-page layout is `tools/memo-layout.pdf`; regenerate the named PDF and searchable text with `python tools/build_memo.py` after installing `requirements-docs.txt`. The text export is for reference; edit the layout source for prose or equation revisions.
 
 [Final functional and mathematical audit](docs/FINAL_AUDIT.md) documents the live control checks, five corrected defects, 35 saved Gurobi scenarios, refresh evidence and independent-test boundaries. Reproduce it with `python tools/audit_final.py --output final-audit.json`. The pre-audit release remains recoverable at `courtside-v4-pre-audit`.
+
+## Organized experiment history
+
+Strategy now shows the latest coaching-strategy batch. Identical repeated experiments reuse their existing results; changed inputs remain in categorized history. Remove/clear history with last-removal recovery, or explicitly select plans for cross-experiment comparison. Reference/history changes preserve unsaved coaching edits. See [workflow and verification](docs/EXPERIMENT_HISTORY.md). History is session-scoped; export before refreshing.

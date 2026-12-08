@@ -1,5 +1,7 @@
 # Final V4 functional and mathematical audit
 
+**Subsequent correction, December 8:** repeated-run and pending-draft workflows exposed gaps in this audit. See [the experiment-history correction](EXPERIMENT_HISTORY.md) for confirmed causes, implemented changes and the newer 57-test evidence. The original audit below is retained as a dated record, not a claim that those workflow defects never existed.
+
 Audit date: December 7, 2026 (America/Denver; service logs use UTC).
 Team: Jaxon Riley Combs, James McKenzie, and Bashar Alallawi.
 
