@@ -22,16 +22,18 @@ else:
     iframe{display:block;border:none}
     footer{display:none}
     </style>''',unsafe_allow_html=True)
-    @st.cache_resource(show_spinner=False)
-    def log_release():
+    def release_revision():
         try:
             commit=subprocess.check_output(['git','rev-parse','HEAD'],cwd=Path(__file__).parent,text=True,stderr=subprocess.DEVNULL).strip()
         except (OSError,subprocess.CalledProcessError):
             manifest=Path(__file__).with_name('PACKAGE_MANIFEST.json')
             commit=json.loads(manifest.read_text()).get('commit','unknown') if manifest.exists() else 'unknown'
+        return commit
+    @st.cache_resource(show_spinner=False)
+    def log_release(commit):
         print('COURTSIDE RELEASE '+commit,flush=True)
         return commit
-    log_release()
+    log_release(release_revision())
     @st.cache_data(show_spinner=False)
     def get_catalog(version):return catalog()
     if 'workstation' not in st.session_state:
