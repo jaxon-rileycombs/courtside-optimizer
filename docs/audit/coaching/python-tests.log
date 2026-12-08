@@ -1,0 +1,38 @@
+test_completed_clock_and_undo_and_remaining_guard (test_coaching.CoachingTests.test_completed_clock_and_undo_and_remaining_guard) ... ok
+test_regulation_half_and_segment_actual_models (test_coaching.CoachingTests.test_regulation_half_and_segment_actual_models) ... ok
+test_actual_history_completion_and_missing_weights (test_workstation.WorkstationTests.test_actual_history_completion_and_missing_weights) ... ok
+test_completed_play_consumes_only_next_stint_restrictions (test_workstation.WorkstationTests.test_completed_play_consumes_only_next_stint_restrictions) ... ok
+test_continuity_sweep_is_independently_solved (test_workstation.WorkstationTests.test_continuity_sweep_is_independently_solved) ... ok
+test_custom_component_app_boots (test_workstation.WorkstationTests.test_custom_component_app_boots) ... 2026-12-08 08:51:05.505 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-08 08:51:05.839 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-12-08 08:51:05.840 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-12-08 08:51:05.840 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-12-08 08:51:05.840 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-12-08 08:51:05.975 DEBUG   streamlit.runtime.caching.cache_resource_api: Creating new ResourceCache (key=2f88f9e1aff7733115c275240a527bc1)
+2026-12-08 08:51:05.975 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: fdbd20c21373d92bb613f8b9baf548d1
+COURTSIDE RELEASE 9b905cd817b1264450a1f356ae3c565e63dafde6
+2026-12-08 08:51:06.048 DEBUG   streamlit.runtime.caching.cache_data_api: Creating new DataCache (key=24e3f9445b85e8beae0e10c2e2f61e61, persist=None, max_entries=None, max_size_bytes=None, ttl=None)
+2026-12-08 08:51:06.049 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: dcf21e31b1c04ccfd54a713512ca0250
+2026-12-08 08:51:06.049 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache MISS: dcf21e31b1c04ccfd54a713512ca0250
+2026-12-08 08:51:06.050 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache MISS: dcf21e31b1c04ccfd54a713512ca0250
+2026-12-08 08:51:06.907 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-12-08 08:51:06.908 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+ok
+test_generate_real_candidates_and_conditional_ranking (test_workstation.WorkstationTests.test_generate_real_candidates_and_conditional_ranking) ... ok
+test_json_numeric_roundtrip_preserves_solve_identity (test_workstation.WorkstationTests.test_json_numeric_roundtrip_preserves_solve_identity) ... ok
+test_manual_assessment_and_infeasible_proposal (test_workstation.WorkstationTests.test_manual_assessment_and_infeasible_proposal) ... ok
+test_next_stint_exclusion_not_full_horizon (test_workstation.WorkstationTests.test_next_stint_exclusion_not_full_horizon) ... ok
+test_revisions_and_event_deduplication (test_workstation.WorkstationTests.test_revisions_and_event_deduplication) ... ok
+test_undo_final_completed_stint_restores_replanning (test_workstation.WorkstationTests.test_undo_final_completed_stint_restores_replanning) ... ok
+test_changed_inputs_create_separate_batch_and_local_ranking (test_experiment_history.HistoryTests.test_changed_inputs_create_separate_batch_and_local_ranking) ... ok
+test_continuity_and_selection_do_not_merge_strategy_batches (test_experiment_history.HistoryTests.test_continuity_and_selection_do_not_merge_strategy_batches) ... ok
+test_history_removal_and_restoration_are_recoverable (test_experiment_history.HistoryTests.test_history_removal_and_restoration_are_recoverable) ... ok
+test_identical_strategy_runs_reuse_without_solving (test_experiment_history.HistoryTests.test_identical_strategy_runs_reuse_without_solving) ... ok
+test_metadata_actions_do_not_reset_input_revision (test_experiment_history.HistoryTests.test_metadata_actions_do_not_reset_input_revision) ... ok
+test_partial_batch_is_not_reused_after_failure (test_experiment_history.HistoryTests.test_partial_batch_is_not_reused_after_failure) ... ok
+test_saved_copy_is_separate_from_continuity (test_experiment_history.HistoryTests.test_saved_copy_is_separate_from_continuity) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 10.084s
+
+OK

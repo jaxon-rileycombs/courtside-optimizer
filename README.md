@@ -103,3 +103,7 @@ The final memo names Jaxon Riley Combs, James McKenzie, and Bashar Alallawi. Its
 ## Organized experiment history
 
 Strategy now shows the latest coaching-strategy batch. Identical repeated experiments reuse their existing results; changed inputs remain in categorized history. Remove/clear history with last-removal recovery, or explicitly select plans for cross-experiment comparison. Reference/history changes preserve unsaved coaching edits. See [workflow and verification](docs/EXPERIMENT_HISTORY.md). History is session-scoped; export before refreshing.
+
+## Coaching clock and interpretation
+
+Use Full game for 40 regulation minutes or First half for 20; the original 16-minute default remains reproducible. Actual half countdown, elapsed/remaining regulation and preview intervals are separate. Confirmed play advances actual history; playback does not. Halftime has no additional modeled recovery; overtime is unsupported. Strategy cards explain purposes and measured trade-offs before mathematical details. See [targeted refinement evidence](docs/COACHING_REFINEMENT.md).

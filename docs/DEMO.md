@@ -28,3 +28,7 @@ Start a fresh session at the live app. The app computes an actual initial baseli
 Optional: game settings → explicitly confirm and record actual completed play. Use a hypothetical demonstration disclosure. Confirm ten new player-minutes and a two-minute reduction in remaining horizon; next-stint locks and sit-next requests expire after that recorded stint. The final segment blocks further solves until a new horizon is chosen; Undo restores the pre-recording state.
 
 Local launch: install `requirements.txt` and compatible Gurobi access, then `python -m streamlit run app.py`. The built React frontend is included. Reproduce the current baseline with `python v4_verify.py` and the final audit with `python tools/audit_final.py --output final-audit.json`. The V2 experiment script reproduces archival one-game cases. Team members must review the model, finalize AI disclosure, record 10–15 minutes of actual interaction and submit the files on Canvas. **The recording is not completed.**
+
+## Coaching clarity demonstration
+
+Keep the original 16-minute objective example separate from the new Full game demonstration (1092.177410; 200 player-minutes). Show Full game, first/second-half countdown labels and halftime. Explain that halftime adds no rest in the model and overtime is unsupported. Inspect a workload budget and a strategy purpose/takeaway, then expand the reference formula and original metrics. Previewing never changes actual time; only confirmed completed play does.

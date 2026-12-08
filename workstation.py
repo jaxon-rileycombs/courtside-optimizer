@@ -21,6 +21,7 @@ def validate_inputs(inputs):
     validate(inputs['players'],inputs['config'])
     c=inputs['config']
     if c['duration']!=2 or c['stints']*2>40:raise ValueError('Use two-minute stints within a 40-minute planning horizon.')
+    if 'game_elapsed' in inputs['context'] and inputs['context']['game_elapsed']+c['stints']*2>40:raise ValueError('Planning window exceeds remaining regulation time.')
     if len(inputs['players'])>14:raise ValueError('This workstation supports up to fourteen candidate players.')
     return inputs
 
@@ -195,6 +196,9 @@ def action(state,event,progress=None):
         elif kind=='commit':
             q=event['lineup']
             if len(q)!=len(set(q)) or len(q)!=5 or not set(q)<={p['id'] for p in state['inputs']['players']}:raise ValueError('Choose exactly five known actual players.')
+            elapsed=state['inputs']['context'].get('game_elapsed',sum(p['minutes_played'] for p in state['inputs']['players'])/5)
+            if elapsed+2>40:raise ValueError('Regulation is complete; overtime is unsupported.')
+            state['inputs']['context']['game_elapsed']=elapsed+2
             state['inputs']['players']=advance(state['inputs']['players'],q,2)
             # These requests describe the stint that just happened, not its successor.
             state['inputs']['config']['locks']=[]
