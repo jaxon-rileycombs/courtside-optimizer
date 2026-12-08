@@ -22,7 +22,7 @@ Windows: activate with `.venv\Scripts\activate` instead. Gurobi must have a vali
 ## Reproduce and verify
 
 ```sh
-python -m unittest -v test_backend.py
+python -m unittest -v test_backend.py test_app.py
 python experiments.py
 ```
 
@@ -46,6 +46,8 @@ The next-lineup comparison optimizes immediate scouting score; the rotation opti
 - `MODEL.md`: formulation, units, rating definitions, and limitations.
 - `experiments.py` / `results.json`: baseline and alternative scenarios.
 - `test_backend.py`: independent exact comparisons and business-rule tests.
+- `technical-memo.pdf` / `technical-memo.txt`: five-page technical memo draft and editable text.
+- `test_app.py`: optimize, actual-state update, and infeasible-input integration checks.
 - `SUBMISSION.md`: deliverables, remaining team actions, AI-use statement, and demonstration outline.
 
 ## Scope and collaboration
