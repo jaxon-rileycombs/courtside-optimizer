@@ -11,7 +11,7 @@
 | Validation | 48 Python and 10 frontend tests, responsive browser checks, `v4_verify.py` |
 | Final deliverables | Updated five-page memo and reproducible source/data package; V3 recovery tag |
 
-The original Track B rubric remains authoritative. Team identification, human review, recording and Canvas submission are not replaced by added context.
+The original Track B rubric remains authoritative. Human review, recording and Canvas submission are not replaced by added context.
 
 
 ## V3 traceability supplement
@@ -36,7 +36,7 @@ The supplied ProjectGuidelines_F2026_TwoTracks PDF is the assignment authority. 
 | Mathematical formulation / decisions | 25% | Model & evidence / Formulation, MODEL.md; binary assignment/entry/exit, normalized preference, coverage, caps, carried run/rest. | Exact lineup and exhaustive small-rotation comparisons; regression fixtures. |
 | Implementation / correctness | 20% | backend.py, decision.py, per-solve audit, diagnostics, infeasibility output. | 31 Python and four frontend tests, browser workflows; only certified audited optimal recommendations. |
 | Experiments / managerial insights | 20% | Strategy board and Continuity explorer, overhaul_results.json, docs/EXPERIMENTS.md and memo page 4. | Actual baseline + workload + continuity + opponent + full-game + infeasible runs; common-reference scoring and feasibility. |
-| Memo / application usability | 10% | Six-workspace custom React app, technical-memo.pdf (five pages), README and docs/DEMO.md. | Browser and smaller-width inspection; memo rendered/inspected. Team identification/review still required. |
+| Memo / application usability | 10% | Six-workspace custom React app, technical-memo.pdf (five pages), README and docs/DEMO.md. | Browser and smaller-width inspection; memo rendered/inspected. Team names are included; final human review remains required. |
 | Recorded demonstration | 10% | docs/DEMO.md gives a tested 12-minute workflow. | **Recording not completed. Team must record and submit 10–15 minutes of actual app use.** |
 | Reproducibility / responsible AI | 5% | Source/data, pinned runtime dependencies, refresh scripts, complete scenario inputs, README, AI_USE.md. | Local launches/tests/reproduction executed. Team must review disclosure and final package. |
 
@@ -67,6 +67,6 @@ The supplied ProjectGuidelines_F2026_TwoTracks PDF is the assignment authority. 
 
 ## Deliverables
 
-Source, saved public-data counts, README, formulation, reproducible experiments, AI-use draft and five-page memo draft are included. The memo needs team identification and final human review. The recorded demonstration and Canvas upload are outstanding. Private GitHub links alone do not replace the required uploaded package. No external coaching validation, predictive validation or completion of the recording is claimed.
+Source, saved public-data counts, README, formulation, reproducible experiments, AI-use draft and final five-page memo are included. The memo includes team names and needs final human review. The recorded demonstration and Canvas upload are outstanding. Private GitHub links alone do not replace the required uploaded package. No external coaching validation, predictive validation or completion of the recording is claimed.
 
 V2 evidence: [architecture/interactions/ranking/results](V2_REPORT.md), [executed verification](V2_VERIFICATION.md), `v2_results.json` and `frontend/src/`. Direct manipulation creates actual next-stint restrictions; the manual five and continuity explorer are independently solved. Changed game conditions remain unranked. The recorded demonstration is still outstanding.

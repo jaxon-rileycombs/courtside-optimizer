@@ -87,11 +87,13 @@ Commit both source/lockfile and the generated `frontend/dist` after rebuilding. 
 - [Numerical experiments](docs/EXPERIMENTS.md) · [Verification](docs/VERIFICATION.md)
 - [Repository audit and preserved results](docs/REPOSITORY_AUDIT.md)
 - [Assignment traceability](docs/RUBRIC_TRACEABILITY.md) · [12-minute demo walkthrough](docs/DEMO.md)
-- [Five-page memo draft](technical-memo.pdf) · [Editable memo text](technical-memo.txt)
+- [Final five-page memo](technical-memo.pdf) · [Searchable memo text](technical-memo.txt)
 - [AI-use disclosure](AI_USE.md) · [Submission checklist](SUBMISSION.md)
 
 `frontend/src/` contains the custom interface; `workstation.py` validates events, solves scenarios and produces defensible ranking boards; `backend.py` contains the optimization and independent checker; `decision.py` orchestrates snapshots, solves and comparable evaluation; `intelligence.py` implements season measures, the explicit response and sensitivity; `matchup.py` preserves the V2 fallback; `visuals.py` and `ui.py` hold reusable presentation; `cu_data.py` and `tools/` prepare source evidence. Runtime performs no remote data retrieval. Optional fonts have local fallbacks; no player imagery is required.
 
 The final iteration is complete. Historical context and linked assets have explicit gaps and provider dependence; they do not add predictive validity. The remaining limits are material: eight-to-eleven-game opponent coverage and nine-game CU player coverage, uncalibrated rating anchors/priors and opponent response, neutral defense until scouted or explicitly replaced by limited event proxies, additive scores without chemistry or outcome prediction, manual game history and approximate two-minute substitution boundaries. No staff validation, possession-level counterfactual evidence or live feed is claimed. Overtime and partial two-minute endings are outside scope.
 
-Team members should review and understand the model, add their identification to the memo, record a 10–15-minute live demonstration and submit the package. A recording has **not** been created. Add collaborators through GitHub settings; the private source repository requires access. The live app remains shareable.
+Team members should review and understand the model, record a 10–15-minute live demonstration and submit the package. A recording has **not** been created. Add collaborators through GitHub settings; the private source repository requires access. The live app remains shareable.
+
+The final memo names Jaxon Riley Combs, James McKenzie, and Bashar Alallawi. Its approved five-page layout is `tools/memo-layout.pdf`; regenerate the named PDF and searchable text with `python tools/build_memo.py` after installing `requirements-docs.txt`. The text export is for reference; edit the layout source for prose or equation revisions.

@@ -54,7 +54,8 @@ The compiled React build is included; Node is not required to launch the app.
 Linked portraits/logos require network access and have text fallbacks.
 
 Read docs/V4_REPORT.md and docs/V4_DATA_AUDIT.md before presenting.
-The five-page memo is a team-review draft. Add team names, review AI use,
+The final five-page memo names Jaxon Riley Combs, James McKenzie and Bashar Alallawi.
+Review the memo and AI use,
 record the required 10-15-minute demonstration and submit on Canvas.
 ''')
     with zipfile.ZipFile(temp) as z:
