@@ -16,7 +16,7 @@ def show_evidence():
         with tabs[1]:
             rows=historical_lineups()
             st.write(f"{len(rows)} distinct lineups reconstructed from {meta['verified_games']} games; {meta['excluded_games']} games excluded.")
-            st.dataframe([{'Lineup':r['lineup'],'Observed minutes':r['minutes'],'Games':r['games']} for r in rows],hide_index=True,width='stretch')
+            st.dataframe([{'Lineup':r['lineup'],'Observed minutes':r['minutes'],'Games':r['games']} for r in rows],hide_index=True,width='stretch',column_config={'Lineup':st.column_config.TextColumn(width='medium'),'Observed minutes':st.column_config.NumberColumn(width='small'),'Games':st.column_config.NumberColumn(width='small')})
             st.caption('Sorted by time together, not performance. Every included game preserves five players and covers 40 minutes. Reconstructed player times agree with rounded official box-score minutes within 61 seconds. Unseen lineups are untested in this sample, not necessarily poor.')
             st.download_button('Download verified rotation stints',(DATA/'cu_verified_stints.json').read_text(),'cu-verified-stints.json','application/json')
         with tabs[2]:

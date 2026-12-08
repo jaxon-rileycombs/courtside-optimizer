@@ -87,7 +87,7 @@ if sol:
                     row['Observed minutes']=h['minutes'] if h else 'Not observed in sample'
                     row['Observed games']=h['games'] if h else 0
                 table.append(row)
-            st.dataframe(table,hide_index=True,width='stretch')
+            st.dataframe(table,hide_index=True,width='stretch',column_config={'Lineup':st.column_config.TextColumn(width='medium'),'Preference score':st.column_config.NumberColumn(width='small'),'Gap to best':st.column_config.NumberColumn(width='small')})
             st.caption('Score is the sum of weighted player ratings (5–50). Attribute columns are lineup means. Alternatives satisfy next-stint minutes, rest, roles, locks, and availability. Rotation planning can choose a different next five to preserve future feasibility.')
         else:
             st.warning('No feasible next lineup.')
