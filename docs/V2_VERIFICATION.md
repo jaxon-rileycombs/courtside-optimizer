@@ -12,3 +12,11 @@ Browser inspection used Chrome at 1440×1000 and native smaller dimensions. Actu
 Local network permissions initially expired during a continuation; after restoring the sandbox grant, browser QA ran locally. No preview cloud app or extra service was created. The current production app was preserved until the tested V2 release.
 
 These checks verify implementation and consistency, not basketball predictive validity. A 10–15-minute team recording and final Canvas upload are not completed.
+
+## Production release verification
+
+V2 was pushed to `main` and opened at https://courtside-optimizer.streamlit.app/ in Chrome. The custom nested component, real portraits and full workstation loaded. The initial actual solve and a further UI-triggered solve returned **435.49**, **+30.87** versus the same-input benchmark, **11** entries and **0.00%** certified gap (about **0.09 seconds** solver time in the observed run). Live batch generation produced eight additional records and correctly left the unavailable-player case conditional/unranked. Generating unchanged-input cases retained SOLVED status after numeric normalization.
+
+The production benchmark comparison was additionally checked while viewing the benchmark itself: **zero differing stints**, **27 versus 27** entrants and **0.000** objective difference. Restoring Optimized plan returned the actual certified rotation. The live tab was retained for the user and temporary viewport overrides were reset. Tied optimal schedules can differ between local and cloud runs while objective and aggregate allocations reconcile.
+
+The five-page V2 memo was regenerated, rendered and visually inspected. The downloadable source/memo ZIP contains the checked-in React build and excludes node_modules, credentials, Git metadata and license files. The recorded demonstration and Canvas upload remain team actions.
