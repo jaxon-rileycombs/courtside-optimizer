@@ -1,0 +1,5518 @@
+{
+  "initial-0": {
+    "name": "Matchup baseline",
+    "fingerprint": "d88b3e01b3e6d4491d659ec13cdc93340e7f3fefdc08168a8541e4d2a825d9ef",
+    "inputs": {
+      "players": [
+        {
+          "id": "CU24",
+          "name": "Barrington Hargress",
+          "shooting": 7.66,
+          "creation": 7.67,
+          "security": 7.43,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 3.81,
+          "handler": 1,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU12",
+          "name": "Justin Neely",
+          "shooting": 6.96,
+          "creation": 5.3,
+          "security": 6.01,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 9.54,
+          "handler": 0,
+          "big": 1,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU05",
+          "name": "Josiah Sanders",
+          "shooting": 5.49,
+          "creation": 4.64,
+          "security": 6.08,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.25,
+          "handler": 0,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU11",
+          "name": "Jalin Holland",
+          "shooting": 6.67,
+          "creation": 4.02,
+          "security": 5.53,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.55,
+          "handler": 0,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU00",
+          "name": "Ian Inman",
+          "shooting": 9.06,
+          "creation": 4.39,
+          "security": 5.17,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 4.86,
+          "handler": 0,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU34",
+          "name": "Noah Feddersen",
+          "shooting": 5.55,
+          "creation": 4.11,
+          "security": 5.65,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.76,
+          "handler": 0,
+          "big": 1,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU01",
+          "name": "Alex Dickeson",
+          "shooting": 7.16,
+          "creation": 5.78,
+          "security": 6.99,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.99,
+          "handler": 1,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU08",
+          "name": "Goc Malual",
+          "shooting": 6.42,
+          "creation": 4.34,
+          "security": 4.68,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 6.7,
+          "handler": 0,
+          "big": 1,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU06",
+          "name": "David Gomez",
+          "shooting": 6.3,
+          "creation": 3.74,
+          "security": 4.3,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.47,
+          "handler": 0,
+          "big": 1,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        }
+      ],
+      "config": {
+        "stints": 8,
+        "duration": 2,
+        "max_run": 3,
+        "min_rest": 1,
+        "min_shooters": 2,
+        "continuity": 1.5,
+        "locks": [],
+        "exclusions": [],
+        "next_exclusions": [],
+        "weights": {
+          "shooting": 1,
+          "creation": 1,
+          "security": 0.8755044131129402,
+          "perimeter": 1.1181154405652887,
+          "interior": 0.9119211829300196,
+          "rebounding": 0.75
+        }
+      },
+      "context": {
+        "opponent_id": "18142",
+        "opponent": "Colorado St.",
+        "strategy": "Matchup response",
+        "roster": "CU official statistics",
+        "include_limited": false,
+        "weight_policy": "Matchup response"
+      }
+    },
+    "result": {
+      "status": "OPTIMAL",
+      "solve_kind": "rotation",
+      "diagnostics": {
+        "solver": "Gurobi",
+        "solver_status": 2,
+        "solver_seconds": 0.12106084823608398,
+        "variables": 216,
+        "constraints": 329,
+        "wall_seconds": 0.12970655000026454,
+        "gap": 0,
+        "bound": 438.97613899980036
+      },
+      "lineups": [
+        [
+          "CU12",
+          "CU05",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU00",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU08"
+        ],
+        [
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU00",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU00",
+          "CU08"
+        ]
+      ],
+      "raw_score_minutes": 455.47613899980036,
+      "objective": 438.97613899980036,
+      "entrants": 11,
+      "minutes": {
+        "CU24": 12,
+        "CU12": 12,
+        "CU05": 10,
+        "CU11": 10,
+        "CU00": 12,
+        "CU34": 0,
+        "CU01": 12,
+        "CU08": 12,
+        "CU06": 0
+      },
+      "verification": [
+        {
+          "check": "Planning horizon",
+          "passed": true,
+          "detail": "8 of 8 stints"
+        },
+        {
+          "check": "Five unique players",
+          "passed": true,
+          "detail": "Exactly five in every stint"
+        },
+        {
+          "check": "Known player IDs",
+          "passed": true,
+          "detail": "All decisions map to the supplied roster"
+        },
+        {
+          "check": "Role and shooter coverage",
+          "passed": true,
+          "detail": "Handler, interior qualification and shooter minimum in each stint"
+        },
+        {
+          "check": "Availability and exclusions",
+          "passed": true,
+          "detail": "No unavailable, excluded or fouled-out selections"
+        },
+        {
+          "check": "Next-lineup locks",
+          "passed": true,
+          "detail": "Locks and next-stint exclusions apply only to the next stint"
+        },
+        {
+          "check": "Consecutive playing limit",
+          "passed": true,
+          "detail": "Simulated from actual carried playing history"
+        },
+        {
+          "check": "Required rest",
+          "passed": true,
+          "detail": "Simulated from actual carried bench history"
+        },
+        {
+          "check": "Individual minute bounds",
+          "passed": true,
+          "detail": "Actual plus planned minutes do not exceed caps"
+        },
+        {
+          "check": "Player-minute accounting",
+          "passed": true,
+          "detail": "80 player-minutes; required 80"
+        },
+        {
+          "check": "Raw objective reconciled",
+          "passed": true,
+          "detail": "Recomputed 455.476139 score-minutes"
+        },
+        {
+          "check": "Substitution accounting",
+          "passed": true,
+          "detail": "11 entering players; pregame initial selection excluded"
+        },
+        {
+          "check": "Penalized objective reconciled",
+          "passed": true,
+          "detail": "Recomputed 438.976139 score-minutes"
+        }
+      ]
+    },
+    "single": {
+      "status": "OPTIMAL",
+      "solve_kind": "lineup",
+      "diagnostics": {
+        "solver": "Gurobi",
+        "solver_status": 2,
+        "solver_seconds": 0.0005021095275878906,
+        "variables": 27,
+        "constraints": 49,
+        "wall_seconds": 0.00292667899884691,
+        "gap": 0,
+        "bound": 58.412161859407995
+      },
+      "lineups": [
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08"
+        ]
+      ],
+      "raw_score_minutes": 58.412161859407995,
+      "objective": 58.412161859407995,
+      "entrants": 0,
+      "minutes": {
+        "CU24": 2,
+        "CU12": 2,
+        "CU05": 0,
+        "CU11": 0,
+        "CU00": 2,
+        "CU34": 0,
+        "CU01": 2,
+        "CU08": 2,
+        "CU06": 0
+      },
+      "verification": [
+        {
+          "check": "Planning horizon",
+          "passed": true,
+          "detail": "1 of 1 stints"
+        },
+        {
+          "check": "Five unique players",
+          "passed": true,
+          "detail": "Exactly five in every stint"
+        },
+        {
+          "check": "Known player IDs",
+          "passed": true,
+          "detail": "All decisions map to the supplied roster"
+        },
+        {
+          "check": "Role and shooter coverage",
+          "passed": true,
+          "detail": "Handler, interior qualification and shooter minimum in each stint"
+        },
+        {
+          "check": "Availability and exclusions",
+          "passed": true,
+          "detail": "No unavailable, excluded or fouled-out selections"
+        },
+        {
+          "check": "Next-lineup locks",
+          "passed": true,
+          "detail": "Locks and next-stint exclusions apply only to the next stint"
+        },
+        {
+          "check": "Consecutive playing limit",
+          "passed": true,
+          "detail": "Simulated from actual carried playing history"
+        },
+        {
+          "check": "Required rest",
+          "passed": true,
+          "detail": "Simulated from actual carried bench history"
+        },
+        {
+          "check": "Individual minute bounds",
+          "passed": true,
+          "detail": "Actual plus planned minutes do not exceed caps"
+        },
+        {
+          "check": "Player-minute accounting",
+          "passed": true,
+          "detail": "10 player-minutes; required 10"
+        },
+        {
+          "check": "Raw objective reconciled",
+          "passed": true,
+          "detail": "Recomputed 58.412162 score-minutes"
+        },
+        {
+          "check": "Substitution accounting",
+          "passed": true,
+          "detail": "0 entering players; pregame initial selection excluded"
+        },
+        {
+          "check": "Penalized objective reconciled",
+          "passed": true,
+          "detail": "Recomputed 58.412162 score-minutes"
+        }
+      ]
+    },
+    "baseline": {
+      "status": "FEASIBLE",
+      "lineups": [
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU34",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU08",
+          "CU06"
+        ],
+        [
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU34",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU01",
+          "CU08",
+          "CU06"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU34"
+        ],
+        [
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08",
+          "CU06"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU34",
+          "CU01"
+        ]
+      ],
+      "minutes": {
+        "CU24": 12,
+        "CU12": 8,
+        "CU05": 8,
+        "CU11": 8,
+        "CU00": 10,
+        "CU34": 8,
+        "CU01": 12,
+        "CU08": 8,
+        "CU06": 6
+      },
+      "raw_score_minutes": 448.26326878743515,
+      "entrants": 27,
+      "objective": 407.76326878743515
+    },
+    "created_at": "2026-12-08T06:42:40.206710+00:00",
+    "elapsed_seconds": 0.1456613890004519,
+    "model_version": "3.0",
+    "data_version": "8db1b545d26df3ea",
+    "next_lineups": [
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        "score": 29.206080929703997
+      },
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU00",
+          "CU01"
+        ],
+        "score": 29.172782391573868
+      },
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU00",
+          "CU01"
+        ],
+        "score": 29.119123056273587
+      },
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU34",
+          "CU01"
+        ],
+        "score": 29.03708547673251
+      },
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU01",
+          "CU08"
+        ],
+        "score": 28.865296838703006
+      }
+    ]
+  },
+  "09df9e2c-fb94-4d01-8b55-c86882aa183f-1": {
+    "name": "Balanced fit reference",
+    "fingerprint": "03f8839f38bb24c9b2374407d144da2744d4498c196ccba359763d109a65f112",
+    "inputs": {
+      "players": [
+        {
+          "id": "CU24",
+          "name": "Barrington Hargress",
+          "shooting": 7.66,
+          "creation": 7.67,
+          "security": 7.43,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 3.81,
+          "handler": 1,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU12",
+          "name": "Justin Neely",
+          "shooting": 6.96,
+          "creation": 5.3,
+          "security": 6.01,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 9.54,
+          "handler": 0,
+          "big": 1,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU05",
+          "name": "Josiah Sanders",
+          "shooting": 5.49,
+          "creation": 4.64,
+          "security": 6.08,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.25,
+          "handler": 0,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU11",
+          "name": "Jalin Holland",
+          "shooting": 6.67,
+          "creation": 4.02,
+          "security": 5.53,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.55,
+          "handler": 0,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU00",
+          "name": "Ian Inman",
+          "shooting": 9.06,
+          "creation": 4.39,
+          "security": 5.17,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 4.86,
+          "handler": 0,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU34",
+          "name": "Noah Feddersen",
+          "shooting": 5.55,
+          "creation": 4.11,
+          "security": 5.65,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.76,
+          "handler": 0,
+          "big": 1,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU01",
+          "name": "Alex Dickeson",
+          "shooting": 7.16,
+          "creation": 5.78,
+          "security": 6.99,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.99,
+          "handler": 1,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU08",
+          "name": "Goc Malual",
+          "shooting": 6.42,
+          "creation": 4.34,
+          "security": 4.68,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 6.7,
+          "handler": 0,
+          "big": 1,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU06",
+          "name": "David Gomez",
+          "shooting": 6.3,
+          "creation": 3.74,
+          "security": 4.3,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.47,
+          "handler": 0,
+          "big": 1,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        }
+      ],
+      "config": {
+        "stints": 8,
+        "duration": 2,
+        "max_run": 3,
+        "min_rest": 1,
+        "min_shooters": 2,
+        "continuity": 1.5,
+        "locks": [],
+        "exclusions": [],
+        "next_exclusions": [],
+        "weights": {
+          "shooting": 1,
+          "creation": 1,
+          "security": 1,
+          "perimeter": 1,
+          "interior": 1,
+          "rebounding": 1
+        }
+      },
+      "context": {
+        "opponent_id": "18142",
+        "opponent": "Colorado St.",
+        "strategy": "Balanced",
+        "roster": "CU official statistics",
+        "include_limited": false,
+        "weight_policy": "Balanced"
+      }
+    },
+    "result": {
+      "status": "OPTIMAL",
+      "solve_kind": "rotation",
+      "diagnostics": {
+        "solver": "Gurobi",
+        "solver_status": 2,
+        "solver_seconds": 0.08759212493896484,
+        "variables": 216,
+        "constraints": 329,
+        "wall_seconds": 0.09626430299977073,
+        "gap": 0,
+        "bound": 440.72333333333336
+      },
+      "lineups": [
+        [
+          "CU12",
+          "CU11",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU00",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU08"
+        ],
+        [
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU00",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU00",
+          "CU08"
+        ]
+      ],
+      "raw_score_minutes": 457.2233333333336,
+      "objective": 440.72333333333336,
+      "entrants": 11,
+      "minutes": {
+        "CU24": 12,
+        "CU12": 12,
+        "CU05": 10,
+        "CU11": 10,
+        "CU00": 12,
+        "CU34": 0,
+        "CU01": 12,
+        "CU08": 12,
+        "CU06": 0
+      },
+      "verification": [
+        {
+          "check": "Planning horizon",
+          "passed": true,
+          "detail": "8 of 8 stints"
+        },
+        {
+          "check": "Five unique players",
+          "passed": true,
+          "detail": "Exactly five in every stint"
+        },
+        {
+          "check": "Known player IDs",
+          "passed": true,
+          "detail": "All decisions map to the supplied roster"
+        },
+        {
+          "check": "Role and shooter coverage",
+          "passed": true,
+          "detail": "Handler, interior qualification and shooter minimum in each stint"
+        },
+        {
+          "check": "Availability and exclusions",
+          "passed": true,
+          "detail": "No unavailable, excluded or fouled-out selections"
+        },
+        {
+          "check": "Next-lineup locks",
+          "passed": true,
+          "detail": "Locks and next-stint exclusions apply only to the next stint"
+        },
+        {
+          "check": "Consecutive playing limit",
+          "passed": true,
+          "detail": "Simulated from actual carried playing history"
+        },
+        {
+          "check": "Required rest",
+          "passed": true,
+          "detail": "Simulated from actual carried bench history"
+        },
+        {
+          "check": "Individual minute bounds",
+          "passed": true,
+          "detail": "Actual plus planned minutes do not exceed caps"
+        },
+        {
+          "check": "Player-minute accounting",
+          "passed": true,
+          "detail": "80 player-minutes; required 80"
+        },
+        {
+          "check": "Raw objective reconciled",
+          "passed": true,
+          "detail": "Recomputed 457.223333 score-minutes"
+        },
+        {
+          "check": "Substitution accounting",
+          "passed": true,
+          "detail": "11 entering players; pregame initial selection excluded"
+        },
+        {
+          "check": "Penalized objective reconciled",
+          "passed": true,
+          "detail": "Recomputed 440.723333 score-minutes"
+        }
+      ]
+    },
+    "single": {
+      "status": "OPTIMAL",
+      "solve_kind": "lineup",
+      "diagnostics": {
+        "solver": "Gurobi",
+        "solver_status": 2,
+        "solver_seconds": 0.00047707557678222656,
+        "variables": 27,
+        "constraints": 49,
+        "wall_seconds": 0.0028405699995346367,
+        "gap": 0,
+        "bound": 58.64
+      },
+      "lineups": [
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08"
+        ]
+      ],
+      "raw_score_minutes": 58.64,
+      "objective": 58.64,
+      "entrants": 0,
+      "minutes": {
+        "CU24": 2,
+        "CU12": 2,
+        "CU05": 0,
+        "CU11": 0,
+        "CU00": 2,
+        "CU34": 0,
+        "CU01": 2,
+        "CU08": 2,
+        "CU06": 0
+      },
+      "verification": [
+        {
+          "check": "Planning horizon",
+          "passed": true,
+          "detail": "1 of 1 stints"
+        },
+        {
+          "check": "Five unique players",
+          "passed": true,
+          "detail": "Exactly five in every stint"
+        },
+        {
+          "check": "Known player IDs",
+          "passed": true,
+          "detail": "All decisions map to the supplied roster"
+        },
+        {
+          "check": "Role and shooter coverage",
+          "passed": true,
+          "detail": "Handler, interior qualification and shooter minimum in each stint"
+        },
+        {
+          "check": "Availability and exclusions",
+          "passed": true,
+          "detail": "No unavailable, excluded or fouled-out selections"
+        },
+        {
+          "check": "Next-lineup locks",
+          "passed": true,
+          "detail": "Locks and next-stint exclusions apply only to the next stint"
+        },
+        {
+          "check": "Consecutive playing limit",
+          "passed": true,
+          "detail": "Simulated from actual carried playing history"
+        },
+        {
+          "check": "Required rest",
+          "passed": true,
+          "detail": "Simulated from actual carried bench history"
+        },
+        {
+          "check": "Individual minute bounds",
+          "passed": true,
+          "detail": "Actual plus planned minutes do not exceed caps"
+        },
+        {
+          "check": "Player-minute accounting",
+          "passed": true,
+          "detail": "10 player-minutes; required 10"
+        },
+        {
+          "check": "Raw objective reconciled",
+          "passed": true,
+          "detail": "Recomputed 58.640000 score-minutes"
+        },
+        {
+          "check": "Substitution accounting",
+          "passed": true,
+          "detail": "0 entering players; pregame initial selection excluded"
+        },
+        {
+          "check": "Penalized objective reconciled",
+          "passed": true,
+          "detail": "Recomputed 58.640000 score-minutes"
+        }
+      ]
+    },
+    "baseline": {
+      "status": "FEASIBLE",
+      "lineups": [
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU34",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU08",
+          "CU06"
+        ],
+        [
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU34",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU01",
+          "CU08",
+          "CU06"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU34"
+        ],
+        [
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08",
+          "CU06"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU34",
+          "CU01"
+        ]
+      ],
+      "minutes": {
+        "CU24": 12,
+        "CU12": 8,
+        "CU05": 8,
+        "CU11": 8,
+        "CU00": 10,
+        "CU34": 8,
+        "CU01": 12,
+        "CU08": 8,
+        "CU06": 6
+      },
+      "raw_score_minutes": 449.59,
+      "entrants": 27,
+      "objective": 409.09
+    },
+    "created_at": "2026-12-08T06:43:33.739584+00:00",
+    "elapsed_seconds": 0.11110395200012135,
+    "model_version": "3.0",
+    "data_version": "8db1b545d26df3ea",
+    "next_lineups": [
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        "score": 29.32
+      },
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU00",
+          "CU01"
+        ],
+        "score": 29.258333333333333
+      },
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU00",
+          "CU01"
+        ],
+        "score": 29.206666666666667
+      },
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU34",
+          "CU01"
+        ],
+        "score": 29.14166666666667
+      },
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU01",
+          "CU08"
+        ],
+        "score": 29.035
+      }
+    ],
+    "experiment": "matchup_fit",
+    "fit_group": "09df9e2c-fb94-4d01-8b55-c86882aa183f"
+  },
+  "09df9e2c-fb94-4d01-8b55-c86882aa183f-2": {
+    "name": "Matchup fit response",
+    "fingerprint": "d88b3e01b3e6d4491d659ec13cdc93340e7f3fefdc08168a8541e4d2a825d9ef",
+    "inputs": {
+      "players": [
+        {
+          "id": "CU24",
+          "name": "Barrington Hargress",
+          "shooting": 7.66,
+          "creation": 7.67,
+          "security": 7.43,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 3.81,
+          "handler": 1,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU12",
+          "name": "Justin Neely",
+          "shooting": 6.96,
+          "creation": 5.3,
+          "security": 6.01,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 9.54,
+          "handler": 0,
+          "big": 1,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU05",
+          "name": "Josiah Sanders",
+          "shooting": 5.49,
+          "creation": 4.64,
+          "security": 6.08,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.25,
+          "handler": 0,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU11",
+          "name": "Jalin Holland",
+          "shooting": 6.67,
+          "creation": 4.02,
+          "security": 5.53,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.55,
+          "handler": 0,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU00",
+          "name": "Ian Inman",
+          "shooting": 9.06,
+          "creation": 4.39,
+          "security": 5.17,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 4.86,
+          "handler": 0,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU34",
+          "name": "Noah Feddersen",
+          "shooting": 5.55,
+          "creation": 4.11,
+          "security": 5.65,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.76,
+          "handler": 0,
+          "big": 1,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU01",
+          "name": "Alex Dickeson",
+          "shooting": 7.16,
+          "creation": 5.78,
+          "security": 6.99,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.99,
+          "handler": 1,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU08",
+          "name": "Goc Malual",
+          "shooting": 6.42,
+          "creation": 4.34,
+          "security": 4.68,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 6.7,
+          "handler": 0,
+          "big": 1,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU06",
+          "name": "David Gomez",
+          "shooting": 6.3,
+          "creation": 3.74,
+          "security": 4.3,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.47,
+          "handler": 0,
+          "big": 1,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        }
+      ],
+      "config": {
+        "stints": 8,
+        "duration": 2,
+        "max_run": 3,
+        "min_rest": 1,
+        "min_shooters": 2,
+        "continuity": 1.5,
+        "locks": [],
+        "exclusions": [],
+        "next_exclusions": [],
+        "weights": {
+          "shooting": 1,
+          "creation": 1,
+          "security": 0.8755044131129402,
+          "perimeter": 1.1181154405652887,
+          "interior": 0.9119211829300196,
+          "rebounding": 0.75
+        }
+      },
+      "context": {
+        "opponent_id": "18142",
+        "opponent": "Colorado St.",
+        "strategy": "Matchup response",
+        "roster": "CU official statistics",
+        "include_limited": false,
+        "weight_policy": "Matchup response"
+      }
+    },
+    "result": {
+      "status": "OPTIMAL",
+      "solve_kind": "rotation",
+      "diagnostics": {
+        "solver": "Gurobi",
+        "solver_status": 2,
+        "solver_seconds": 0.13240289688110352,
+        "variables": 216,
+        "constraints": 329,
+        "wall_seconds": 0.14218452899876866,
+        "gap": 0,
+        "bound": 438.97613899980036
+      },
+      "lineups": [
+        [
+          "CU12",
+          "CU05",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU00",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU08"
+        ],
+        [
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU00",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU00",
+          "CU08"
+        ]
+      ],
+      "raw_score_minutes": 455.47613899980036,
+      "objective": 438.97613899980036,
+      "entrants": 11,
+      "minutes": {
+        "CU24": 12,
+        "CU12": 12,
+        "CU05": 10,
+        "CU11": 10,
+        "CU00": 12,
+        "CU34": 0,
+        "CU01": 12,
+        "CU08": 12,
+        "CU06": 0
+      },
+      "verification": [
+        {
+          "check": "Planning horizon",
+          "passed": true,
+          "detail": "8 of 8 stints"
+        },
+        {
+          "check": "Five unique players",
+          "passed": true,
+          "detail": "Exactly five in every stint"
+        },
+        {
+          "check": "Known player IDs",
+          "passed": true,
+          "detail": "All decisions map to the supplied roster"
+        },
+        {
+          "check": "Role and shooter coverage",
+          "passed": true,
+          "detail": "Handler, interior qualification and shooter minimum in each stint"
+        },
+        {
+          "check": "Availability and exclusions",
+          "passed": true,
+          "detail": "No unavailable, excluded or fouled-out selections"
+        },
+        {
+          "check": "Next-lineup locks",
+          "passed": true,
+          "detail": "Locks and next-stint exclusions apply only to the next stint"
+        },
+        {
+          "check": "Consecutive playing limit",
+          "passed": true,
+          "detail": "Simulated from actual carried playing history"
+        },
+        {
+          "check": "Required rest",
+          "passed": true,
+          "detail": "Simulated from actual carried bench history"
+        },
+        {
+          "check": "Individual minute bounds",
+          "passed": true,
+          "detail": "Actual plus planned minutes do not exceed caps"
+        },
+        {
+          "check": "Player-minute accounting",
+          "passed": true,
+          "detail": "80 player-minutes; required 80"
+        },
+        {
+          "check": "Raw objective reconciled",
+          "passed": true,
+          "detail": "Recomputed 455.476139 score-minutes"
+        },
+        {
+          "check": "Substitution accounting",
+          "passed": true,
+          "detail": "11 entering players; pregame initial selection excluded"
+        },
+        {
+          "check": "Penalized objective reconciled",
+          "passed": true,
+          "detail": "Recomputed 438.976139 score-minutes"
+        }
+      ]
+    },
+    "single": {
+      "status": "OPTIMAL",
+      "solve_kind": "lineup",
+      "diagnostics": {
+        "solver": "Gurobi",
+        "solver_status": 2,
+        "solver_seconds": 0.0005850791931152344,
+        "variables": 27,
+        "constraints": 49,
+        "wall_seconds": 0.0035116590006509796,
+        "gap": 0,
+        "bound": 58.412161859407995
+      },
+      "lineups": [
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08"
+        ]
+      ],
+      "raw_score_minutes": 58.412161859407995,
+      "objective": 58.412161859407995,
+      "entrants": 0,
+      "minutes": {
+        "CU24": 2,
+        "CU12": 2,
+        "CU05": 0,
+        "CU11": 0,
+        "CU00": 2,
+        "CU34": 0,
+        "CU01": 2,
+        "CU08": 2,
+        "CU06": 0
+      },
+      "verification": [
+        {
+          "check": "Planning horizon",
+          "passed": true,
+          "detail": "1 of 1 stints"
+        },
+        {
+          "check": "Five unique players",
+          "passed": true,
+          "detail": "Exactly five in every stint"
+        },
+        {
+          "check": "Known player IDs",
+          "passed": true,
+          "detail": "All decisions map to the supplied roster"
+        },
+        {
+          "check": "Role and shooter coverage",
+          "passed": true,
+          "detail": "Handler, interior qualification and shooter minimum in each stint"
+        },
+        {
+          "check": "Availability and exclusions",
+          "passed": true,
+          "detail": "No unavailable, excluded or fouled-out selections"
+        },
+        {
+          "check": "Next-lineup locks",
+          "passed": true,
+          "detail": "Locks and next-stint exclusions apply only to the next stint"
+        },
+        {
+          "check": "Consecutive playing limit",
+          "passed": true,
+          "detail": "Simulated from actual carried playing history"
+        },
+        {
+          "check": "Required rest",
+          "passed": true,
+          "detail": "Simulated from actual carried bench history"
+        },
+        {
+          "check": "Individual minute bounds",
+          "passed": true,
+          "detail": "Actual plus planned minutes do not exceed caps"
+        },
+        {
+          "check": "Player-minute accounting",
+          "passed": true,
+          "detail": "10 player-minutes; required 10"
+        },
+        {
+          "check": "Raw objective reconciled",
+          "passed": true,
+          "detail": "Recomputed 58.412162 score-minutes"
+        },
+        {
+          "check": "Substitution accounting",
+          "passed": true,
+          "detail": "0 entering players; pregame initial selection excluded"
+        },
+        {
+          "check": "Penalized objective reconciled",
+          "passed": true,
+          "detail": "Recomputed 58.412162 score-minutes"
+        }
+      ]
+    },
+    "baseline": {
+      "status": "FEASIBLE",
+      "lineups": [
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU34",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU08",
+          "CU06"
+        ],
+        [
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU34",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU01",
+          "CU08",
+          "CU06"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU34"
+        ],
+        [
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08",
+          "CU06"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU34",
+          "CU01"
+        ]
+      ],
+      "minutes": {
+        "CU24": 12,
+        "CU12": 8,
+        "CU05": 8,
+        "CU11": 8,
+        "CU00": 10,
+        "CU34": 8,
+        "CU01": 12,
+        "CU08": 8,
+        "CU06": 6
+      },
+      "raw_score_minutes": 448.26326878743515,
+      "entrants": 27,
+      "objective": 407.76326878743515
+    },
+    "created_at": "2026-12-08T06:43:33.905086+00:00",
+    "elapsed_seconds": 0.16221843700077443,
+    "model_version": "3.0",
+    "data_version": "8db1b545d26df3ea",
+    "next_lineups": [
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        "score": 29.206080929703997
+      },
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU00",
+          "CU01"
+        ],
+        "score": 29.172782391573868
+      },
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU00",
+          "CU01"
+        ],
+        "score": 29.119123056273587
+      },
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU34",
+          "CU01"
+        ],
+        "score": 29.03708547673251
+      },
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU01",
+          "CU08"
+        ],
+        "score": 28.865296838703006
+      }
+    ],
+    "experiment": "matchup_fit",
+    "fit_group": "09df9e2c-fb94-4d01-8b55-c86882aa183f"
+  },
+  "eafbb6a2-94bd-453b-9884-b63847536bcb-3": {
+    "name": "Sensitivity · current inputs",
+    "fingerprint": "d88b3e01b3e6d4491d659ec13cdc93340e7f3fefdc08168a8541e4d2a825d9ef",
+    "inputs": {
+      "players": [
+        {
+          "id": "CU24",
+          "name": "Barrington Hargress",
+          "shooting": 7.66,
+          "creation": 7.67,
+          "security": 7.43,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 3.81,
+          "handler": 1,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU12",
+          "name": "Justin Neely",
+          "shooting": 6.96,
+          "creation": 5.3,
+          "security": 6.01,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 9.54,
+          "handler": 0,
+          "big": 1,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU05",
+          "name": "Josiah Sanders",
+          "shooting": 5.49,
+          "creation": 4.64,
+          "security": 6.08,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.25,
+          "handler": 0,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU11",
+          "name": "Jalin Holland",
+          "shooting": 6.67,
+          "creation": 4.02,
+          "security": 5.53,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.55,
+          "handler": 0,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU00",
+          "name": "Ian Inman",
+          "shooting": 9.06,
+          "creation": 4.39,
+          "security": 5.17,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 4.86,
+          "handler": 0,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU34",
+          "name": "Noah Feddersen",
+          "shooting": 5.55,
+          "creation": 4.11,
+          "security": 5.65,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.76,
+          "handler": 0,
+          "big": 1,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU01",
+          "name": "Alex Dickeson",
+          "shooting": 7.16,
+          "creation": 5.78,
+          "security": 6.99,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.99,
+          "handler": 1,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU08",
+          "name": "Goc Malual",
+          "shooting": 6.42,
+          "creation": 4.34,
+          "security": 4.68,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 6.7,
+          "handler": 0,
+          "big": 1,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU06",
+          "name": "David Gomez",
+          "shooting": 6.3,
+          "creation": 3.74,
+          "security": 4.3,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.47,
+          "handler": 0,
+          "big": 1,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        }
+      ],
+      "config": {
+        "stints": 8,
+        "duration": 2,
+        "max_run": 3,
+        "min_rest": 1,
+        "min_shooters": 2,
+        "continuity": 1.5,
+        "locks": [],
+        "exclusions": [],
+        "next_exclusions": [],
+        "weights": {
+          "shooting": 1,
+          "creation": 1,
+          "security": 0.8755044131129402,
+          "perimeter": 1.1181154405652887,
+          "interior": 0.9119211829300196,
+          "rebounding": 0.75
+        }
+      },
+      "context": {
+        "opponent_id": "18142",
+        "opponent": "Colorado St.",
+        "strategy": "Matchup response",
+        "roster": "CU official statistics",
+        "include_limited": false,
+        "weight_policy": "Matchup response"
+      }
+    },
+    "result": {
+      "status": "OPTIMAL",
+      "solve_kind": "rotation",
+      "diagnostics": {
+        "solver": "Gurobi",
+        "solver_status": 2,
+        "solver_seconds": 0.13748884201049805,
+        "variables": 216,
+        "constraints": 329,
+        "wall_seconds": 0.15074806800112128,
+        "gap": 0,
+        "bound": 438.97613899980036
+      },
+      "lineups": [
+        [
+          "CU12",
+          "CU05",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU00",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU08"
+        ],
+        [
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU00",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU00",
+          "CU08"
+        ]
+      ],
+      "raw_score_minutes": 455.47613899980036,
+      "objective": 438.97613899980036,
+      "entrants": 11,
+      "minutes": {
+        "CU24": 12,
+        "CU12": 12,
+        "CU05": 10,
+        "CU11": 10,
+        "CU00": 12,
+        "CU34": 0,
+        "CU01": 12,
+        "CU08": 12,
+        "CU06": 0
+      },
+      "verification": [
+        {
+          "check": "Planning horizon",
+          "passed": true,
+          "detail": "8 of 8 stints"
+        },
+        {
+          "check": "Five unique players",
+          "passed": true,
+          "detail": "Exactly five in every stint"
+        },
+        {
+          "check": "Known player IDs",
+          "passed": true,
+          "detail": "All decisions map to the supplied roster"
+        },
+        {
+          "check": "Role and shooter coverage",
+          "passed": true,
+          "detail": "Handler, interior qualification and shooter minimum in each stint"
+        },
+        {
+          "check": "Availability and exclusions",
+          "passed": true,
+          "detail": "No unavailable, excluded or fouled-out selections"
+        },
+        {
+          "check": "Next-lineup locks",
+          "passed": true,
+          "detail": "Locks and next-stint exclusions apply only to the next stint"
+        },
+        {
+          "check": "Consecutive playing limit",
+          "passed": true,
+          "detail": "Simulated from actual carried playing history"
+        },
+        {
+          "check": "Required rest",
+          "passed": true,
+          "detail": "Simulated from actual carried bench history"
+        },
+        {
+          "check": "Individual minute bounds",
+          "passed": true,
+          "detail": "Actual plus planned minutes do not exceed caps"
+        },
+        {
+          "check": "Player-minute accounting",
+          "passed": true,
+          "detail": "80 player-minutes; required 80"
+        },
+        {
+          "check": "Raw objective reconciled",
+          "passed": true,
+          "detail": "Recomputed 455.476139 score-minutes"
+        },
+        {
+          "check": "Substitution accounting",
+          "passed": true,
+          "detail": "11 entering players; pregame initial selection excluded"
+        },
+        {
+          "check": "Penalized objective reconciled",
+          "passed": true,
+          "detail": "Recomputed 438.976139 score-minutes"
+        }
+      ]
+    },
+    "single": {
+      "status": "OPTIMAL",
+      "solve_kind": "lineup",
+      "diagnostics": {
+        "solver": "Gurobi",
+        "solver_status": 2,
+        "solver_seconds": 0.0003879070281982422,
+        "variables": 27,
+        "constraints": 49,
+        "wall_seconds": 0.0026611500015860656,
+        "gap": 0,
+        "bound": 58.412161859407995
+      },
+      "lineups": [
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08"
+        ]
+      ],
+      "raw_score_minutes": 58.412161859407995,
+      "objective": 58.412161859407995,
+      "entrants": 0,
+      "minutes": {
+        "CU24": 2,
+        "CU12": 2,
+        "CU05": 0,
+        "CU11": 0,
+        "CU00": 2,
+        "CU34": 0,
+        "CU01": 2,
+        "CU08": 2,
+        "CU06": 0
+      },
+      "verification": [
+        {
+          "check": "Planning horizon",
+          "passed": true,
+          "detail": "1 of 1 stints"
+        },
+        {
+          "check": "Five unique players",
+          "passed": true,
+          "detail": "Exactly five in every stint"
+        },
+        {
+          "check": "Known player IDs",
+          "passed": true,
+          "detail": "All decisions map to the supplied roster"
+        },
+        {
+          "check": "Role and shooter coverage",
+          "passed": true,
+          "detail": "Handler, interior qualification and shooter minimum in each stint"
+        },
+        {
+          "check": "Availability and exclusions",
+          "passed": true,
+          "detail": "No unavailable, excluded or fouled-out selections"
+        },
+        {
+          "check": "Next-lineup locks",
+          "passed": true,
+          "detail": "Locks and next-stint exclusions apply only to the next stint"
+        },
+        {
+          "check": "Consecutive playing limit",
+          "passed": true,
+          "detail": "Simulated from actual carried playing history"
+        },
+        {
+          "check": "Required rest",
+          "passed": true,
+          "detail": "Simulated from actual carried bench history"
+        },
+        {
+          "check": "Individual minute bounds",
+          "passed": true,
+          "detail": "Actual plus planned minutes do not exceed caps"
+        },
+        {
+          "check": "Player-minute accounting",
+          "passed": true,
+          "detail": "10 player-minutes; required 10"
+        },
+        {
+          "check": "Raw objective reconciled",
+          "passed": true,
+          "detail": "Recomputed 58.412162 score-minutes"
+        },
+        {
+          "check": "Substitution accounting",
+          "passed": true,
+          "detail": "0 entering players; pregame initial selection excluded"
+        },
+        {
+          "check": "Penalized objective reconciled",
+          "passed": true,
+          "detail": "Recomputed 58.412162 score-minutes"
+        }
+      ]
+    },
+    "baseline": {
+      "status": "FEASIBLE",
+      "lineups": [
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU34",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU08",
+          "CU06"
+        ],
+        [
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU34",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU01",
+          "CU08",
+          "CU06"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU34"
+        ],
+        [
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08",
+          "CU06"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU34",
+          "CU01"
+        ]
+      ],
+      "minutes": {
+        "CU24": 12,
+        "CU12": 8,
+        "CU05": 8,
+        "CU11": 8,
+        "CU00": 10,
+        "CU34": 8,
+        "CU01": 12,
+        "CU08": 8,
+        "CU06": 6
+      },
+      "raw_score_minutes": 448.26326878743515,
+      "entrants": 27,
+      "objective": 407.76326878743515
+    },
+    "created_at": "2026-12-08T06:43:52.879346+00:00",
+    "elapsed_seconds": 0.16688341699955345,
+    "model_version": "3.0",
+    "data_version": "8db1b545d26df3ea",
+    "next_lineups": [
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        "score": 29.206080929703997
+      },
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU00",
+          "CU01"
+        ],
+        "score": 29.172782391573868
+      },
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU00",
+          "CU01"
+        ],
+        "score": 29.119123056273587
+      },
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU34",
+          "CU01"
+        ],
+        "score": 29.03708547673251
+      },
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU01",
+          "CU08"
+        ],
+        "score": 28.865296838703006
+      }
+    ],
+    "experiment": "robustness",
+    "sensitivity_group": "eafbb6a2-94bd-453b-9884-b63847536bcb"
+  },
+  "eafbb6a2-94bd-453b-9884-b63847536bcb-4": {
+    "name": "Sensitivity · matchup weights ×0.85",
+    "fingerprint": "5138517de0ee729183f990b7dd76bff6c7c624b22b375a851c83a0eb63413660",
+    "inputs": {
+      "players": [
+        {
+          "id": "CU24",
+          "name": "Barrington Hargress",
+          "shooting": 7.66,
+          "creation": 7.67,
+          "security": 7.43,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 3.81,
+          "handler": 1,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU12",
+          "name": "Justin Neely",
+          "shooting": 6.96,
+          "creation": 5.3,
+          "security": 6.01,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 9.54,
+          "handler": 0,
+          "big": 1,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU05",
+          "name": "Josiah Sanders",
+          "shooting": 5.49,
+          "creation": 4.64,
+          "security": 6.08,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.25,
+          "handler": 0,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU11",
+          "name": "Jalin Holland",
+          "shooting": 6.67,
+          "creation": 4.02,
+          "security": 5.53,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.55,
+          "handler": 0,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU00",
+          "name": "Ian Inman",
+          "shooting": 9.06,
+          "creation": 4.39,
+          "security": 5.17,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 4.86,
+          "handler": 0,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU34",
+          "name": "Noah Feddersen",
+          "shooting": 5.55,
+          "creation": 4.11,
+          "security": 5.65,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.76,
+          "handler": 0,
+          "big": 1,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU01",
+          "name": "Alex Dickeson",
+          "shooting": 7.16,
+          "creation": 5.78,
+          "security": 6.99,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.99,
+          "handler": 1,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU08",
+          "name": "Goc Malual",
+          "shooting": 6.42,
+          "creation": 4.34,
+          "security": 4.68,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 6.7,
+          "handler": 0,
+          "big": 1,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU06",
+          "name": "David Gomez",
+          "shooting": 6.3,
+          "creation": 3.74,
+          "security": 4.3,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.47,
+          "handler": 0,
+          "big": 1,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        }
+      ],
+      "config": {
+        "stints": 8,
+        "duration": 2,
+        "max_run": 3,
+        "min_rest": 1,
+        "min_shooters": 2,
+        "continuity": 1.5,
+        "locks": [],
+        "exclusions": [],
+        "next_exclusions": [],
+        "weights": {
+          "shooting": 1,
+          "creation": 1,
+          "security": 0.7441787511459992,
+          "perimeter": 0.9503981244804953,
+          "interior": 0.7751330054905166,
+          "rebounding": 0.6375
+        }
+      },
+      "context": {
+        "opponent_id": "18142",
+        "opponent": "Colorado St.",
+        "strategy": "Matchup response",
+        "roster": "CU official statistics",
+        "include_limited": false,
+        "weight_policy": "Matchup response"
+      }
+    },
+    "result": {
+      "status": "OPTIMAL",
+      "solve_kind": "rotation",
+      "diagnostics": {
+        "solver": "Gurobi",
+        "solver_status": 2,
+        "solver_seconds": 0.06669187545776367,
+        "variables": 216,
+        "constraints": 329,
+        "wall_seconds": 0.07443442499970843,
+        "gap": 0,
+        "bound": 441.1532882767805
+      },
+      "lineups": [
+        [
+          "CU12",
+          "CU05",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU00",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU00",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU00",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU00",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU01",
+          "CU08"
+        ]
+      ],
+      "raw_score_minutes": 457.6532882767805,
+      "objective": 441.1532882767805,
+      "entrants": 11,
+      "minutes": {
+        "CU24": 12,
+        "CU12": 12,
+        "CU05": 10,
+        "CU11": 10,
+        "CU00": 12,
+        "CU34": 0,
+        "CU01": 12,
+        "CU08": 12,
+        "CU06": 0
+      },
+      "verification": [
+        {
+          "check": "Planning horizon",
+          "passed": true,
+          "detail": "8 of 8 stints"
+        },
+        {
+          "check": "Five unique players",
+          "passed": true,
+          "detail": "Exactly five in every stint"
+        },
+        {
+          "check": "Known player IDs",
+          "passed": true,
+          "detail": "All decisions map to the supplied roster"
+        },
+        {
+          "check": "Role and shooter coverage",
+          "passed": true,
+          "detail": "Handler, interior qualification and shooter minimum in each stint"
+        },
+        {
+          "check": "Availability and exclusions",
+          "passed": true,
+          "detail": "No unavailable, excluded or fouled-out selections"
+        },
+        {
+          "check": "Next-lineup locks",
+          "passed": true,
+          "detail": "Locks and next-stint exclusions apply only to the next stint"
+        },
+        {
+          "check": "Consecutive playing limit",
+          "passed": true,
+          "detail": "Simulated from actual carried playing history"
+        },
+        {
+          "check": "Required rest",
+          "passed": true,
+          "detail": "Simulated from actual carried bench history"
+        },
+        {
+          "check": "Individual minute bounds",
+          "passed": true,
+          "detail": "Actual plus planned minutes do not exceed caps"
+        },
+        {
+          "check": "Player-minute accounting",
+          "passed": true,
+          "detail": "80 player-minutes; required 80"
+        },
+        {
+          "check": "Raw objective reconciled",
+          "passed": true,
+          "detail": "Recomputed 457.653288 score-minutes"
+        },
+        {
+          "check": "Substitution accounting",
+          "passed": true,
+          "detail": "11 entering players; pregame initial selection excluded"
+        },
+        {
+          "check": "Penalized objective reconciled",
+          "passed": true,
+          "detail": "Recomputed 441.153288 score-minutes"
+        }
+      ]
+    },
+    "single": {
+      "status": "OPTIMAL",
+      "solve_kind": "lineup",
+      "diagnostics": {
+        "solver": "Gurobi",
+        "solver_status": 2,
+        "solver_seconds": 0.00043892860412597656,
+        "variables": 27,
+        "constraints": 49,
+        "wall_seconds": 0.0025386199995409697,
+        "gap": 0,
+        "bound": 58.783862158860416
+      },
+      "lineups": [
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08"
+        ]
+      ],
+      "raw_score_minutes": 58.783862158860416,
+      "objective": 58.783862158860416,
+      "entrants": 0,
+      "minutes": {
+        "CU24": 2,
+        "CU12": 2,
+        "CU05": 0,
+        "CU11": 0,
+        "CU00": 2,
+        "CU34": 0,
+        "CU01": 2,
+        "CU08": 2,
+        "CU06": 0
+      },
+      "verification": [
+        {
+          "check": "Planning horizon",
+          "passed": true,
+          "detail": "1 of 1 stints"
+        },
+        {
+          "check": "Five unique players",
+          "passed": true,
+          "detail": "Exactly five in every stint"
+        },
+        {
+          "check": "Known player IDs",
+          "passed": true,
+          "detail": "All decisions map to the supplied roster"
+        },
+        {
+          "check": "Role and shooter coverage",
+          "passed": true,
+          "detail": "Handler, interior qualification and shooter minimum in each stint"
+        },
+        {
+          "check": "Availability and exclusions",
+          "passed": true,
+          "detail": "No unavailable, excluded or fouled-out selections"
+        },
+        {
+          "check": "Next-lineup locks",
+          "passed": true,
+          "detail": "Locks and next-stint exclusions apply only to the next stint"
+        },
+        {
+          "check": "Consecutive playing limit",
+          "passed": true,
+          "detail": "Simulated from actual carried playing history"
+        },
+        {
+          "check": "Required rest",
+          "passed": true,
+          "detail": "Simulated from actual carried bench history"
+        },
+        {
+          "check": "Individual minute bounds",
+          "passed": true,
+          "detail": "Actual plus planned minutes do not exceed caps"
+        },
+        {
+          "check": "Player-minute accounting",
+          "passed": true,
+          "detail": "10 player-minutes; required 10"
+        },
+        {
+          "check": "Raw objective reconciled",
+          "passed": true,
+          "detail": "Recomputed 58.783862 score-minutes"
+        },
+        {
+          "check": "Substitution accounting",
+          "passed": true,
+          "detail": "0 entering players; pregame initial selection excluded"
+        },
+        {
+          "check": "Penalized objective reconciled",
+          "passed": true,
+          "detail": "Recomputed 58.783862 score-minutes"
+        }
+      ]
+    },
+    "baseline": {
+      "status": "FEASIBLE",
+      "lineups": [
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU34",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU08",
+          "CU06"
+        ],
+        [
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU34",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU01",
+          "CU08",
+          "CU06"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU34"
+        ],
+        [
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08",
+          "CU06"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU34",
+          "CU01"
+        ]
+      ],
+      "minutes": {
+        "CU24": 12,
+        "CU12": 8,
+        "CU05": 8,
+        "CU11": 8,
+        "CU00": 10,
+        "CU34": 8,
+        "CU01": 12,
+        "CU08": 8,
+        "CU06": 6
+      },
+      "raw_score_minutes": 450.18565294479464,
+      "entrants": 27,
+      "objective": 409.68565294479464
+    },
+    "created_at": "2026-12-08T06:43:52.970648+00:00",
+    "elapsed_seconds": 0.08897151299970574,
+    "model_version": "3.0",
+    "data_version": "8db1b545d26df3ea",
+    "next_lineups": [
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        "score": 29.391931079430208
+      },
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU00",
+          "CU01"
+        ],
+        "score": 29.358532596599776
+      },
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU00",
+          "CU01"
+        ],
+        "score": 29.29157790023337
+      },
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU34",
+          "CU01"
+        ],
+        "score": 29.200555233490896
+      },
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU06"
+        ],
+        "score": 29.042050622775733
+      }
+    ],
+    "experiment": "robustness",
+    "sensitivity_group": "eafbb6a2-94bd-453b-9884-b63847536bcb"
+  },
+  "eafbb6a2-94bd-453b-9884-b63847536bcb-5": {
+    "name": "Sensitivity · matchup weights ×1.15",
+    "fingerprint": "b1cfb874dd9d4054c2d6dda6e670fe38dc23b14317d996238dde759a05d16a88",
+    "inputs": {
+      "players": [
+        {
+          "id": "CU24",
+          "name": "Barrington Hargress",
+          "shooting": 7.66,
+          "creation": 7.67,
+          "security": 7.43,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 3.81,
+          "handler": 1,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU12",
+          "name": "Justin Neely",
+          "shooting": 6.96,
+          "creation": 5.3,
+          "security": 6.01,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 9.54,
+          "handler": 0,
+          "big": 1,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU05",
+          "name": "Josiah Sanders",
+          "shooting": 5.49,
+          "creation": 4.64,
+          "security": 6.08,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.25,
+          "handler": 0,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU11",
+          "name": "Jalin Holland",
+          "shooting": 6.67,
+          "creation": 4.02,
+          "security": 5.53,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.55,
+          "handler": 0,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU00",
+          "name": "Ian Inman",
+          "shooting": 9.06,
+          "creation": 4.39,
+          "security": 5.17,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 4.86,
+          "handler": 0,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU34",
+          "name": "Noah Feddersen",
+          "shooting": 5.55,
+          "creation": 4.11,
+          "security": 5.65,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.76,
+          "handler": 0,
+          "big": 1,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU01",
+          "name": "Alex Dickeson",
+          "shooting": 7.16,
+          "creation": 5.78,
+          "security": 6.99,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.99,
+          "handler": 1,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU08",
+          "name": "Goc Malual",
+          "shooting": 6.42,
+          "creation": 4.34,
+          "security": 4.68,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 6.7,
+          "handler": 0,
+          "big": 1,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU06",
+          "name": "David Gomez",
+          "shooting": 6.3,
+          "creation": 3.74,
+          "security": 4.3,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.47,
+          "handler": 0,
+          "big": 1,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        }
+      ],
+      "config": {
+        "stints": 8,
+        "duration": 2,
+        "max_run": 3,
+        "min_rest": 1,
+        "min_shooters": 2,
+        "continuity": 1.5,
+        "locks": [],
+        "exclusions": [],
+        "next_exclusions": [],
+        "weights": {
+          "shooting": 1,
+          "creation": 1,
+          "security": 1.0068300750798813,
+          "perimeter": 1.2858327566500818,
+          "interior": 1.0487093603695223,
+          "rebounding": 0.8624999999999999
+        }
+      },
+      "context": {
+        "opponent_id": "18142",
+        "opponent": "Colorado St.",
+        "strategy": "Matchup response",
+        "roster": "CU official statistics",
+        "include_limited": false,
+        "weight_policy": "Matchup response"
+      }
+    },
+    "result": {
+      "status": "OPTIMAL",
+      "solve_kind": "rotation",
+      "diagnostics": {
+        "solver": "Gurobi",
+        "solver_status": 2,
+        "solver_seconds": 0.08904600143432617,
+        "variables": 216,
+        "constraints": 329,
+        "wall_seconds": 0.0981563229997846,
+        "gap": 0,
+        "bound": 437.1838457423378
+      },
+      "lineups": [
+        [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU00",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU11",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU12",
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU11",
+          "CU00"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU11",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU12",
+          "CU11",
+          "CU00",
+          "CU01",
+          "CU08"
+        ]
+      ],
+      "raw_score_minutes": 453.68384574233767,
+      "objective": 437.1838457423378,
+      "entrants": 11,
+      "minutes": {
+        "CU24": 12,
+        "CU12": 12,
+        "CU05": 10,
+        "CU11": 10,
+        "CU00": 12,
+        "CU34": 0,
+        "CU01": 12,
+        "CU08": 12,
+        "CU06": 0
+      },
+      "verification": [
+        {
+          "check": "Planning horizon",
+          "passed": true,
+          "detail": "8 of 8 stints"
+        },
+        {
+          "check": "Five unique players",
+          "passed": true,
+          "detail": "Exactly five in every stint"
+        },
+        {
+          "check": "Known player IDs",
+          "passed": true,
+          "detail": "All decisions map to the supplied roster"
+        },
+        {
+          "check": "Role and shooter coverage",
+          "passed": true,
+          "detail": "Handler, interior qualification and shooter minimum in each stint"
+        },
+        {
+          "check": "Availability and exclusions",
+          "passed": true,
+          "detail": "No unavailable, excluded or fouled-out selections"
+        },
+        {
+          "check": "Next-lineup locks",
+          "passed": true,
+          "detail": "Locks and next-stint exclusions apply only to the next stint"
+        },
+        {
+          "check": "Consecutive playing limit",
+          "passed": true,
+          "detail": "Simulated from actual carried playing history"
+        },
+        {
+          "check": "Required rest",
+          "passed": true,
+          "detail": "Simulated from actual carried bench history"
+        },
+        {
+          "check": "Individual minute bounds",
+          "passed": true,
+          "detail": "Actual plus planned minutes do not exceed caps"
+        },
+        {
+          "check": "Player-minute accounting",
+          "passed": true,
+          "detail": "80 player-minutes; required 80"
+        },
+        {
+          "check": "Raw objective reconciled",
+          "passed": true,
+          "detail": "Recomputed 453.683846 score-minutes"
+        },
+        {
+          "check": "Substitution accounting",
+          "passed": true,
+          "detail": "11 entering players; pregame initial selection excluded"
+        },
+        {
+          "check": "Penalized objective reconciled",
+          "passed": true,
+          "detail": "Recomputed 437.183846 score-minutes"
+        }
+      ]
+    },
+    "single": {
+      "status": "OPTIMAL",
+      "solve_kind": "lineup",
+      "diagnostics": {
+        "solver": "Gurobi",
+        "solver_status": 2,
+        "solver_seconds": 0.000537872314453125,
+        "variables": 27,
+        "constraints": 49,
+        "wall_seconds": 0.0027050600001530256,
+        "gap": 0,
+        "bound": 58.10616725097697
+      },
+      "lineups": [
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08"
+        ]
+      ],
+      "raw_score_minutes": 58.10616725097697,
+      "objective": 58.10616725097697,
+      "entrants": 0,
+      "minutes": {
+        "CU24": 2,
+        "CU12": 2,
+        "CU05": 0,
+        "CU11": 0,
+        "CU00": 2,
+        "CU34": 0,
+        "CU01": 2,
+        "CU08": 2,
+        "CU06": 0
+      },
+      "verification": [
+        {
+          "check": "Planning horizon",
+          "passed": true,
+          "detail": "1 of 1 stints"
+        },
+        {
+          "check": "Five unique players",
+          "passed": true,
+          "detail": "Exactly five in every stint"
+        },
+        {
+          "check": "Known player IDs",
+          "passed": true,
+          "detail": "All decisions map to the supplied roster"
+        },
+        {
+          "check": "Role and shooter coverage",
+          "passed": true,
+          "detail": "Handler, interior qualification and shooter minimum in each stint"
+        },
+        {
+          "check": "Availability and exclusions",
+          "passed": true,
+          "detail": "No unavailable, excluded or fouled-out selections"
+        },
+        {
+          "check": "Next-lineup locks",
+          "passed": true,
+          "detail": "Locks and next-stint exclusions apply only to the next stint"
+        },
+        {
+          "check": "Consecutive playing limit",
+          "passed": true,
+          "detail": "Simulated from actual carried playing history"
+        },
+        {
+          "check": "Required rest",
+          "passed": true,
+          "detail": "Simulated from actual carried bench history"
+        },
+        {
+          "check": "Individual minute bounds",
+          "passed": true,
+          "detail": "Actual plus planned minutes do not exceed caps"
+        },
+        {
+          "check": "Player-minute accounting",
+          "passed": true,
+          "detail": "10 player-minutes; required 10"
+        },
+        {
+          "check": "Raw objective reconciled",
+          "passed": true,
+          "detail": "Recomputed 58.106167 score-minutes"
+        },
+        {
+          "check": "Substitution accounting",
+          "passed": true,
+          "detail": "0 entering players; pregame initial selection excluded"
+        },
+        {
+          "check": "Penalized objective reconciled",
+          "passed": true,
+          "detail": "Recomputed 58.106167 score-minutes"
+        }
+      ]
+    },
+    "baseline": {
+      "status": "FEASIBLE",
+      "lineups": [
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU34",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU08",
+          "CU06"
+        ],
+        [
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU34",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU01",
+          "CU08",
+          "CU06"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU34"
+        ],
+        [
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08",
+          "CU06"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU34",
+          "CU01"
+        ]
+      ],
+      "minutes": {
+        "CU24": 12,
+        "CU12": 8,
+        "CU05": 8,
+        "CU11": 8,
+        "CU00": 10,
+        "CU34": 8,
+        "CU01": 12,
+        "CU08": 8,
+        "CU06": 6
+      },
+      "raw_score_minutes": 446.6807056623804,
+      "entrants": 27,
+      "objective": 406.1807056623804
+    },
+    "created_at": "2026-12-08T06:43:53.087055+00:00",
+    "elapsed_seconds": 0.11360398199940391,
+    "model_version": "3.0",
+    "data_version": "8db1b545d26df3ea",
+    "next_lineups": [
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        "score": 29.053083625488487
+      },
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU00",
+          "CU01"
+        ],
+        "score": 29.01986736477239
+      },
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU00",
+          "CU01"
+        ],
+        "score": 28.977153161368342
+      },
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU34",
+          "CU01"
+        ],
+        "score": 28.902512369626365
+      },
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU01",
+          "CU08"
+        ],
+        "score": 28.762552789720047
+      }
+    ],
+    "experiment": "robustness",
+    "sensitivity_group": "eafbb6a2-94bd-453b-9884-b63847536bcb"
+  },
+  "eafbb6a2-94bd-453b-9884-b63847536bcb-6": {
+    "name": "Sensitivity · Hargress defense -1",
+    "fingerprint": "0ec6094d6d0488e489d9f2757cc035d23229ce9aac67c83fa11dedbfdaa821e1",
+    "inputs": {
+      "players": [
+        {
+          "id": "CU24",
+          "name": "Barrington Hargress",
+          "shooting": 7.66,
+          "creation": 7.67,
+          "security": 7.43,
+          "perimeter": 4,
+          "interior": 4,
+          "rebounding": 3.81,
+          "handler": 1,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU12",
+          "name": "Justin Neely",
+          "shooting": 6.96,
+          "creation": 5.3,
+          "security": 6.01,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 9.54,
+          "handler": 0,
+          "big": 1,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU05",
+          "name": "Josiah Sanders",
+          "shooting": 5.49,
+          "creation": 4.64,
+          "security": 6.08,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.25,
+          "handler": 0,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU11",
+          "name": "Jalin Holland",
+          "shooting": 6.67,
+          "creation": 4.02,
+          "security": 5.53,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.55,
+          "handler": 0,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU00",
+          "name": "Ian Inman",
+          "shooting": 9.06,
+          "creation": 4.39,
+          "security": 5.17,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 4.86,
+          "handler": 0,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU34",
+          "name": "Noah Feddersen",
+          "shooting": 5.55,
+          "creation": 4.11,
+          "security": 5.65,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.76,
+          "handler": 0,
+          "big": 1,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU01",
+          "name": "Alex Dickeson",
+          "shooting": 7.16,
+          "creation": 5.78,
+          "security": 6.99,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.99,
+          "handler": 1,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU08",
+          "name": "Goc Malual",
+          "shooting": 6.42,
+          "creation": 4.34,
+          "security": 4.68,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 6.7,
+          "handler": 0,
+          "big": 1,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU06",
+          "name": "David Gomez",
+          "shooting": 6.3,
+          "creation": 3.74,
+          "security": 4.3,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.47,
+          "handler": 0,
+          "big": 1,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        }
+      ],
+      "config": {
+        "stints": 8,
+        "duration": 2,
+        "max_run": 3,
+        "min_rest": 1,
+        "min_shooters": 2,
+        "continuity": 1.5,
+        "locks": [],
+        "exclusions": [],
+        "next_exclusions": [],
+        "weights": {
+          "shooting": 1,
+          "creation": 1,
+          "security": 0.8755044131129402,
+          "perimeter": 1.1181154405652887,
+          "interior": 0.9119211829300196,
+          "rebounding": 0.75
+        }
+      },
+      "context": {
+        "opponent_id": "18142",
+        "opponent": "Colorado St.",
+        "strategy": "Matchup response",
+        "roster": "CU official statistics",
+        "include_limited": false,
+        "weight_policy": "Matchup response"
+      }
+    },
+    "result": {
+      "status": "OPTIMAL",
+      "solve_kind": "rotation",
+      "diagnostics": {
+        "solver": "Gurobi",
+        "solver_status": 2,
+        "solver_seconds": 0.10250997543334961,
+        "variables": 216,
+        "constraints": 329,
+        "wall_seconds": 0.11147134199927677,
+        "gap": 0,
+        "bound": 434.66878107873515
+      },
+      "lineups": [
+        [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU00",
+          "CU01"
+        ],
+        [
+          "CU12",
+          "CU05",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU11",
+          "CU00"
+        ],
+        [
+          "CU12",
+          "CU05",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU11",
+          "CU00",
+          "CU01",
+          "CU08"
+        ]
+      ],
+      "raw_score_minutes": 451.16878107873515,
+      "objective": 434.66878107873515,
+      "entrants": 11,
+      "minutes": {
+        "CU24": 12,
+        "CU12": 12,
+        "CU05": 10,
+        "CU11": 10,
+        "CU00": 12,
+        "CU34": 0,
+        "CU01": 12,
+        "CU08": 12,
+        "CU06": 0
+      },
+      "verification": [
+        {
+          "check": "Planning horizon",
+          "passed": true,
+          "detail": "8 of 8 stints"
+        },
+        {
+          "check": "Five unique players",
+          "passed": true,
+          "detail": "Exactly five in every stint"
+        },
+        {
+          "check": "Known player IDs",
+          "passed": true,
+          "detail": "All decisions map to the supplied roster"
+        },
+        {
+          "check": "Role and shooter coverage",
+          "passed": true,
+          "detail": "Handler, interior qualification and shooter minimum in each stint"
+        },
+        {
+          "check": "Availability and exclusions",
+          "passed": true,
+          "detail": "No unavailable, excluded or fouled-out selections"
+        },
+        {
+          "check": "Next-lineup locks",
+          "passed": true,
+          "detail": "Locks and next-stint exclusions apply only to the next stint"
+        },
+        {
+          "check": "Consecutive playing limit",
+          "passed": true,
+          "detail": "Simulated from actual carried playing history"
+        },
+        {
+          "check": "Required rest",
+          "passed": true,
+          "detail": "Simulated from actual carried bench history"
+        },
+        {
+          "check": "Individual minute bounds",
+          "passed": true,
+          "detail": "Actual plus planned minutes do not exceed caps"
+        },
+        {
+          "check": "Player-minute accounting",
+          "passed": true,
+          "detail": "80 player-minutes; required 80"
+        },
+        {
+          "check": "Raw objective reconciled",
+          "passed": true,
+          "detail": "Recomputed 451.168781 score-minutes"
+        },
+        {
+          "check": "Substitution accounting",
+          "passed": true,
+          "detail": "11 entering players; pregame initial selection excluded"
+        },
+        {
+          "check": "Penalized objective reconciled",
+          "passed": true,
+          "detail": "Recomputed 434.668781 score-minutes"
+        }
+      ]
+    },
+    "single": {
+      "status": "OPTIMAL",
+      "solve_kind": "lineup",
+      "diagnostics": {
+        "solver": "Gurobi",
+        "solver_status": 2,
+        "solver_seconds": 0.0007839202880859375,
+        "variables": 27,
+        "constraints": 49,
+        "wall_seconds": 0.0042237390007358044,
+        "gap": 0,
+        "bound": 57.694268872563796
+      },
+      "lineups": [
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08"
+        ]
+      ],
+      "raw_score_minutes": 57.694268872563796,
+      "objective": 57.694268872563796,
+      "entrants": 0,
+      "minutes": {
+        "CU24": 2,
+        "CU12": 2,
+        "CU05": 0,
+        "CU11": 0,
+        "CU00": 2,
+        "CU34": 0,
+        "CU01": 2,
+        "CU08": 2,
+        "CU06": 0
+      },
+      "verification": [
+        {
+          "check": "Planning horizon",
+          "passed": true,
+          "detail": "1 of 1 stints"
+        },
+        {
+          "check": "Five unique players",
+          "passed": true,
+          "detail": "Exactly five in every stint"
+        },
+        {
+          "check": "Known player IDs",
+          "passed": true,
+          "detail": "All decisions map to the supplied roster"
+        },
+        {
+          "check": "Role and shooter coverage",
+          "passed": true,
+          "detail": "Handler, interior qualification and shooter minimum in each stint"
+        },
+        {
+          "check": "Availability and exclusions",
+          "passed": true,
+          "detail": "No unavailable, excluded or fouled-out selections"
+        },
+        {
+          "check": "Next-lineup locks",
+          "passed": true,
+          "detail": "Locks and next-stint exclusions apply only to the next stint"
+        },
+        {
+          "check": "Consecutive playing limit",
+          "passed": true,
+          "detail": "Simulated from actual carried playing history"
+        },
+        {
+          "check": "Required rest",
+          "passed": true,
+          "detail": "Simulated from actual carried bench history"
+        },
+        {
+          "check": "Individual minute bounds",
+          "passed": true,
+          "detail": "Actual plus planned minutes do not exceed caps"
+        },
+        {
+          "check": "Player-minute accounting",
+          "passed": true,
+          "detail": "10 player-minutes; required 10"
+        },
+        {
+          "check": "Raw objective reconciled",
+          "passed": true,
+          "detail": "Recomputed 57.694269 score-minutes"
+        },
+        {
+          "check": "Substitution accounting",
+          "passed": true,
+          "detail": "0 entering players; pregame initial selection excluded"
+        },
+        {
+          "check": "Penalized objective reconciled",
+          "passed": true,
+          "detail": "Recomputed 57.694269 score-minutes"
+        }
+      ]
+    },
+    "baseline": {
+      "status": "FEASIBLE",
+      "lineups": [
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU34",
+          "CU01"
+        ],
+        [
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08",
+          "CU06"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU34"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU01",
+          "CU08",
+          "CU06"
+        ],
+        [
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU34",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU08",
+          "CU06"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU34",
+          "CU01"
+        ]
+      ],
+      "minutes": {
+        "CU24": 12,
+        "CU12": 8,
+        "CU05": 8,
+        "CU11": 8,
+        "CU00": 10,
+        "CU34": 8,
+        "CU01": 12,
+        "CU08": 8,
+        "CU06": 6
+      },
+      "raw_score_minutes": 443.95591086636995,
+      "entrants": 27,
+      "objective": 403.45591086636995
+    },
+    "created_at": "2026-12-08T06:43:53.219922+00:00",
+    "elapsed_seconds": 0.13014059099987207,
+    "model_version": "3.0",
+    "data_version": "8db1b545d26df3ea",
+    "next_lineups": [
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        "score": 28.847134436281898
+      },
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU00",
+          "CU01"
+        ],
+        "score": 28.813835898151773
+      },
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU00",
+          "CU01"
+        ],
+        "score": 28.760176562851488
+      },
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU34",
+          "CU01"
+        ],
+        "score": 28.67813898331041
+      },
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU01",
+          "CU08"
+        ],
+        "score": 28.506350345280907
+      }
+    ],
+    "experiment": "robustness",
+    "sensitivity_group": "eafbb6a2-94bd-453b-9884-b63847536bcb"
+  },
+  "eafbb6a2-94bd-453b-9884-b63847536bcb-7": {
+    "name": "Sensitivity · Hargress defense +1",
+    "fingerprint": "ebe9b0906b63c21bdb2fe3f10cc2f16824e3a10fa2dd3448c349146099185083",
+    "inputs": {
+      "players": [
+        {
+          "id": "CU24",
+          "name": "Barrington Hargress",
+          "shooting": 7.66,
+          "creation": 7.67,
+          "security": 7.43,
+          "perimeter": 6,
+          "interior": 6,
+          "rebounding": 3.81,
+          "handler": 1,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU12",
+          "name": "Justin Neely",
+          "shooting": 6.96,
+          "creation": 5.3,
+          "security": 6.01,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 9.54,
+          "handler": 0,
+          "big": 1,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU05",
+          "name": "Josiah Sanders",
+          "shooting": 5.49,
+          "creation": 4.64,
+          "security": 6.08,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.25,
+          "handler": 0,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU11",
+          "name": "Jalin Holland",
+          "shooting": 6.67,
+          "creation": 4.02,
+          "security": 5.53,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.55,
+          "handler": 0,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU00",
+          "name": "Ian Inman",
+          "shooting": 9.06,
+          "creation": 4.39,
+          "security": 5.17,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 4.86,
+          "handler": 0,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU34",
+          "name": "Noah Feddersen",
+          "shooting": 5.55,
+          "creation": 4.11,
+          "security": 5.65,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.76,
+          "handler": 0,
+          "big": 1,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU01",
+          "name": "Alex Dickeson",
+          "shooting": 7.16,
+          "creation": 5.78,
+          "security": 6.99,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.99,
+          "handler": 1,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU08",
+          "name": "Goc Malual",
+          "shooting": 6.42,
+          "creation": 4.34,
+          "security": 4.68,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 6.7,
+          "handler": 0,
+          "big": 1,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU06",
+          "name": "David Gomez",
+          "shooting": 6.3,
+          "creation": 3.74,
+          "security": 4.3,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.47,
+          "handler": 0,
+          "big": 1,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        }
+      ],
+      "config": {
+        "stints": 8,
+        "duration": 2,
+        "max_run": 3,
+        "min_rest": 1,
+        "min_shooters": 2,
+        "continuity": 1.5,
+        "locks": [],
+        "exclusions": [],
+        "next_exclusions": [],
+        "weights": {
+          "shooting": 1,
+          "creation": 1,
+          "security": 0.8755044131129402,
+          "perimeter": 1.1181154405652887,
+          "interior": 0.9119211829300196,
+          "rebounding": 0.75
+        }
+      },
+      "context": {
+        "opponent_id": "18142",
+        "opponent": "Colorado St.",
+        "strategy": "Matchup response",
+        "roster": "CU official statistics",
+        "include_limited": false,
+        "weight_policy": "Matchup response"
+      }
+    },
+    "result": {
+      "status": "OPTIMAL",
+      "solve_kind": "rotation",
+      "diagnostics": {
+        "solver": "Gurobi",
+        "solver_status": 2,
+        "solver_seconds": 0.08842206001281738,
+        "variables": 216,
+        "constraints": 329,
+        "wall_seconds": 0.09691947300052561,
+        "gap": 0,
+        "bound": 443.28349692086556
+      },
+      "lineups": [
+        [
+          "CU12",
+          "CU05",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU00",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU00",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU00",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU00",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU01",
+          "CU08"
+        ]
+      ],
+      "raw_score_minutes": 459.7834969208655,
+      "objective": 443.28349692086556,
+      "entrants": 11,
+      "minutes": {
+        "CU24": 12,
+        "CU12": 12,
+        "CU05": 10,
+        "CU11": 10,
+        "CU00": 12,
+        "CU34": 0,
+        "CU01": 12,
+        "CU08": 12,
+        "CU06": 0
+      },
+      "verification": [
+        {
+          "check": "Planning horizon",
+          "passed": true,
+          "detail": "8 of 8 stints"
+        },
+        {
+          "check": "Five unique players",
+          "passed": true,
+          "detail": "Exactly five in every stint"
+        },
+        {
+          "check": "Known player IDs",
+          "passed": true,
+          "detail": "All decisions map to the supplied roster"
+        },
+        {
+          "check": "Role and shooter coverage",
+          "passed": true,
+          "detail": "Handler, interior qualification and shooter minimum in each stint"
+        },
+        {
+          "check": "Availability and exclusions",
+          "passed": true,
+          "detail": "No unavailable, excluded or fouled-out selections"
+        },
+        {
+          "check": "Next-lineup locks",
+          "passed": true,
+          "detail": "Locks and next-stint exclusions apply only to the next stint"
+        },
+        {
+          "check": "Consecutive playing limit",
+          "passed": true,
+          "detail": "Simulated from actual carried playing history"
+        },
+        {
+          "check": "Required rest",
+          "passed": true,
+          "detail": "Simulated from actual carried bench history"
+        },
+        {
+          "check": "Individual minute bounds",
+          "passed": true,
+          "detail": "Actual plus planned minutes do not exceed caps"
+        },
+        {
+          "check": "Player-minute accounting",
+          "passed": true,
+          "detail": "80 player-minutes; required 80"
+        },
+        {
+          "check": "Raw objective reconciled",
+          "passed": true,
+          "detail": "Recomputed 459.783497 score-minutes"
+        },
+        {
+          "check": "Substitution accounting",
+          "passed": true,
+          "detail": "11 entering players; pregame initial selection excluded"
+        },
+        {
+          "check": "Penalized objective reconciled",
+          "passed": true,
+          "detail": "Recomputed 443.283497 score-minutes"
+        }
+      ]
+    },
+    "single": {
+      "status": "OPTIMAL",
+      "solve_kind": "lineup",
+      "diagnostics": {
+        "solver": "Gurobi",
+        "solver_status": 2,
+        "solver_seconds": 0.0006449222564697266,
+        "variables": 27,
+        "constraints": 49,
+        "wall_seconds": 0.004132690000915318,
+        "gap": 0,
+        "bound": 59.13005484625219
+      },
+      "lineups": [
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08"
+        ]
+      ],
+      "raw_score_minutes": 59.13005484625219,
+      "objective": 59.13005484625219,
+      "entrants": 0,
+      "minutes": {
+        "CU24": 2,
+        "CU12": 2,
+        "CU05": 0,
+        "CU11": 0,
+        "CU00": 2,
+        "CU34": 0,
+        "CU01": 2,
+        "CU08": 2,
+        "CU06": 0
+      },
+      "verification": [
+        {
+          "check": "Planning horizon",
+          "passed": true,
+          "detail": "1 of 1 stints"
+        },
+        {
+          "check": "Five unique players",
+          "passed": true,
+          "detail": "Exactly five in every stint"
+        },
+        {
+          "check": "Known player IDs",
+          "passed": true,
+          "detail": "All decisions map to the supplied roster"
+        },
+        {
+          "check": "Role and shooter coverage",
+          "passed": true,
+          "detail": "Handler, interior qualification and shooter minimum in each stint"
+        },
+        {
+          "check": "Availability and exclusions",
+          "passed": true,
+          "detail": "No unavailable, excluded or fouled-out selections"
+        },
+        {
+          "check": "Next-lineup locks",
+          "passed": true,
+          "detail": "Locks and next-stint exclusions apply only to the next stint"
+        },
+        {
+          "check": "Consecutive playing limit",
+          "passed": true,
+          "detail": "Simulated from actual carried playing history"
+        },
+        {
+          "check": "Required rest",
+          "passed": true,
+          "detail": "Simulated from actual carried bench history"
+        },
+        {
+          "check": "Individual minute bounds",
+          "passed": true,
+          "detail": "Actual plus planned minutes do not exceed caps"
+        },
+        {
+          "check": "Player-minute accounting",
+          "passed": true,
+          "detail": "10 player-minutes; required 10"
+        },
+        {
+          "check": "Raw objective reconciled",
+          "passed": true,
+          "detail": "Recomputed 59.130055 score-minutes"
+        },
+        {
+          "check": "Substitution accounting",
+          "passed": true,
+          "detail": "0 entering players; pregame initial selection excluded"
+        },
+        {
+          "check": "Penalized objective reconciled",
+          "passed": true,
+          "detail": "Recomputed 59.130055 score-minutes"
+        }
+      ]
+    },
+    "baseline": {
+      "status": "FEASIBLE",
+      "lineups": [
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU34",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU08",
+          "CU06"
+        ],
+        [
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU34",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU01",
+          "CU08",
+          "CU06"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU34"
+        ],
+        [
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08",
+          "CU06"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU34",
+          "CU01"
+        ]
+      ],
+      "minutes": {
+        "CU24": 12,
+        "CU12": 8,
+        "CU05": 8,
+        "CU11": 8,
+        "CU00": 10,
+        "CU34": 8,
+        "CU01": 12,
+        "CU08": 8,
+        "CU06": 6
+      },
+      "raw_score_minutes": 452.5706267085003,
+      "entrants": 27,
+      "objective": 412.0706267085003
+    },
+    "created_at": "2026-12-08T06:43:53.342476+00:00",
+    "elapsed_seconds": 0.11853482100013935,
+    "model_version": "3.0",
+    "data_version": "8db1b545d26df3ea",
+    "next_lineups": [
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        "score": 29.565027423126097
+      },
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU00",
+          "CU01"
+        ],
+        "score": 29.531728884995967
+      },
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU00",
+          "CU01"
+        ],
+        "score": 29.478069549695682
+      },
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU34",
+          "CU01"
+        ],
+        "score": 29.39603197015461
+      },
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU01",
+          "CU08"
+        ],
+        "score": 29.224243332125106
+      }
+    ],
+    "experiment": "robustness",
+    "sensitivity_group": "eafbb6a2-94bd-453b-9884-b63847536bcb"
+  },
+  "eafbb6a2-94bd-453b-9884-b63847536bcb-8": {
+    "name": "Sensitivity · every minute cap −2",
+    "fingerprint": "c189bc2e0e1ff068fcc91b62fcff3e065e9154fe21411ab13ee454513f501133",
+    "inputs": {
+      "players": [
+        {
+          "id": "CU24",
+          "name": "Barrington Hargress",
+          "shooting": 7.66,
+          "creation": 7.67,
+          "security": 7.43,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 3.81,
+          "handler": 1,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 30,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU12",
+          "name": "Justin Neely",
+          "shooting": 6.96,
+          "creation": 5.3,
+          "security": 6.01,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 9.54,
+          "handler": 0,
+          "big": 1,
+          "available": 1,
+          "minutes_cap": 30,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU05",
+          "name": "Josiah Sanders",
+          "shooting": 5.49,
+          "creation": 4.64,
+          "security": 6.08,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.25,
+          "handler": 0,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 30,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU11",
+          "name": "Jalin Holland",
+          "shooting": 6.67,
+          "creation": 4.02,
+          "security": 5.53,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.55,
+          "handler": 0,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 30,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU00",
+          "name": "Ian Inman",
+          "shooting": 9.06,
+          "creation": 4.39,
+          "security": 5.17,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 4.86,
+          "handler": 0,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 30,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU34",
+          "name": "Noah Feddersen",
+          "shooting": 5.55,
+          "creation": 4.11,
+          "security": 5.65,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.76,
+          "handler": 0,
+          "big": 1,
+          "available": 1,
+          "minutes_cap": 30,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU01",
+          "name": "Alex Dickeson",
+          "shooting": 7.16,
+          "creation": 5.78,
+          "security": 6.99,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.99,
+          "handler": 1,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 30,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU08",
+          "name": "Goc Malual",
+          "shooting": 6.42,
+          "creation": 4.34,
+          "security": 4.68,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 6.7,
+          "handler": 0,
+          "big": 1,
+          "available": 1,
+          "minutes_cap": 30,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU06",
+          "name": "David Gomez",
+          "shooting": 6.3,
+          "creation": 3.74,
+          "security": 4.3,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.47,
+          "handler": 0,
+          "big": 1,
+          "available": 1,
+          "minutes_cap": 30,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        }
+      ],
+      "config": {
+        "stints": 8,
+        "duration": 2,
+        "max_run": 3,
+        "min_rest": 1,
+        "min_shooters": 2,
+        "continuity": 1.5,
+        "locks": [],
+        "exclusions": [],
+        "next_exclusions": [],
+        "weights": {
+          "shooting": 1,
+          "creation": 1,
+          "security": 0.8755044131129402,
+          "perimeter": 1.1181154405652887,
+          "interior": 0.9119211829300196,
+          "rebounding": 0.75
+        }
+      },
+      "context": {
+        "opponent_id": "18142",
+        "opponent": "Colorado St.",
+        "strategy": "Matchup response",
+        "roster": "CU official statistics",
+        "include_limited": false,
+        "weight_policy": "Matchup response"
+      }
+    },
+    "result": {
+      "status": "OPTIMAL",
+      "solve_kind": "rotation",
+      "diagnostics": {
+        "solver": "Gurobi",
+        "solver_status": 2,
+        "solver_seconds": 0.1268749237060547,
+        "variables": 216,
+        "constraints": 329,
+        "wall_seconds": 0.1383718389988644,
+        "gap": 0,
+        "bound": 438.97613899980036
+      },
+      "lineups": [
+        [
+          "CU12",
+          "CU05",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU00",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU08"
+        ],
+        [
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU00",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU00",
+          "CU08"
+        ]
+      ],
+      "raw_score_minutes": 455.47613899980036,
+      "objective": 438.97613899980036,
+      "entrants": 11,
+      "minutes": {
+        "CU24": 12,
+        "CU12": 12,
+        "CU05": 10,
+        "CU11": 10,
+        "CU00": 12,
+        "CU34": 0,
+        "CU01": 12,
+        "CU08": 12,
+        "CU06": 0
+      },
+      "verification": [
+        {
+          "check": "Planning horizon",
+          "passed": true,
+          "detail": "8 of 8 stints"
+        },
+        {
+          "check": "Five unique players",
+          "passed": true,
+          "detail": "Exactly five in every stint"
+        },
+        {
+          "check": "Known player IDs",
+          "passed": true,
+          "detail": "All decisions map to the supplied roster"
+        },
+        {
+          "check": "Role and shooter coverage",
+          "passed": true,
+          "detail": "Handler, interior qualification and shooter minimum in each stint"
+        },
+        {
+          "check": "Availability and exclusions",
+          "passed": true,
+          "detail": "No unavailable, excluded or fouled-out selections"
+        },
+        {
+          "check": "Next-lineup locks",
+          "passed": true,
+          "detail": "Locks and next-stint exclusions apply only to the next stint"
+        },
+        {
+          "check": "Consecutive playing limit",
+          "passed": true,
+          "detail": "Simulated from actual carried playing history"
+        },
+        {
+          "check": "Required rest",
+          "passed": true,
+          "detail": "Simulated from actual carried bench history"
+        },
+        {
+          "check": "Individual minute bounds",
+          "passed": true,
+          "detail": "Actual plus planned minutes do not exceed caps"
+        },
+        {
+          "check": "Player-minute accounting",
+          "passed": true,
+          "detail": "80 player-minutes; required 80"
+        },
+        {
+          "check": "Raw objective reconciled",
+          "passed": true,
+          "detail": "Recomputed 455.476139 score-minutes"
+        },
+        {
+          "check": "Substitution accounting",
+          "passed": true,
+          "detail": "11 entering players; pregame initial selection excluded"
+        },
+        {
+          "check": "Penalized objective reconciled",
+          "passed": true,
+          "detail": "Recomputed 438.976139 score-minutes"
+        }
+      ]
+    },
+    "single": {
+      "status": "OPTIMAL",
+      "solve_kind": "lineup",
+      "diagnostics": {
+        "solver": "Gurobi",
+        "solver_status": 2,
+        "solver_seconds": 0.0005788803100585938,
+        "variables": 27,
+        "constraints": 49,
+        "wall_seconds": 0.0035574800003814744,
+        "gap": 0,
+        "bound": 58.412161859407995
+      },
+      "lineups": [
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08"
+        ]
+      ],
+      "raw_score_minutes": 58.412161859407995,
+      "objective": 58.412161859407995,
+      "entrants": 0,
+      "minutes": {
+        "CU24": 2,
+        "CU12": 2,
+        "CU05": 0,
+        "CU11": 0,
+        "CU00": 2,
+        "CU34": 0,
+        "CU01": 2,
+        "CU08": 2,
+        "CU06": 0
+      },
+      "verification": [
+        {
+          "check": "Planning horizon",
+          "passed": true,
+          "detail": "1 of 1 stints"
+        },
+        {
+          "check": "Five unique players",
+          "passed": true,
+          "detail": "Exactly five in every stint"
+        },
+        {
+          "check": "Known player IDs",
+          "passed": true,
+          "detail": "All decisions map to the supplied roster"
+        },
+        {
+          "check": "Role and shooter coverage",
+          "passed": true,
+          "detail": "Handler, interior qualification and shooter minimum in each stint"
+        },
+        {
+          "check": "Availability and exclusions",
+          "passed": true,
+          "detail": "No unavailable, excluded or fouled-out selections"
+        },
+        {
+          "check": "Next-lineup locks",
+          "passed": true,
+          "detail": "Locks and next-stint exclusions apply only to the next stint"
+        },
+        {
+          "check": "Consecutive playing limit",
+          "passed": true,
+          "detail": "Simulated from actual carried playing history"
+        },
+        {
+          "check": "Required rest",
+          "passed": true,
+          "detail": "Simulated from actual carried bench history"
+        },
+        {
+          "check": "Individual minute bounds",
+          "passed": true,
+          "detail": "Actual plus planned minutes do not exceed caps"
+        },
+        {
+          "check": "Player-minute accounting",
+          "passed": true,
+          "detail": "10 player-minutes; required 10"
+        },
+        {
+          "check": "Raw objective reconciled",
+          "passed": true,
+          "detail": "Recomputed 58.412162 score-minutes"
+        },
+        {
+          "check": "Substitution accounting",
+          "passed": true,
+          "detail": "0 entering players; pregame initial selection excluded"
+        },
+        {
+          "check": "Penalized objective reconciled",
+          "passed": true,
+          "detail": "Recomputed 58.412162 score-minutes"
+        }
+      ]
+    },
+    "baseline": {
+      "status": "FEASIBLE",
+      "lineups": [
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU34",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU08",
+          "CU06"
+        ],
+        [
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU34",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU01",
+          "CU08",
+          "CU06"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU34"
+        ],
+        [
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08",
+          "CU06"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU34",
+          "CU01"
+        ]
+      ],
+      "minutes": {
+        "CU24": 12,
+        "CU12": 8,
+        "CU05": 8,
+        "CU11": 8,
+        "CU00": 10,
+        "CU34": 8,
+        "CU01": 12,
+        "CU08": 8,
+        "CU06": 6
+      },
+      "raw_score_minutes": 448.26326878743515,
+      "entrants": 27,
+      "objective": 407.76326878743515
+    },
+    "created_at": "2026-12-08T06:43:53.501545+00:00",
+    "elapsed_seconds": 0.1562153880004189,
+    "model_version": "3.0",
+    "data_version": "8db1b545d26df3ea",
+    "next_lineups": [
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        "score": 29.206080929703997
+      },
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU00",
+          "CU01"
+        ],
+        "score": 29.172782391573868
+      },
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU00",
+          "CU01"
+        ],
+        "score": 29.119123056273587
+      },
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU34",
+          "CU01"
+        ],
+        "score": 29.03708547673251
+      },
+      {
+        "players": [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU01",
+          "CU08"
+        ],
+        "score": 28.865296838703006
+      }
+    ],
+    "experiment": "robustness",
+    "sensitivity_group": "eafbb6a2-94bd-453b-9884-b63847536bcb"
+  },
+  "7297d28b-226c-4232-89eb-0957b140927d-9": {
+    "name": "Matchup fit response",
+    "fingerprint": "15cea5a22c976786e4df8be592cb88366de35c4066d2354ffc9ea444eca7c063",
+    "inputs": {
+      "players": [
+        {
+          "id": "CU24",
+          "name": "Barrington Hargress",
+          "shooting": 7.66,
+          "creation": 7.67,
+          "security": 7.43,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 3.81,
+          "handler": 1,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU12",
+          "name": "Justin Neely",
+          "shooting": 6.96,
+          "creation": 5.3,
+          "security": 6.01,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 9.54,
+          "handler": 0,
+          "big": 1,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU05",
+          "name": "Josiah Sanders",
+          "shooting": 5.49,
+          "creation": 4.64,
+          "security": 6.08,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.25,
+          "handler": 0,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU11",
+          "name": "Jalin Holland",
+          "shooting": 6.67,
+          "creation": 4.02,
+          "security": 5.53,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.55,
+          "handler": 0,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU00",
+          "name": "Ian Inman",
+          "shooting": 9.06,
+          "creation": 4.39,
+          "security": 5.17,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 4.86,
+          "handler": 0,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU34",
+          "name": "Noah Feddersen",
+          "shooting": 5.55,
+          "creation": 4.11,
+          "security": 5.65,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.76,
+          "handler": 0,
+          "big": 1,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU01",
+          "name": "Alex Dickeson",
+          "shooting": 7.16,
+          "creation": 5.78,
+          "security": 6.99,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.99,
+          "handler": 1,
+          "big": 0,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU08",
+          "name": "Goc Malual",
+          "shooting": 6.42,
+          "creation": 4.34,
+          "security": 4.68,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 6.7,
+          "handler": 0,
+          "big": 1,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        },
+        {
+          "id": "CU06",
+          "name": "David Gomez",
+          "shooting": 6.3,
+          "creation": 3.74,
+          "security": 4.3,
+          "perimeter": 5,
+          "interior": 5,
+          "rebounding": 5.47,
+          "handler": 0,
+          "big": 1,
+          "available": 1,
+          "minutes_cap": 32,
+          "minutes_played": 0,
+          "prior_run": 0,
+          "prior_rest": 3,
+          "fouls": 0
+        }
+      ],
+      "config": {
+        "stints": 8,
+        "duration": 2,
+        "max_run": 3,
+        "min_rest": 1,
+        "min_shooters": 5,
+        "continuity": 1.5,
+        "locks": [],
+        "exclusions": [],
+        "next_exclusions": [],
+        "weights": {
+          "shooting": 1,
+          "creation": 1,
+          "security": 0.8755044131129402,
+          "perimeter": 1.1181154405652887,
+          "interior": 0.9119211829300196,
+          "rebounding": 0.75
+        }
+      },
+      "context": {
+        "opponent_id": "18142",
+        "opponent": "Colorado St.",
+        "strategy": "Matchup response",
+        "roster": "CU official statistics",
+        "include_limited": false,
+        "weight_policy": "Matchup response"
+      }
+    },
+    "result": {
+      "status": "INFEASIBLE",
+      "diagnostics": {
+        "solver": "Gurobi",
+        "solver_status": 3,
+        "solver_seconds": 0.0003719329833984375,
+        "variables": 216,
+        "constraints": 329,
+        "wall_seconds": 0.010096940000948962
+      },
+      "conflicts": [
+        "shooters_stint_0"
+      ]
+    },
+    "single": {
+      "status": "INFEASIBLE",
+      "diagnostics": {
+        "solver": "Gurobi",
+        "solver_status": 3,
+        "solver_seconds": 0.00010800361633300781,
+        "variables": 27,
+        "constraints": 49,
+        "wall_seconds": 0.0022946790013520513
+      },
+      "conflicts": [
+        "shooters_stint_0"
+      ]
+    },
+    "baseline": {
+      "status": "INFEASIBLE",
+      "completed_stints": 0,
+      "message": "Heuristic ran out of feasible next lineups; no full-plan improvement claimed."
+    },
+    "created_at": "2026-12-08T06:44:27.125063+00:00",
+    "elapsed_seconds": 0.015732169000330032,
+    "model_version": "3.0",
+    "data_version": "8db1b545d26df3ea",
+    "next_lineups": []
+  }
+}

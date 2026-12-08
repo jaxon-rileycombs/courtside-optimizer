@@ -14,10 +14,12 @@ The application now includes the audited season-intelligence layer and an update
 
 Track B is due on Canvas Thursday, December 10, 2026. Submit the app source, saved data, dependency files, README, a 3–5-page memo, a 10–15-minute live screen demonstration and a brief AI-use statement. A private GitHub link supplements the uploaded package and requires collaborator access. The supplied guidelines conflict on overall course weight (20% on page 1 / 15% on page 6); confirm that detail with the instructor.
 
+See [the final audit](docs/FINAL_AUDIT.md) and its committed JSON/test evidence before presenting. The source package includes the corrected application and named memo.
+
 ## Prepared
 
 - Custom React coaching workstation served by Streamlit/Gurobi: direct player manipulation, manual five, synchronized playback/timeline, player profiles, common-reference strategy rankings and continuity sweeps. The original release remains recoverable.
-- Exact mathematical formulation, thirteen per-solution audit checks, 31 Python tests and four frontend reconciliation tests, original-objective regressions and browser QA.
+- Exact mathematical formulation, thirteen per-solution audit checks, 50 Python tests and ten frontend reconciliation tests, original-objective regressions and browser QA.
 - Official CU counts through December 5, nine reconstructed games and one verified game sample per opponent, with sources and transformations.
 - Reproducible baseline, workload, continuity, opponent, regulation and infeasible experiments. Common-reference comparisons prevent invalid raw-objective claims.
 - Final five-page technical memo in `technical-memo.pdf`, searchable text, approved layout source and regeneration script.

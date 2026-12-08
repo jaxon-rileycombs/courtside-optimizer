@@ -97,3 +97,5 @@ The final iteration is complete. Historical context and linked assets have expli
 Team members should review and understand the model, record a 10–15-minute live demonstration and submit the package. A recording has **not** been created. Add collaborators through GitHub settings; the private source repository requires access. The live app remains shareable.
 
 The final memo names Jaxon Riley Combs, James McKenzie, and Bashar Alallawi. Its approved five-page layout is `tools/memo-layout.pdf`; regenerate the named PDF and searchable text with `python tools/build_memo.py` after installing `requirements-docs.txt`. The text export is for reference; edit the layout source for prose or equation revisions.
+
+[Final functional and mathematical audit](docs/FINAL_AUDIT.md) documents the live control checks, five corrected defects, 35 saved Gurobi scenarios, refresh evidence and independent-test boundaries. Reproduce it with `python tools/audit_final.py --output final-audit.json`. The pre-audit release remains recoverable at `courtside-v4-pre-audit`.
