@@ -1,5 +1,7 @@
 # Model, data dictionary, and decision scope
 
+CU official-statistics mode is now the app default. The formulation below is shared by both modes. The fictional data description remains applicable to the demonstration only; see [DATA.md](DATA.md) for CU data, derived ratings, source dates, initial role hypotheses, and verified historical rotations.
+
 ## Decision and intended user
 
 A coach selects a legal next five and plans substitutions over a short remaining-game horizon. The objective measures how well lineups fit explicit scouting priorities while accounting for scarce player minutes, fatigue proxies, and continuity. The coach can override the plan and record actual completed play before replanning.

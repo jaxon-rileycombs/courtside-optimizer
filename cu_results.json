@@ -1,0 +1,2920 @@
+{
+  "Balanced": {
+    "players": [
+      {
+        "id": "CU24",
+        "name": "Barrington Hargress",
+        "shooting": 7.66,
+        "creation": 7.67,
+        "security": 7.43,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 3.81,
+        "handler": 1,
+        "big": 0,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU12",
+        "name": "Justin Neely",
+        "shooting": 6.96,
+        "creation": 5.3,
+        "security": 6.01,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 9.54,
+        "handler": 0,
+        "big": 1,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU05",
+        "name": "Josiah Sanders",
+        "shooting": 5.49,
+        "creation": 4.64,
+        "security": 6.08,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 5.25,
+        "handler": 0,
+        "big": 0,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU11",
+        "name": "Jalin Holland",
+        "shooting": 6.67,
+        "creation": 4.02,
+        "security": 5.53,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 5.55,
+        "handler": 0,
+        "big": 0,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU00",
+        "name": "Ian Inman",
+        "shooting": 9.06,
+        "creation": 4.39,
+        "security": 5.17,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 4.86,
+        "handler": 0,
+        "big": 0,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU34",
+        "name": "Noah Feddersen",
+        "shooting": 5.55,
+        "creation": 4.11,
+        "security": 5.65,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 5.76,
+        "handler": 0,
+        "big": 1,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU01",
+        "name": "Alex Dickeson",
+        "shooting": 7.16,
+        "creation": 5.78,
+        "security": 6.99,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 5.99,
+        "handler": 1,
+        "big": 0,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU08",
+        "name": "Goc Malual",
+        "shooting": 6.42,
+        "creation": 4.34,
+        "security": 4.68,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 6.7,
+        "handler": 0,
+        "big": 1,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU06",
+        "name": "David Gomez",
+        "shooting": 6.3,
+        "creation": 3.74,
+        "security": 4.3,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 5.47,
+        "handler": 0,
+        "big": 1,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      }
+    ],
+    "config": {
+      "stints": 8,
+      "duration": 2,
+      "max_run": 3,
+      "min_rest": 1,
+      "min_shooters": 2,
+      "continuity": 1.5,
+      "locks": [],
+      "exclusions": [],
+      "weights": {
+        "shooting": 1,
+        "creation": 1,
+        "security": 1,
+        "perimeter": 1,
+        "interior": 1,
+        "rebounding": 1
+      }
+    },
+    "single": {
+      "status": "OPTIMAL",
+      "lineups": [
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08"
+        ]
+      ],
+      "raw_score_minutes": 58.64,
+      "objective": 58.64,
+      "entrants": 0,
+      "minutes": {
+        "CU24": 2,
+        "CU12": 2,
+        "CU05": 0,
+        "CU11": 0,
+        "CU00": 2,
+        "CU34": 0,
+        "CU01": 2,
+        "CU08": 2,
+        "CU06": 0
+      }
+    },
+    "rotation": {
+      "status": "OPTIMAL",
+      "lineups": [
+        [
+          "CU12",
+          "CU05",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU00",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU11",
+          "CU01"
+        ],
+        [
+          "CU12",
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU00",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU01",
+          "CU08"
+        ]
+      ],
+      "raw_score_minutes": 457.2233333333336,
+      "objective": 440.7233333333336,
+      "entrants": 11,
+      "minutes": {
+        "CU24": 12,
+        "CU12": 12,
+        "CU05": 10,
+        "CU11": 10,
+        "CU00": 12,
+        "CU34": 0,
+        "CU01": 12,
+        "CU08": 12,
+        "CU06": 0
+      }
+    },
+    "baseline": {
+      "status": "FEASIBLE",
+      "lineups": [
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU34",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU08",
+          "CU06"
+        ],
+        [
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU34",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU01",
+          "CU08",
+          "CU06"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU34"
+        ],
+        [
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08",
+          "CU06"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU34",
+          "CU01"
+        ]
+      ],
+      "minutes": {
+        "CU24": 12,
+        "CU12": 8,
+        "CU05": 8,
+        "CU11": 8,
+        "CU00": 10,
+        "CU34": 8,
+        "CU01": 12,
+        "CU08": 8,
+        "CU06": 6
+      },
+      "raw_score_minutes": 449.59,
+      "entrants": 27,
+      "objective": 409.09
+    },
+    "next_lineup_history": {
+      "players": [
+        "CU00",
+        "CU01",
+        "CU08",
+        "CU12",
+        "CU24"
+      ],
+      "lineup": "Ian Inman, Alex Dickeson, Goc Malual, Justin Neely, Barrington Hargress",
+      "minutes": 2.13,
+      "games": 2
+    }
+  },
+  "Pressure defense": {
+    "players": [
+      {
+        "id": "CU24",
+        "name": "Barrington Hargress",
+        "shooting": 7.66,
+        "creation": 7.67,
+        "security": 7.43,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 3.81,
+        "handler": 1,
+        "big": 0,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU12",
+        "name": "Justin Neely",
+        "shooting": 6.96,
+        "creation": 5.3,
+        "security": 6.01,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 9.54,
+        "handler": 0,
+        "big": 1,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU05",
+        "name": "Josiah Sanders",
+        "shooting": 5.49,
+        "creation": 4.64,
+        "security": 6.08,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 5.25,
+        "handler": 0,
+        "big": 0,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU11",
+        "name": "Jalin Holland",
+        "shooting": 6.67,
+        "creation": 4.02,
+        "security": 5.53,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 5.55,
+        "handler": 0,
+        "big": 0,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU00",
+        "name": "Ian Inman",
+        "shooting": 9.06,
+        "creation": 4.39,
+        "security": 5.17,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 4.86,
+        "handler": 0,
+        "big": 0,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU34",
+        "name": "Noah Feddersen",
+        "shooting": 5.55,
+        "creation": 4.11,
+        "security": 5.65,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 5.76,
+        "handler": 0,
+        "big": 1,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU01",
+        "name": "Alex Dickeson",
+        "shooting": 7.16,
+        "creation": 5.78,
+        "security": 6.99,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 5.99,
+        "handler": 1,
+        "big": 0,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU08",
+        "name": "Goc Malual",
+        "shooting": 6.42,
+        "creation": 4.34,
+        "security": 4.68,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 6.7,
+        "handler": 0,
+        "big": 1,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU06",
+        "name": "David Gomez",
+        "shooting": 6.3,
+        "creation": 3.74,
+        "security": 4.3,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 5.47,
+        "handler": 0,
+        "big": 1,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      }
+    ],
+    "config": {
+      "stints": 8,
+      "duration": 2,
+      "max_run": 3,
+      "min_rest": 1,
+      "min_shooters": 2,
+      "continuity": 1.5,
+      "locks": [],
+      "exclusions": [],
+      "weights": {
+        "shooting": 1,
+        "creation": 2,
+        "security": 3,
+        "perimeter": 1,
+        "interior": 1,
+        "rebounding": 1
+      }
+    },
+    "single": {
+      "status": "OPTIMAL",
+      "lineups": [
+        [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU00",
+          "CU01"
+        ]
+      ],
+      "raw_score_minutes": 59.19555555555556,
+      "objective": 59.19555555555556,
+      "entrants": 0,
+      "minutes": {
+        "CU24": 2,
+        "CU12": 2,
+        "CU05": 2,
+        "CU11": 0,
+        "CU00": 2,
+        "CU34": 0,
+        "CU01": 2,
+        "CU08": 0,
+        "CU06": 0
+      }
+    },
+    "rotation": {
+      "status": "OPTIMAL",
+      "lineups": [
+        [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU11",
+          "CU00"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU11",
+          "CU01"
+        ],
+        [
+          "CU12",
+          "CU05",
+          "CU00",
+          "CU34",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU11",
+          "CU00",
+          "CU34",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU34"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU11",
+          "CU01"
+        ],
+        [
+          "CU12",
+          "CU05",
+          "CU00",
+          "CU34",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU34",
+          "CU01"
+        ]
+      ],
+      "raw_score_minutes": 458.87333333333333,
+      "objective": 442.37333333333333,
+      "entrants": 11,
+      "minutes": {
+        "CU24": 12,
+        "CU12": 12,
+        "CU05": 12,
+        "CU11": 10,
+        "CU00": 12,
+        "CU34": 10,
+        "CU01": 12,
+        "CU08": 0,
+        "CU06": 0
+      }
+    },
+    "baseline": {
+      "status": "FEASIBLE",
+      "lineups": [
+        [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU00",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU11",
+          "CU34",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU00",
+          "CU06"
+        ],
+        [
+          "CU11",
+          "CU00",
+          "CU34",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU01",
+          "CU06"
+        ],
+        [
+          "CU24",
+          "CU11",
+          "CU00",
+          "CU34",
+          "CU08"
+        ],
+        [
+          "CU12",
+          "CU05",
+          "CU00",
+          "CU01",
+          "CU06"
+        ],
+        [
+          "CU24",
+          "CU11",
+          "CU34",
+          "CU01",
+          "CU08"
+        ]
+      ],
+      "minutes": {
+        "CU24": 12,
+        "CU12": 8,
+        "CU05": 8,
+        "CU11": 8,
+        "CU00": 10,
+        "CU34": 8,
+        "CU01": 12,
+        "CU08": 8,
+        "CU06": 6
+      },
+      "raw_score_minutes": 450.31555555555553,
+      "entrants": 27,
+      "objective": 409.81555555555553
+    },
+    "next_lineup_history": {
+      "players": [
+        "CU00",
+        "CU01",
+        "CU05",
+        "CU12",
+        "CU24"
+      ],
+      "lineup": "Ian Inman, Alex Dickeson, Josiah Sanders, Justin Neely, Barrington Hargress",
+      "minutes": 5.78,
+      "games": 4
+    }
+  },
+  "Interior scoring and rebounding": {
+    "players": [
+      {
+        "id": "CU24",
+        "name": "Barrington Hargress",
+        "shooting": 7.66,
+        "creation": 7.67,
+        "security": 7.43,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 3.81,
+        "handler": 1,
+        "big": 0,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU12",
+        "name": "Justin Neely",
+        "shooting": 6.96,
+        "creation": 5.3,
+        "security": 6.01,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 9.54,
+        "handler": 0,
+        "big": 1,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU05",
+        "name": "Josiah Sanders",
+        "shooting": 5.49,
+        "creation": 4.64,
+        "security": 6.08,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 5.25,
+        "handler": 0,
+        "big": 0,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU11",
+        "name": "Jalin Holland",
+        "shooting": 6.67,
+        "creation": 4.02,
+        "security": 5.53,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 5.55,
+        "handler": 0,
+        "big": 0,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU00",
+        "name": "Ian Inman",
+        "shooting": 9.06,
+        "creation": 4.39,
+        "security": 5.17,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 4.86,
+        "handler": 0,
+        "big": 0,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU34",
+        "name": "Noah Feddersen",
+        "shooting": 5.55,
+        "creation": 4.11,
+        "security": 5.65,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 5.76,
+        "handler": 0,
+        "big": 1,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU01",
+        "name": "Alex Dickeson",
+        "shooting": 7.16,
+        "creation": 5.78,
+        "security": 6.99,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 5.99,
+        "handler": 1,
+        "big": 0,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU08",
+        "name": "Goc Malual",
+        "shooting": 6.42,
+        "creation": 4.34,
+        "security": 4.68,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 6.7,
+        "handler": 0,
+        "big": 1,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU06",
+        "name": "David Gomez",
+        "shooting": 6.3,
+        "creation": 3.74,
+        "security": 4.3,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 5.47,
+        "handler": 0,
+        "big": 1,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      }
+    ],
+    "config": {
+      "stints": 8,
+      "duration": 2,
+      "max_run": 3,
+      "min_rest": 1,
+      "min_shooters": 2,
+      "continuity": 1.5,
+      "locks": [],
+      "exclusions": [],
+      "weights": {
+        "shooting": 1,
+        "creation": 1,
+        "security": 1,
+        "perimeter": 1,
+        "interior": 3,
+        "rebounding": 3
+      }
+    },
+    "single": {
+      "status": "OPTIMAL",
+      "lineups": [
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08"
+        ]
+      ],
+      "raw_score_minutes": 57.544,
+      "objective": 57.544,
+      "entrants": 0,
+      "minutes": {
+        "CU24": 2,
+        "CU12": 2,
+        "CU05": 0,
+        "CU11": 0,
+        "CU00": 2,
+        "CU34": 0,
+        "CU01": 2,
+        "CU08": 2,
+        "CU06": 0
+      }
+    },
+    "rotation": {
+      "status": "OPTIMAL",
+      "lineups": [
+        [
+          "CU12",
+          "CU00",
+          "CU34",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU12",
+          "CU00",
+          "CU34",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU34"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU34"
+        ],
+        [
+          "CU12",
+          "CU00",
+          "CU34",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU01",
+          "CU08"
+        ]
+      ],
+      "raw_score_minutes": 450.0300000000001,
+      "objective": 435.0300000000001,
+      "entrants": 10,
+      "minutes": {
+        "CU24": 10,
+        "CU12": 12,
+        "CU05": 4,
+        "CU11": 10,
+        "CU00": 10,
+        "CU34": 10,
+        "CU01": 12,
+        "CU08": 12,
+        "CU06": 0
+      }
+    },
+    "baseline": {
+      "status": "FEASIBLE",
+      "lineups": [
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU34",
+          "CU01"
+        ],
+        [
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08",
+          "CU06"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU34"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU01",
+          "CU08",
+          "CU06"
+        ],
+        [
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU34",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU08",
+          "CU06"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU34",
+          "CU01"
+        ]
+      ],
+      "minutes": {
+        "CU24": 12,
+        "CU12": 8,
+        "CU05": 8,
+        "CU11": 8,
+        "CU00": 10,
+        "CU34": 8,
+        "CU01": 12,
+        "CU08": 8,
+        "CU06": 6
+      },
+      "raw_score_minutes": 442.038,
+      "entrants": 27,
+      "objective": 401.538
+    },
+    "next_lineup_history": {
+      "players": [
+        "CU00",
+        "CU01",
+        "CU08",
+        "CU12",
+        "CU24"
+      ],
+      "lineup": "Ian Inman, Alex Dickeson, Goc Malual, Justin Neely, Barrington Hargress",
+      "minutes": 2.13,
+      "games": 2
+    }
+  },
+  "Higher continuity": {
+    "players": [
+      {
+        "id": "CU24",
+        "name": "Barrington Hargress",
+        "shooting": 7.66,
+        "creation": 7.67,
+        "security": 7.43,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 3.81,
+        "handler": 1,
+        "big": 0,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU12",
+        "name": "Justin Neely",
+        "shooting": 6.96,
+        "creation": 5.3,
+        "security": 6.01,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 9.54,
+        "handler": 0,
+        "big": 1,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU05",
+        "name": "Josiah Sanders",
+        "shooting": 5.49,
+        "creation": 4.64,
+        "security": 6.08,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 5.25,
+        "handler": 0,
+        "big": 0,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU11",
+        "name": "Jalin Holland",
+        "shooting": 6.67,
+        "creation": 4.02,
+        "security": 5.53,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 5.55,
+        "handler": 0,
+        "big": 0,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU00",
+        "name": "Ian Inman",
+        "shooting": 9.06,
+        "creation": 4.39,
+        "security": 5.17,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 4.86,
+        "handler": 0,
+        "big": 0,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU34",
+        "name": "Noah Feddersen",
+        "shooting": 5.55,
+        "creation": 4.11,
+        "security": 5.65,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 5.76,
+        "handler": 0,
+        "big": 1,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU01",
+        "name": "Alex Dickeson",
+        "shooting": 7.16,
+        "creation": 5.78,
+        "security": 6.99,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 5.99,
+        "handler": 1,
+        "big": 0,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU08",
+        "name": "Goc Malual",
+        "shooting": 6.42,
+        "creation": 4.34,
+        "security": 4.68,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 6.7,
+        "handler": 0,
+        "big": 1,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU06",
+        "name": "David Gomez",
+        "shooting": 6.3,
+        "creation": 3.74,
+        "security": 4.3,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 5.47,
+        "handler": 0,
+        "big": 1,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      }
+    ],
+    "config": {
+      "stints": 8,
+      "duration": 2,
+      "max_run": 3,
+      "min_rest": 1,
+      "min_shooters": 2,
+      "continuity": 8,
+      "locks": [],
+      "exclusions": [],
+      "weights": {
+        "shooting": 1,
+        "creation": 1,
+        "security": 1,
+        "perimeter": 1,
+        "interior": 1,
+        "rebounding": 1
+      }
+    },
+    "single": {
+      "status": "OPTIMAL",
+      "lineups": [
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08"
+        ]
+      ],
+      "raw_score_minutes": 58.64,
+      "objective": 58.64,
+      "entrants": 0,
+      "minutes": {
+        "CU24": 2,
+        "CU12": 2,
+        "CU05": 0,
+        "CU11": 0,
+        "CU00": 2,
+        "CU34": 0,
+        "CU01": 2,
+        "CU08": 2,
+        "CU06": 0
+      }
+    },
+    "rotation": {
+      "status": "OPTIMAL",
+      "lineups": [
+        [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU00",
+          "CU08"
+        ],
+        [
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU34",
+          "CU01"
+        ],
+        [
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU34",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU00",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU00",
+          "CU08"
+        ]
+      ],
+      "raw_score_minutes": 454.80333333333357,
+      "objective": 374.80333333333357,
+      "entrants": 10,
+      "minutes": {
+        "CU24": 12,
+        "CU12": 12,
+        "CU05": 10,
+        "CU11": 10,
+        "CU00": 10,
+        "CU34": 4,
+        "CU01": 10,
+        "CU08": 12,
+        "CU06": 0
+      }
+    },
+    "baseline": {
+      "status": "FEASIBLE",
+      "lineups": [
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU34",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU08",
+          "CU06"
+        ],
+        [
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU34",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU01",
+          "CU08",
+          "CU06"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU34"
+        ],
+        [
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08",
+          "CU06"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU34",
+          "CU01"
+        ]
+      ],
+      "minutes": {
+        "CU24": 12,
+        "CU12": 8,
+        "CU05": 8,
+        "CU11": 8,
+        "CU00": 10,
+        "CU34": 8,
+        "CU01": 12,
+        "CU08": 8,
+        "CU06": 6
+      },
+      "raw_score_minutes": 449.59,
+      "entrants": 27,
+      "objective": 233.58999999999997
+    },
+    "next_lineup_history": {
+      "players": [
+        "CU00",
+        "CU01",
+        "CU08",
+        "CU12",
+        "CU24"
+      ],
+      "lineup": "Ian Inman, Alex Dickeson, Goc Malual, Justin Neely, Barrington Hargress",
+      "minutes": 2.13,
+      "games": 2
+    }
+  },
+  "Hargress excluded": {
+    "players": [
+      {
+        "id": "CU24",
+        "name": "Barrington Hargress",
+        "shooting": 7.66,
+        "creation": 7.67,
+        "security": 7.43,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 3.81,
+        "handler": 1,
+        "big": 0,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU12",
+        "name": "Justin Neely",
+        "shooting": 6.96,
+        "creation": 5.3,
+        "security": 6.01,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 9.54,
+        "handler": 0,
+        "big": 1,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU05",
+        "name": "Josiah Sanders",
+        "shooting": 5.49,
+        "creation": 4.64,
+        "security": 6.08,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 5.25,
+        "handler": 0,
+        "big": 0,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU11",
+        "name": "Jalin Holland",
+        "shooting": 6.67,
+        "creation": 4.02,
+        "security": 5.53,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 5.55,
+        "handler": 0,
+        "big": 0,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU00",
+        "name": "Ian Inman",
+        "shooting": 9.06,
+        "creation": 4.39,
+        "security": 5.17,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 4.86,
+        "handler": 0,
+        "big": 0,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU34",
+        "name": "Noah Feddersen",
+        "shooting": 5.55,
+        "creation": 4.11,
+        "security": 5.65,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 5.76,
+        "handler": 0,
+        "big": 1,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU01",
+        "name": "Alex Dickeson",
+        "shooting": 7.16,
+        "creation": 5.78,
+        "security": 6.99,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 5.99,
+        "handler": 1,
+        "big": 0,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU08",
+        "name": "Goc Malual",
+        "shooting": 6.42,
+        "creation": 4.34,
+        "security": 4.68,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 6.7,
+        "handler": 0,
+        "big": 1,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU06",
+        "name": "David Gomez",
+        "shooting": 6.3,
+        "creation": 3.74,
+        "security": 4.3,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 5.47,
+        "handler": 0,
+        "big": 1,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      }
+    ],
+    "config": {
+      "stints": 8,
+      "duration": 2,
+      "max_run": 3,
+      "min_rest": 1,
+      "min_shooters": 2,
+      "continuity": 1.5,
+      "locks": [],
+      "exclusions": [
+        "CU24"
+      ],
+      "weights": {
+        "shooting": 1,
+        "creation": 1,
+        "security": 1,
+        "perimeter": 1,
+        "interior": 1,
+        "rebounding": 1
+      }
+    },
+    "single": {
+      "status": "OPTIMAL",
+      "lineups": [
+        [
+          "CU12",
+          "CU11",
+          "CU00",
+          "CU01",
+          "CU08"
+        ]
+      ],
+      "raw_score_minutes": 57.040000000000006,
+      "objective": 57.040000000000006,
+      "entrants": 0,
+      "minutes": {
+        "CU24": 0,
+        "CU12": 2,
+        "CU05": 0,
+        "CU11": 2,
+        "CU00": 2,
+        "CU34": 0,
+        "CU01": 2,
+        "CU08": 2,
+        "CU06": 0
+      }
+    },
+    "rotation": {
+      "status": "INFEASIBLE",
+      "conflicts": [
+        "handler_stint_3",
+        "shooters_stint_4",
+        "handler_stint_5",
+        "shooters_stint_6",
+        "unavailable_CU24_3",
+        "unavailable_CU24_4",
+        "unavailable_CU24_5",
+        "unavailable_CU24_6",
+        "max_run_CU01_6"
+      ]
+    },
+    "baseline": {
+      "status": "INFEASIBLE",
+      "completed_stints": 3,
+      "message": "Heuristic ran out of feasible next lineups; no full-plan improvement claimed."
+    },
+    "next_lineup_history": {
+      "players": [
+        "CU00",
+        "CU01",
+        "CU08",
+        "CU11",
+        "CU12"
+      ],
+      "lineup": "Ian Inman, Alex Dickeson, Goc Malual, Jalin Holland, Justin Neely",
+      "minutes": 0.77,
+      "games": 1
+    }
+  },
+  "Hargress excluded with reviewed coverage": {
+    "players": [
+      {
+        "id": "CU24",
+        "name": "Barrington Hargress",
+        "shooting": 7.66,
+        "creation": 7.67,
+        "security": 7.43,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 3.81,
+        "handler": 1,
+        "big": 0,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU12",
+        "name": "Justin Neely",
+        "shooting": 6.96,
+        "creation": 5.3,
+        "security": 6.01,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 9.54,
+        "handler": 0,
+        "big": 1,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU05",
+        "name": "Josiah Sanders",
+        "shooting": 5.49,
+        "creation": 4.64,
+        "security": 6.08,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 5.25,
+        "handler": 1,
+        "big": 0,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU11",
+        "name": "Jalin Holland",
+        "shooting": 6.67,
+        "creation": 4.02,
+        "security": 5.53,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 5.55,
+        "handler": 0,
+        "big": 0,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU00",
+        "name": "Ian Inman",
+        "shooting": 9.06,
+        "creation": 4.39,
+        "security": 5.17,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 4.86,
+        "handler": 0,
+        "big": 0,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU34",
+        "name": "Noah Feddersen",
+        "shooting": 5.55,
+        "creation": 4.11,
+        "security": 5.65,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 5.76,
+        "handler": 0,
+        "big": 1,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU01",
+        "name": "Alex Dickeson",
+        "shooting": 7.16,
+        "creation": 5.78,
+        "security": 6.99,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 5.99,
+        "handler": 1,
+        "big": 0,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU08",
+        "name": "Goc Malual",
+        "shooting": 6.42,
+        "creation": 4.34,
+        "security": 4.68,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 6.7,
+        "handler": 0,
+        "big": 1,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU06",
+        "name": "David Gomez",
+        "shooting": 6.3,
+        "creation": 3.74,
+        "security": 4.3,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 5.47,
+        "handler": 0,
+        "big": 1,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      }
+    ],
+    "config": {
+      "stints": 8,
+      "duration": 2,
+      "max_run": 3,
+      "min_rest": 1,
+      "min_shooters": 1,
+      "continuity": 1.5,
+      "locks": [],
+      "exclusions": [
+        "CU24"
+      ],
+      "weights": {
+        "shooting": 1,
+        "creation": 1,
+        "security": 1,
+        "perimeter": 1,
+        "interior": 1,
+        "rebounding": 1
+      }
+    },
+    "single": {
+      "status": "OPTIMAL",
+      "lineups": [
+        [
+          "CU12",
+          "CU11",
+          "CU00",
+          "CU01",
+          "CU08"
+        ]
+      ],
+      "raw_score_minutes": 57.040000000000006,
+      "objective": 57.040000000000006,
+      "entrants": 0,
+      "minutes": {
+        "CU24": 0,
+        "CU12": 2,
+        "CU05": 0,
+        "CU11": 2,
+        "CU00": 2,
+        "CU34": 0,
+        "CU01": 2,
+        "CU08": 2,
+        "CU06": 0
+      }
+    },
+    "rotation": {
+      "status": "OPTIMAL",
+      "lineups": [
+        [
+          "CU12",
+          "CU11",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU12",
+          "CU11",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU12",
+          "CU05",
+          "CU34",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU34",
+          "CU06"
+        ],
+        [
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU34",
+          "CU06"
+        ],
+        [
+          "CU12",
+          "CU11",
+          "CU01",
+          "CU08",
+          "CU06"
+        ],
+        [
+          "CU12",
+          "CU05",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU12",
+          "CU05",
+          "CU00",
+          "CU01",
+          "CU08"
+        ]
+      ],
+      "raw_score_minutes": 444.96333333333337,
+      "objective": 429.96333333333337,
+      "entrants": 10,
+      "minutes": {
+        "CU24": 0,
+        "CU12": 12,
+        "CU05": 10,
+        "CU11": 10,
+        "CU00": 12,
+        "CU34": 6,
+        "CU01": 12,
+        "CU08": 12,
+        "CU06": 6
+      }
+    },
+    "baseline": {
+      "status": "FEASIBLE",
+      "lineups": [
+        [
+          "CU12",
+          "CU11",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU12",
+          "CU05",
+          "CU34",
+          "CU01",
+          "CU06"
+        ],
+        [
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU34",
+          "CU08"
+        ],
+        [
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08",
+          "CU06"
+        ],
+        [
+          "CU05",
+          "CU11",
+          "CU34",
+          "CU01",
+          "CU06"
+        ],
+        [
+          "CU12",
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU08"
+        ],
+        [
+          "CU12",
+          "CU00",
+          "CU34",
+          "CU01",
+          "CU06"
+        ],
+        [
+          "CU05",
+          "CU11",
+          "CU34",
+          "CU01",
+          "CU08"
+        ]
+      ],
+      "minutes": {
+        "CU24": 0,
+        "CU12": 10,
+        "CU05": 10,
+        "CU11": 10,
+        "CU00": 10,
+        "CU34": 10,
+        "CU01": 12,
+        "CU08": 10,
+        "CU06": 8
+      },
+      "raw_score_minutes": 441.1366666666667,
+      "entrants": 21,
+      "objective": 409.6366666666667
+    },
+    "next_lineup_history": {
+      "players": [
+        "CU00",
+        "CU01",
+        "CU08",
+        "CU11",
+        "CU12"
+      ],
+      "lineup": "Ian Inman, Alex Dickeson, Goc Malual, Jalin Holland, Justin Neely",
+      "minutes": 0.77,
+      "games": 1
+    }
+  },
+  "Lower rating-prior strength": {
+    "players": [
+      {
+        "id": "CU24",
+        "name": "Barrington Hargress",
+        "shooting": 7.71,
+        "creation": 8.06,
+        "security": 7.43,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 3.53,
+        "handler": 1,
+        "big": 0,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU12",
+        "name": "Justin Neely",
+        "shooting": 6.85,
+        "creation": 5.36,
+        "security": 6.01,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 10,
+        "handler": 0,
+        "big": 1,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU05",
+        "name": "Josiah Sanders",
+        "shooting": 5.46,
+        "creation": 4.57,
+        "security": 6.08,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 5.17,
+        "handler": 0,
+        "big": 0,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU11",
+        "name": "Jalin Holland",
+        "shooting": 6.67,
+        "creation": 3.83,
+        "security": 5.53,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 5.52,
+        "handler": 0,
+        "big": 0,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU00",
+        "name": "Ian Inman",
+        "shooting": 9.33,
+        "creation": 4.26,
+        "security": 5.17,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 4.69,
+        "handler": 0,
+        "big": 0,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU34",
+        "name": "Noah Feddersen",
+        "shooting": 5.46,
+        "creation": 3.95,
+        "security": 5.65,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 5.77,
+        "handler": 0,
+        "big": 1,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU01",
+        "name": "Alex Dickeson",
+        "shooting": 7.18,
+        "creation": 5.91,
+        "security": 6.99,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 6.04,
+        "handler": 1,
+        "big": 0,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU08",
+        "name": "Goc Malual",
+        "shooting": 6.28,
+        "creation": 4.04,
+        "security": 4.68,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 7.12,
+        "handler": 0,
+        "big": 1,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU06",
+        "name": "David Gomez",
+        "shooting": 6.02,
+        "creation": 3.18,
+        "security": 4.3,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 5.36,
+        "handler": 0,
+        "big": 1,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      }
+    ],
+    "config": {
+      "stints": 8,
+      "duration": 2,
+      "max_run": 3,
+      "min_rest": 1,
+      "min_shooters": 2,
+      "continuity": 1.5,
+      "locks": [],
+      "exclusions": [],
+      "weights": {
+        "shooting": 1,
+        "creation": 1,
+        "security": 1,
+        "perimeter": 1,
+        "interior": 1,
+        "rebounding": 1
+      }
+    },
+    "single": {
+      "status": "OPTIMAL",
+      "lineups": [
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08"
+        ]
+      ],
+      "raw_score_minutes": 58.879999999999995,
+      "objective": 58.879999999999995,
+      "entrants": 0,
+      "minutes": {
+        "CU24": 2,
+        "CU12": 2,
+        "CU05": 0,
+        "CU11": 0,
+        "CU00": 2,
+        "CU34": 0,
+        "CU01": 2,
+        "CU08": 2,
+        "CU06": 0
+      }
+    },
+    "rotation": {
+      "status": "OPTIMAL",
+      "lineups": [
+        [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU00",
+          "CU08"
+        ],
+        [
+          "CU12",
+          "CU11",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU00",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU08"
+        ],
+        [
+          "CU12",
+          "CU11",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU00",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU01",
+          "CU08"
+        ]
+      ],
+      "raw_score_minutes": 457.99666666666667,
+      "objective": 441.49666666666667,
+      "entrants": 11,
+      "minutes": {
+        "CU24": 12,
+        "CU12": 12,
+        "CU05": 10,
+        "CU11": 10,
+        "CU00": 12,
+        "CU34": 0,
+        "CU01": 12,
+        "CU08": 12,
+        "CU06": 0
+      }
+    },
+    "baseline": {
+      "status": "FEASIBLE",
+      "lineups": [
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU34",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU08",
+          "CU06"
+        ],
+        [
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU34",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU01",
+          "CU08",
+          "CU06"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU34"
+        ],
+        [
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08",
+          "CU06"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU34",
+          "CU01"
+        ]
+      ],
+      "minutes": {
+        "CU24": 12,
+        "CU12": 8,
+        "CU05": 8,
+        "CU11": 8,
+        "CU00": 10,
+        "CU34": 8,
+        "CU01": 12,
+        "CU08": 8,
+        "CU06": 6
+      },
+      "raw_score_minutes": 448.9766666666667,
+      "entrants": 27,
+      "objective": 408.4766666666667
+    },
+    "next_lineup_history": {
+      "players": [
+        "CU00",
+        "CU01",
+        "CU08",
+        "CU12",
+        "CU24"
+      ],
+      "lineup": "Ian Inman, Alex Dickeson, Goc Malual, Justin Neely, Barrington Hargress",
+      "minutes": 2.13,
+      "games": 2
+    }
+  },
+  "Higher rating-prior strength": {
+    "players": [
+      {
+        "id": "CU24",
+        "name": "Barrington Hargress",
+        "shooting": 7.6,
+        "creation": 7.13,
+        "security": 7.43,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 4.2,
+        "handler": 1,
+        "big": 0,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU12",
+        "name": "Justin Neely",
+        "shooting": 7.08,
+        "creation": 5.23,
+        "security": 6.01,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 8.52,
+        "handler": 0,
+        "big": 1,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU05",
+        "name": "Josiah Sanders",
+        "shooting": 5.54,
+        "creation": 4.73,
+        "security": 6.08,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 5.35,
+        "handler": 0,
+        "big": 0,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU11",
+        "name": "Jalin Holland",
+        "shooting": 6.67,
+        "creation": 4.26,
+        "security": 5.53,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 5.59,
+        "handler": 0,
+        "big": 0,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU00",
+        "name": "Ian Inman",
+        "shooting": 8.74,
+        "creation": 4.55,
+        "security": 5.17,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 5.07,
+        "handler": 0,
+        "big": 0,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU34",
+        "name": "Noah Feddersen",
+        "shooting": 5.66,
+        "creation": 4.31,
+        "security": 5.65,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 5.75,
+        "handler": 0,
+        "big": 1,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU01",
+        "name": "Alex Dickeson",
+        "shooting": 7.12,
+        "creation": 5.62,
+        "security": 6.99,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 5.93,
+        "handler": 1,
+        "big": 0,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU08",
+        "name": "Goc Malual",
+        "shooting": 6.53,
+        "creation": 4.6,
+        "security": 4.68,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 6.33,
+        "handler": 0,
+        "big": 1,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      },
+      {
+        "id": "CU06",
+        "name": "David Gomez",
+        "shooting": 6.53,
+        "creation": 4.22,
+        "security": 4.3,
+        "perimeter": 5,
+        "interior": 5,
+        "rebounding": 5.56,
+        "handler": 0,
+        "big": 1,
+        "available": 1,
+        "minutes_cap": 32,
+        "minutes_played": 0,
+        "prior_run": 0,
+        "prior_rest": 3,
+        "fouls": 0
+      }
+    ],
+    "config": {
+      "stints": 8,
+      "duration": 2,
+      "max_run": 3,
+      "min_rest": 1,
+      "min_shooters": 2,
+      "continuity": 1.5,
+      "locks": [],
+      "exclusions": [],
+      "weights": {
+        "shooting": 1,
+        "creation": 1,
+        "security": 1,
+        "perimeter": 1,
+        "interior": 1,
+        "rebounding": 1
+      }
+    },
+    "single": {
+      "status": "OPTIMAL",
+      "lineups": [
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08"
+        ]
+      ],
+      "raw_score_minutes": 58.17666666666666,
+      "objective": 58.17666666666666,
+      "entrants": 0,
+      "minutes": {
+        "CU24": 2,
+        "CU12": 2,
+        "CU05": 0,
+        "CU11": 0,
+        "CU00": 2,
+        "CU34": 0,
+        "CU01": 2,
+        "CU08": 2,
+        "CU06": 0
+      }
+    },
+    "rotation": {
+      "status": "OPTIMAL",
+      "lineups": [
+        [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU11",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU34",
+          "CU08"
+        ],
+        [
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU34",
+          "CU01"
+        ],
+        [
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU34",
+          "CU01"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU11",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08"
+        ]
+      ],
+      "raw_score_minutes": 454.3699999999998,
+      "objective": 439.3699999999998,
+      "entrants": 10,
+      "minutes": {
+        "CU24": 12,
+        "CU12": 12,
+        "CU05": 6,
+        "CU11": 10,
+        "CU00": 10,
+        "CU34": 6,
+        "CU01": 12,
+        "CU08": 12,
+        "CU06": 0
+      }
+    },
+    "baseline": {
+      "status": "FEASIBLE",
+      "lineups": [
+        [
+          "CU24",
+          "CU12",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU11",
+          "CU34"
+        ],
+        [
+          "CU11",
+          "CU00",
+          "CU01",
+          "CU08",
+          "CU06"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU05",
+          "CU34",
+          "CU06"
+        ],
+        [
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU01",
+          "CU08"
+        ],
+        [
+          "CU24",
+          "CU12",
+          "CU34",
+          "CU01",
+          "CU06"
+        ],
+        [
+          "CU24",
+          "CU05",
+          "CU11",
+          "CU00",
+          "CU08"
+        ],
+        [
+          "CU12",
+          "CU00",
+          "CU34",
+          "CU01",
+          "CU06"
+        ]
+      ],
+      "minutes": {
+        "CU24": 10,
+        "CU12": 10,
+        "CU05": 8,
+        "CU11": 8,
+        "CU00": 10,
+        "CU34": 8,
+        "CU01": 10,
+        "CU08": 8,
+        "CU06": 8
+      },
+      "raw_score_minutes": 447.80999999999995,
+      "entrants": 27,
+      "objective": 407.30999999999995
+    },
+    "next_lineup_history": {
+      "players": [
+        "CU00",
+        "CU01",
+        "CU08",
+        "CU12",
+        "CU24"
+      ],
+      "lineup": "Ian Inman, Alex Dickeson, Goc Malual, Justin Neely, Barrington Hargress",
+      "minutes": 2.13,
+      "games": 2
+    }
+  },
+  "provenance": {
+    "season": "2026-27",
+    "retrieved_at_utc": "2026-12-08T01:29:20.793007+00:00",
+    "prepared_at_utc": "2026-12-08T01:36:07.420935+00:00",
+    "through_date": "2026-12-05",
+    "games": 9,
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026-27",
+    "roster_source": "https://cubuffs.com/sports/mens-basketball/roster/2026-27",
+    "players": 14,
+    "season_totals": {
+      "minutes": {
+        "players": 1800,
+        "published": 1800
+      },
+      "points": {
+        "players": 676,
+        "published": 676
+      },
+      "fgm": {
+        "players": 227,
+        "published": 227
+      },
+      "fga": {
+        "players": 505,
+        "published": 505
+      },
+      "three_pm": {
+        "players": 73,
+        "published": 73
+      },
+      "three_pa": {
+        "players": 212,
+        "published": 212
+      },
+      "ftm": {
+        "players": 149,
+        "published": 149
+      },
+      "fta": {
+        "players": 194,
+        "published": 194
+      },
+      "assists": {
+        "players": 141,
+        "published": 141
+      },
+      "steals": {
+        "players": 72,
+        "published": 72
+      },
+      "blocks": {
+        "players": 34,
+        "published": 34
+      }
+    },
+    "team_events_not_attributed": {
+      "orb": 11,
+      "drb": 14,
+      "reb": 25,
+      "turnovers": 3,
+      "fouls": 0
+    },
+    "verified_games": 9,
+    "excluded_games": 0,
+    "missing_from_stats": [
+      "Luke Mirhashemi",
+      "Iaroslav Niagu"
+    ]
+  }
+}

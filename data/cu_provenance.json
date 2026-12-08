@@ -1,0 +1,69 @@
+{
+  "season": "2026-27",
+  "retrieved_at_utc": "2026-12-08T01:29:20.793007+00:00",
+  "prepared_at_utc": "2026-12-08T01:36:07.420935+00:00",
+  "through_date": "2026-12-05",
+  "games": 9,
+  "source": "https://cubuffs.com/sports/mens-basketball/stats/2026-27",
+  "roster_source": "https://cubuffs.com/sports/mens-basketball/roster/2026-27",
+  "players": 14,
+  "season_totals": {
+    "minutes": {
+      "players": 1800,
+      "published": 1800
+    },
+    "points": {
+      "players": 676,
+      "published": 676
+    },
+    "fgm": {
+      "players": 227,
+      "published": 227
+    },
+    "fga": {
+      "players": 505,
+      "published": 505
+    },
+    "three_pm": {
+      "players": 73,
+      "published": 73
+    },
+    "three_pa": {
+      "players": 212,
+      "published": 212
+    },
+    "ftm": {
+      "players": 149,
+      "published": 149
+    },
+    "fta": {
+      "players": 194,
+      "published": 194
+    },
+    "assists": {
+      "players": 141,
+      "published": 141
+    },
+    "steals": {
+      "players": 72,
+      "published": 72
+    },
+    "blocks": {
+      "players": 34,
+      "published": 34
+    }
+  },
+  "team_events_not_attributed": {
+    "orb": 11,
+    "drb": 14,
+    "reb": 25,
+    "turnovers": 3,
+    "fouls": 0
+  },
+  "verified_games": 9,
+  "excluded_games": 0,
+  "missing_from_stats": [
+    "Luke Mirhashemi",
+    "Iaroslav Niagu"
+  ]
+}

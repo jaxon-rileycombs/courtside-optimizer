@@ -1,0 +1,172 @@
+[
+  {
+    "game_id": "18134",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/abilene-christian/boxscore/18134",
+    "status": "VERIFIED",
+    "stints": 22,
+    "max_minutes_error_seconds": 44,
+    "player_seconds": {
+      "CU34": 1371,
+      "CU00": 1628,
+      "CU05": 1618,
+      "CU24": 1547,
+      "CU11": 1175,
+      "CU01": 1619,
+      "CU08": 956,
+      "CU12": 944,
+      "CU06": 489,
+      "CU15": 184,
+      "CU32": 184,
+      "CU03": 184,
+      "CU23": 101
+    }
+  },
+  {
+    "game_id": "18135",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego-st-/boxscore/18135",
+    "status": "VERIFIED",
+    "stints": 26,
+    "max_minutes_error_seconds": 43,
+    "player_seconds": {
+      "CU34": 1931,
+      "CU05": 1473,
+      "CU24": 2117,
+      "CU11": 1212,
+      "CU12": 1301,
+      "CU00": 1655,
+      "CU08": 629,
+      "CU01": 1233,
+      "CU06": 338,
+      "CU03": 111
+    }
+  },
+  {
+    "game_id": "18136",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego/boxscore/18136",
+    "status": "VERIFIED",
+    "stints": 19,
+    "max_minutes_error_seconds": 38,
+    "player_seconds": {
+      "CU34": 1792,
+      "CU00": 1762,
+      "CU24": 2126,
+      "CU01": 2002,
+      "CU11": 1044,
+      "CU05": 1770,
+      "CU08": 471,
+      "CU12": 896,
+      "CU06": 137
+    }
+  },
+  {
+    "game_id": "18137",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/providence/boxscore/18137",
+    "status": "VERIFIED",
+    "stints": 24,
+    "max_minutes_error_seconds": 36,
+    "player_seconds": {
+      "CU34": 1956,
+      "CU00": 1527,
+      "CU05": 1536,
+      "CU24": 2126,
+      "CU01": 1770,
+      "CU11": 1452,
+      "CU12": 787,
+      "CU08": 846
+    }
+  },
+  {
+    "game_id": "18138",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/portland/boxscore/18138",
+    "status": "VERIFIED",
+    "stints": 30,
+    "max_minutes_error_seconds": 50,
+    "player_seconds": {
+      "CU34": 1870,
+      "CU00": 1458,
+      "CU05": 1401,
+      "CU24": 1449,
+      "CU11": 1756,
+      "CU01": 1659,
+      "CU12": 1417,
+      "CU03": 240,
+      "CU06": 613,
+      "CU32": 137
+    }
+  },
+  {
+    "game_id": "18139",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/stanford/boxscore/18139",
+    "status": "VERIFIED",
+    "stints": 21,
+    "max_minutes_error_seconds": 41,
+    "player_seconds": {
+      "CU34": 1459,
+      "CU05": 1910,
+      "CU24": 2214,
+      "CU01": 2195,
+      "CU11": 1801,
+      "CU06": 434,
+      "CU00": 606,
+      "CU12": 1374,
+      "CU03": 7
+    }
+  },
+  {
+    "game_id": "18140",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/grand-canyon/boxscore/18140",
+    "status": "VERIFIED",
+    "stints": 28,
+    "max_minutes_error_seconds": 31,
+    "player_seconds": {
+      "CU34": 1651,
+      "CU05": 1933,
+      "CU24": 2202,
+      "CU01": 1231,
+      "CU11": 1423,
+      "CU12": 1627,
+      "CU06": 897,
+      "CU00": 1036
+    }
+  },
+  {
+    "game_id": "18141",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/utep/boxscore/18141",
+    "status": "VERIFIED",
+    "stints": 18,
+    "max_minutes_error_seconds": 40,
+    "player_seconds": {
+      "CU34": 1144,
+      "CU05": 1640,
+      "CU24": 1642,
+      "CU01": 1656,
+      "CU11": 1532,
+      "CU00": 1298,
+      "CU12": 916,
+      "CU06": 788,
+      "CU08": 622,
+      "CU32": 258,
+      "CU03": 258,
+      "CU15": 123,
+      "CU41": 123
+    }
+  },
+  {
+    "game_id": "18142",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/colorado-st-/boxscore/18142",
+    "status": "VERIFIED",
+    "stints": 34,
+    "max_minutes_error_seconds": 47,
+    "player_seconds": {
+      "CU34": 1445,
+      "CU05": 1726,
+      "CU24": 1943,
+      "CU01": 1847,
+      "CU11": 1920,
+      "CU00": 1066,
+      "CU12": 1190,
+      "CU06": 358,
+      "CU08": 505
+    }
+  }
+]

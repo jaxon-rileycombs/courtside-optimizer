@@ -1,0 +1,3332 @@
+[
+  {
+    "game_id": "18134",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/abilene-christian/boxscore/18134",
+    "period": 1,
+    "start_clock": 1200,
+    "end_clock": 1092,
+    "seconds": 108,
+    "players": [
+      "CU00",
+      "CU05",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18134",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/abilene-christian/boxscore/18134",
+    "period": 1,
+    "start_clock": 1092,
+    "end_clock": 916,
+    "seconds": 176,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU05",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18134",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/abilene-christian/boxscore/18134",
+    "period": 1,
+    "start_clock": 916,
+    "end_clock": 763,
+    "seconds": 153,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU08",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18134",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/abilene-christian/boxscore/18134",
+    "period": 1,
+    "start_clock": 763,
+    "end_clock": 660,
+    "seconds": 103,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU08",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18134",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/abilene-christian/boxscore/18134",
+    "period": 1,
+    "start_clock": 660,
+    "end_clock": 614,
+    "seconds": 46,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU08",
+      "CU11",
+      "CU12"
+    ]
+  },
+  {
+    "game_id": "18134",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/abilene-christian/boxscore/18134",
+    "period": 1,
+    "start_clock": 614,
+    "end_clock": 502,
+    "seconds": 112,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU06",
+      "CU11",
+      "CU12"
+    ]
+  },
+  {
+    "game_id": "18134",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/abilene-christian/boxscore/18134",
+    "period": 1,
+    "start_clock": 502,
+    "end_clock": 366,
+    "seconds": 136,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU06",
+      "CU11",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18134",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/abilene-christian/boxscore/18134",
+    "period": 1,
+    "start_clock": 366,
+    "end_clock": 309,
+    "seconds": 57,
+    "players": [
+      "CU00",
+      "CU05",
+      "CU06",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18134",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/abilene-christian/boxscore/18134",
+    "period": 1,
+    "start_clock": 309,
+    "end_clock": 146,
+    "seconds": 163,
+    "players": [
+      "CU00",
+      "CU05",
+      "CU12",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18134",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/abilene-christian/boxscore/18134",
+    "period": 1,
+    "start_clock": 146,
+    "end_clock": 103,
+    "seconds": 43,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU12",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18134",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/abilene-christian/boxscore/18134",
+    "period": 1,
+    "start_clock": 103,
+    "end_clock": 0,
+    "seconds": 103,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU08",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18134",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/abilene-christian/boxscore/18134",
+    "period": 2,
+    "start_clock": 1200,
+    "end_clock": 931,
+    "seconds": 269,
+    "players": [
+      "CU00",
+      "CU05",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18134",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/abilene-christian/boxscore/18134",
+    "period": 2,
+    "start_clock": 931,
+    "end_clock": 814,
+    "seconds": 117,
+    "players": [
+      "CU01",
+      "CU11",
+      "CU12",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18134",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/abilene-christian/boxscore/18134",
+    "period": 2,
+    "start_clock": 814,
+    "end_clock": 730,
+    "seconds": 84,
+    "players": [
+      "CU01",
+      "CU08",
+      "CU11",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18134",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/abilene-christian/boxscore/18134",
+    "period": 2,
+    "start_clock": 730,
+    "end_clock": 686,
+    "seconds": 44,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU05",
+      "CU08",
+      "CU12"
+    ]
+  },
+  {
+    "game_id": "18134",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/abilene-christian/boxscore/18134",
+    "period": 2,
+    "start_clock": 686,
+    "end_clock": 487,
+    "seconds": 199,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU05",
+      "CU08",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18134",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/abilene-christian/boxscore/18134",
+    "period": 2,
+    "start_clock": 487,
+    "end_clock": 471,
+    "seconds": 16,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU12"
+    ]
+  },
+  {
+    "game_id": "18134",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/abilene-christian/boxscore/18134",
+    "period": 2,
+    "start_clock": 471,
+    "end_clock": 408,
+    "seconds": 63,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18134",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/abilene-christian/boxscore/18134",
+    "period": 2,
+    "start_clock": 408,
+    "end_clock": 300,
+    "seconds": 108,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU08",
+      "CU11",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18134",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/abilene-christian/boxscore/18134",
+    "period": 2,
+    "start_clock": 300,
+    "end_clock": 184,
+    "seconds": 116,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU05",
+      "CU08",
+      "CU11"
+    ]
+  },
+  {
+    "game_id": "18134",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/abilene-christian/boxscore/18134",
+    "period": 2,
+    "start_clock": 184,
+    "end_clock": 101,
+    "seconds": 83,
+    "players": [
+      "CU00",
+      "CU03",
+      "CU06",
+      "CU15",
+      "CU32"
+    ]
+  },
+  {
+    "game_id": "18134",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/abilene-christian/boxscore/18134",
+    "period": 2,
+    "start_clock": 101,
+    "end_clock": 0,
+    "seconds": 101,
+    "players": [
+      "CU03",
+      "CU06",
+      "CU15",
+      "CU23",
+      "CU32"
+    ]
+  },
+  {
+    "game_id": "18135",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego-st-/boxscore/18135",
+    "period": 1,
+    "start_clock": 1200,
+    "end_clock": 957,
+    "seconds": 243,
+    "players": [
+      "CU05",
+      "CU11",
+      "CU12",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18135",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego-st-/boxscore/18135",
+    "period": 1,
+    "start_clock": 957,
+    "end_clock": 941,
+    "seconds": 16,
+    "players": [
+      "CU00",
+      "CU11",
+      "CU12",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18135",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego-st-/boxscore/18135",
+    "period": 1,
+    "start_clock": 941,
+    "end_clock": 874,
+    "seconds": 67,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU08",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18135",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego-st-/boxscore/18135",
+    "period": 1,
+    "start_clock": 874,
+    "end_clock": 849,
+    "seconds": 25,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU08",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18135",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego-st-/boxscore/18135",
+    "period": 1,
+    "start_clock": 849,
+    "end_clock": 705,
+    "seconds": 144,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU06",
+      "CU08",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18135",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego-st-/boxscore/18135",
+    "period": 1,
+    "start_clock": 705,
+    "end_clock": 700,
+    "seconds": 5,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU05",
+      "CU06",
+      "CU11"
+    ]
+  },
+  {
+    "game_id": "18135",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego-st-/boxscore/18135",
+    "period": 1,
+    "start_clock": 700,
+    "end_clock": 675,
+    "seconds": 25,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18135",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego-st-/boxscore/18135",
+    "period": 1,
+    "start_clock": 675,
+    "end_clock": 508,
+    "seconds": 167,
+    "players": [
+      "CU00",
+      "CU05",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18135",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego-st-/boxscore/18135",
+    "period": 1,
+    "start_clock": 508,
+    "end_clock": 386,
+    "seconds": 122,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18135",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego-st-/boxscore/18135",
+    "period": 1,
+    "start_clock": 386,
+    "end_clock": 359,
+    "seconds": 27,
+    "players": [
+      "CU00",
+      "CU05",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18135",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego-st-/boxscore/18135",
+    "period": 1,
+    "start_clock": 359,
+    "end_clock": 308,
+    "seconds": 51,
+    "players": [
+      "CU00",
+      "CU11",
+      "CU12",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18135",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego-st-/boxscore/18135",
+    "period": 1,
+    "start_clock": 308,
+    "end_clock": 183,
+    "seconds": 125,
+    "players": [
+      "CU00",
+      "CU05",
+      "CU12",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18135",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego-st-/boxscore/18135",
+    "period": 1,
+    "start_clock": 183,
+    "end_clock": 111,
+    "seconds": 72,
+    "players": [
+      "CU00",
+      "CU05",
+      "CU08",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18135",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego-st-/boxscore/18135",
+    "period": 1,
+    "start_clock": 111,
+    "end_clock": 0,
+    "seconds": 111,
+    "players": [
+      "CU00",
+      "CU03",
+      "CU05",
+      "CU08",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18135",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego-st-/boxscore/18135",
+    "period": 2,
+    "start_clock": 1200,
+    "end_clock": 1099,
+    "seconds": 101,
+    "players": [
+      "CU05",
+      "CU11",
+      "CU12",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18135",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego-st-/boxscore/18135",
+    "period": 2,
+    "start_clock": 1099,
+    "end_clock": 909,
+    "seconds": 190,
+    "players": [
+      "CU00",
+      "CU05",
+      "CU12",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18135",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego-st-/boxscore/18135",
+    "period": 2,
+    "start_clock": 909,
+    "end_clock": 740,
+    "seconds": 169,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU06",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18135",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego-st-/boxscore/18135",
+    "period": 2,
+    "start_clock": 740,
+    "end_clock": 720,
+    "seconds": 20,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU05",
+      "CU06",
+      "CU12"
+    ]
+  },
+  {
+    "game_id": "18135",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego-st-/boxscore/18135",
+    "period": 2,
+    "start_clock": 720,
+    "end_clock": 573,
+    "seconds": 147,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU12",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18135",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego-st-/boxscore/18135",
+    "period": 2,
+    "start_clock": 573,
+    "end_clock": 455,
+    "seconds": 118,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU05",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18135",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego-st-/boxscore/18135",
+    "period": 2,
+    "start_clock": 455,
+    "end_clock": 362,
+    "seconds": 93,
+    "players": [
+      "CU01",
+      "CU11",
+      "CU12",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18135",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego-st-/boxscore/18135",
+    "period": 2,
+    "start_clock": 362,
+    "end_clock": 305,
+    "seconds": 57,
+    "players": [
+      "CU01",
+      "CU08",
+      "CU11",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18135",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego-st-/boxscore/18135",
+    "period": 2,
+    "start_clock": 305,
+    "end_clock": 201,
+    "seconds": 104,
+    "players": [
+      "CU01",
+      "CU08",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18135",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego-st-/boxscore/18135",
+    "period": 2,
+    "start_clock": 201,
+    "end_clock": 137,
+    "seconds": 64,
+    "players": [
+      "CU00",
+      "CU11",
+      "CU12",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18135",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego-st-/boxscore/18135",
+    "period": 2,
+    "start_clock": 137,
+    "end_clock": 49,
+    "seconds": 88,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18135",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego-st-/boxscore/18135",
+    "period": 2,
+    "start_clock": 49,
+    "end_clock": 0,
+    "seconds": 49,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU08",
+      "CU11",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18136",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego/boxscore/18136",
+    "period": 1,
+    "start_clock": 1200,
+    "end_clock": 1036,
+    "seconds": 164,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18136",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego/boxscore/18136",
+    "period": 1,
+    "start_clock": 1036,
+    "end_clock": 883,
+    "seconds": 153,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU05",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18136",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego/boxscore/18136",
+    "period": 1,
+    "start_clock": 883,
+    "end_clock": 649,
+    "seconds": 234,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU08",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18136",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego/boxscore/18136",
+    "period": 1,
+    "start_clock": 649,
+    "end_clock": 542,
+    "seconds": 107,
+    "players": [
+      "CU00",
+      "CU05",
+      "CU08",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18136",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego/boxscore/18136",
+    "period": 1,
+    "start_clock": 542,
+    "end_clock": 521,
+    "seconds": 21,
+    "players": [
+      "CU00",
+      "CU06",
+      "CU11",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18136",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego/boxscore/18136",
+    "period": 1,
+    "start_clock": 521,
+    "end_clock": 504,
+    "seconds": 17,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU06",
+      "CU11",
+      "CU12"
+    ]
+  },
+  {
+    "game_id": "18136",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego/boxscore/18136",
+    "period": 1,
+    "start_clock": 504,
+    "end_clock": 405,
+    "seconds": 99,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU05",
+      "CU06",
+      "CU11"
+    ]
+  },
+  {
+    "game_id": "18136",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego/boxscore/18136",
+    "period": 1,
+    "start_clock": 405,
+    "end_clock": 249,
+    "seconds": 156,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU05",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18136",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego/boxscore/18136",
+    "period": 1,
+    "start_clock": 249,
+    "end_clock": 168,
+    "seconds": 81,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18136",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego/boxscore/18136",
+    "period": 1,
+    "start_clock": 168,
+    "end_clock": 0,
+    "seconds": 168,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU12",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18136",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego/boxscore/18136",
+    "period": 2,
+    "start_clock": 1200,
+    "end_clock": 861,
+    "seconds": 339,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18136",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego/boxscore/18136",
+    "period": 2,
+    "start_clock": 861,
+    "end_clock": 767,
+    "seconds": 94,
+    "players": [
+      "CU00",
+      "CU05",
+      "CU12",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18136",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego/boxscore/18136",
+    "period": 2,
+    "start_clock": 767,
+    "end_clock": 667,
+    "seconds": 100,
+    "players": [
+      "CU00",
+      "CU05",
+      "CU08",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18136",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego/boxscore/18136",
+    "period": 2,
+    "start_clock": 667,
+    "end_clock": 637,
+    "seconds": 30,
+    "players": [
+      "CU00",
+      "CU05",
+      "CU08",
+      "CU11",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18136",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego/boxscore/18136",
+    "period": 2,
+    "start_clock": 637,
+    "end_clock": 591,
+    "seconds": 46,
+    "players": [
+      "CU05",
+      "CU11",
+      "CU12",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18136",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego/boxscore/18136",
+    "period": 2,
+    "start_clock": 591,
+    "end_clock": 482,
+    "seconds": 109,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU12",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18136",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego/boxscore/18136",
+    "period": 2,
+    "start_clock": 482,
+    "end_clock": 433,
+    "seconds": 49,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18136",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego/boxscore/18136",
+    "period": 2,
+    "start_clock": 433,
+    "end_clock": 344,
+    "seconds": 89,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18136",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/san-diego/boxscore/18136",
+    "period": 2,
+    "start_clock": 344,
+    "end_clock": 0,
+    "seconds": 344,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU05",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18137",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/providence/boxscore/18137",
+    "period": 1,
+    "start_clock": 1200,
+    "end_clock": 937,
+    "seconds": 263,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU05",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18137",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/providence/boxscore/18137",
+    "period": 1,
+    "start_clock": 937,
+    "end_clock": 841,
+    "seconds": 96,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18137",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/providence/boxscore/18137",
+    "period": 1,
+    "start_clock": 841,
+    "end_clock": 787,
+    "seconds": 54,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU11",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18137",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/providence/boxscore/18137",
+    "period": 1,
+    "start_clock": 787,
+    "end_clock": 736,
+    "seconds": 51,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18137",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/providence/boxscore/18137",
+    "period": 1,
+    "start_clock": 736,
+    "end_clock": 568,
+    "seconds": 168,
+    "players": [
+      "CU05",
+      "CU08",
+      "CU11",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18137",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/providence/boxscore/18137",
+    "period": 1,
+    "start_clock": 568,
+    "end_clock": 540,
+    "seconds": 28,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18137",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/providence/boxscore/18137",
+    "period": 1,
+    "start_clock": 540,
+    "end_clock": 410,
+    "seconds": 130,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU05",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18137",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/providence/boxscore/18137",
+    "period": 1,
+    "start_clock": 410,
+    "end_clock": 378,
+    "seconds": 32,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU05",
+      "CU12",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18137",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/providence/boxscore/18137",
+    "period": 1,
+    "start_clock": 378,
+    "end_clock": 292,
+    "seconds": 86,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU11",
+      "CU12",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18137",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/providence/boxscore/18137",
+    "period": 1,
+    "start_clock": 292,
+    "end_clock": 216,
+    "seconds": 76,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU12",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18137",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/providence/boxscore/18137",
+    "period": 1,
+    "start_clock": 216,
+    "end_clock": 47,
+    "seconds": 169,
+    "players": [
+      "CU01",
+      "CU08",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18137",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/providence/boxscore/18137",
+    "period": 1,
+    "start_clock": 47,
+    "end_clock": 0,
+    "seconds": 47,
+    "players": [
+      "CU05",
+      "CU08",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18137",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/providence/boxscore/18137",
+    "period": 2,
+    "start_clock": 1200,
+    "end_clock": 903,
+    "seconds": 297,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU05",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18137",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/providence/boxscore/18137",
+    "period": 2,
+    "start_clock": 903,
+    "end_clock": 791,
+    "seconds": 112,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18137",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/providence/boxscore/18137",
+    "period": 2,
+    "start_clock": 791,
+    "end_clock": 711,
+    "seconds": 80,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU12"
+    ]
+  },
+  {
+    "game_id": "18137",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/providence/boxscore/18137",
+    "period": 2,
+    "start_clock": 711,
+    "end_clock": 620,
+    "seconds": 91,
+    "players": [
+      "CU00",
+      "CU08",
+      "CU11",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18137",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/providence/boxscore/18137",
+    "period": 2,
+    "start_clock": 620,
+    "end_clock": 548,
+    "seconds": 72,
+    "players": [
+      "CU00",
+      "CU08",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18137",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/providence/boxscore/18137",
+    "period": 2,
+    "start_clock": 548,
+    "end_clock": 471,
+    "seconds": 77,
+    "players": [
+      "CU00",
+      "CU05",
+      "CU08",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18137",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/providence/boxscore/18137",
+    "period": 2,
+    "start_clock": 471,
+    "end_clock": 322,
+    "seconds": 149,
+    "players": [
+      "CU00",
+      "CU05",
+      "CU12",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18137",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/providence/boxscore/18137",
+    "period": 2,
+    "start_clock": 322,
+    "end_clock": 106,
+    "seconds": 216,
+    "players": [
+      "CU01",
+      "CU08",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18137",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/providence/boxscore/18137",
+    "period": 2,
+    "start_clock": 106,
+    "end_clock": 52,
+    "seconds": 54,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18137",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/providence/boxscore/18137",
+    "period": 2,
+    "start_clock": 52,
+    "end_clock": 46,
+    "seconds": 6,
+    "players": [
+      "CU01",
+      "CU08",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18137",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/providence/boxscore/18137",
+    "period": 2,
+    "start_clock": 46,
+    "end_clock": 26,
+    "seconds": 20,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18137",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/providence/boxscore/18137",
+    "period": 2,
+    "start_clock": 26,
+    "end_clock": 0,
+    "seconds": 26,
+    "players": [
+      "CU00",
+      "CU05",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18138",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/portland/boxscore/18138",
+    "period": 1,
+    "start_clock": 1200,
+    "end_clock": 950,
+    "seconds": 250,
+    "players": [
+      "CU00",
+      "CU05",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18138",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/portland/boxscore/18138",
+    "period": 1,
+    "start_clock": 950,
+    "end_clock": 862,
+    "seconds": 88,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU12",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18138",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/portland/boxscore/18138",
+    "period": 1,
+    "start_clock": 862,
+    "end_clock": 736,
+    "seconds": 126,
+    "players": [
+      "CU01",
+      "CU03",
+      "CU12",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18138",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/portland/boxscore/18138",
+    "period": 1,
+    "start_clock": 736,
+    "end_clock": 731,
+    "seconds": 5,
+    "players": [
+      "CU01",
+      "CU03",
+      "CU06",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18138",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/portland/boxscore/18138",
+    "period": 1,
+    "start_clock": 731,
+    "end_clock": 687,
+    "seconds": 44,
+    "players": [
+      "CU01",
+      "CU03",
+      "CU06",
+      "CU11",
+      "CU12"
+    ]
+  },
+  {
+    "game_id": "18138",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/portland/boxscore/18138",
+    "period": 1,
+    "start_clock": 687,
+    "end_clock": 507,
+    "seconds": 180,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU06",
+      "CU11",
+      "CU12"
+    ]
+  },
+  {
+    "game_id": "18138",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/portland/boxscore/18138",
+    "period": 1,
+    "start_clock": 507,
+    "end_clock": 414,
+    "seconds": 93,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU32",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18138",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/portland/boxscore/18138",
+    "period": 1,
+    "start_clock": 414,
+    "end_clock": 394,
+    "seconds": 20,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU12",
+      "CU32"
+    ]
+  },
+  {
+    "game_id": "18138",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/portland/boxscore/18138",
+    "period": 1,
+    "start_clock": 394,
+    "end_clock": 370,
+    "seconds": 24,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU05",
+      "CU12",
+      "CU32"
+    ]
+  },
+  {
+    "game_id": "18138",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/portland/boxscore/18138",
+    "period": 1,
+    "start_clock": 370,
+    "end_clock": 295,
+    "seconds": 75,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU12",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18138",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/portland/boxscore/18138",
+    "period": 1,
+    "start_clock": 295,
+    "end_clock": 214,
+    "seconds": 81,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU06",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18138",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/portland/boxscore/18138",
+    "period": 1,
+    "start_clock": 214,
+    "end_clock": 176,
+    "seconds": 38,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU06",
+      "CU11",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18138",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/portland/boxscore/18138",
+    "period": 1,
+    "start_clock": 176,
+    "end_clock": 65,
+    "seconds": 111,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU11",
+      "CU12",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18138",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/portland/boxscore/18138",
+    "period": 1,
+    "start_clock": 65,
+    "end_clock": 0,
+    "seconds": 65,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU03",
+      "CU12",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18138",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/portland/boxscore/18138",
+    "period": 2,
+    "start_clock": 1200,
+    "end_clock": 877,
+    "seconds": 323,
+    "players": [
+      "CU00",
+      "CU05",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18138",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/portland/boxscore/18138",
+    "period": 2,
+    "start_clock": 877,
+    "end_clock": 764,
+    "seconds": 113,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18138",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/portland/boxscore/18138",
+    "period": 2,
+    "start_clock": 764,
+    "end_clock": 716,
+    "seconds": 48,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU12",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18138",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/portland/boxscore/18138",
+    "period": 2,
+    "start_clock": 716,
+    "end_clock": 699,
+    "seconds": 17,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU05",
+      "CU12",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18138",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/portland/boxscore/18138",
+    "period": 2,
+    "start_clock": 699,
+    "end_clock": 536,
+    "seconds": 163,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU12",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18138",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/portland/boxscore/18138",
+    "period": 2,
+    "start_clock": 536,
+    "end_clock": 340,
+    "seconds": 196,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU06",
+      "CU11",
+      "CU12"
+    ]
+  },
+  {
+    "game_id": "18138",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/portland/boxscore/18138",
+    "period": 2,
+    "start_clock": 340,
+    "end_clock": 271,
+    "seconds": 69,
+    "players": [
+      "CU00",
+      "CU06",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18138",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/portland/boxscore/18138",
+    "period": 2,
+    "start_clock": 271,
+    "end_clock": 176,
+    "seconds": 95,
+    "players": [
+      "CU00",
+      "CU11",
+      "CU12",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18138",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/portland/boxscore/18138",
+    "period": 2,
+    "start_clock": 176,
+    "end_clock": 61,
+    "seconds": 115,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU12",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18138",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/portland/boxscore/18138",
+    "period": 2,
+    "start_clock": 61,
+    "end_clock": 57,
+    "seconds": 4,
+    "players": [
+      "CU00",
+      "CU05",
+      "CU11",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18138",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/portland/boxscore/18138",
+    "period": 2,
+    "start_clock": 57,
+    "end_clock": 48,
+    "seconds": 9,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18138",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/portland/boxscore/18138",
+    "period": 2,
+    "start_clock": 48,
+    "end_clock": 40,
+    "seconds": 8,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU11",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18138",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/portland/boxscore/18138",
+    "period": 2,
+    "start_clock": 40,
+    "end_clock": 34,
+    "seconds": 6,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18138",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/portland/boxscore/18138",
+    "period": 2,
+    "start_clock": 34,
+    "end_clock": 25,
+    "seconds": 9,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU11",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18138",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/portland/boxscore/18138",
+    "period": 2,
+    "start_clock": 25,
+    "end_clock": 24,
+    "seconds": 1,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18138",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/portland/boxscore/18138",
+    "period": 2,
+    "start_clock": 24,
+    "end_clock": 0,
+    "seconds": 24,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU11",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18139",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/stanford/boxscore/18139",
+    "period": 1,
+    "start_clock": 1200,
+    "end_clock": 1074,
+    "seconds": 126,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18139",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/stanford/boxscore/18139",
+    "period": 1,
+    "start_clock": 1074,
+    "end_clock": 933,
+    "seconds": 141,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU06",
+      "CU11",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18139",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/stanford/boxscore/18139",
+    "period": 1,
+    "start_clock": 933,
+    "end_clock": 744,
+    "seconds": 189,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU11",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18139",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/stanford/boxscore/18139",
+    "period": 1,
+    "start_clock": 744,
+    "end_clock": 652,
+    "seconds": 92,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU05",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18139",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/stanford/boxscore/18139",
+    "period": 1,
+    "start_clock": 652,
+    "end_clock": 545,
+    "seconds": 107,
+    "players": [
+      "CU00",
+      "CU05",
+      "CU12",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18139",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/stanford/boxscore/18139",
+    "period": 1,
+    "start_clock": 545,
+    "end_clock": 416,
+    "seconds": 129,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU06",
+      "CU11",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18139",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/stanford/boxscore/18139",
+    "period": 1,
+    "start_clock": 416,
+    "end_clock": 366,
+    "seconds": 50,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU05",
+      "CU06",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18139",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/stanford/boxscore/18139",
+    "period": 1,
+    "start_clock": 366,
+    "end_clock": 287,
+    "seconds": 79,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU06",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18139",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/stanford/boxscore/18139",
+    "period": 1,
+    "start_clock": 287,
+    "end_clock": 198,
+    "seconds": 89,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU12",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18139",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/stanford/boxscore/18139",
+    "period": 1,
+    "start_clock": 198,
+    "end_clock": 76,
+    "seconds": 122,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18139",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/stanford/boxscore/18139",
+    "period": 1,
+    "start_clock": 76,
+    "end_clock": 35,
+    "seconds": 41,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18139",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/stanford/boxscore/18139",
+    "period": 1,
+    "start_clock": 35,
+    "end_clock": 7,
+    "seconds": 28,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU06",
+      "CU11",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18139",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/stanford/boxscore/18139",
+    "period": 1,
+    "start_clock": 7,
+    "end_clock": 0,
+    "seconds": 7,
+    "players": [
+      "CU01",
+      "CU03",
+      "CU05",
+      "CU06",
+      "CU11"
+    ]
+  },
+  {
+    "game_id": "18139",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/stanford/boxscore/18139",
+    "period": 2,
+    "start_clock": 1200,
+    "end_clock": 865,
+    "seconds": 335,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18139",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/stanford/boxscore/18139",
+    "period": 2,
+    "start_clock": 865,
+    "end_clock": 661,
+    "seconds": 204,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18139",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/stanford/boxscore/18139",
+    "period": 2,
+    "start_clock": 661,
+    "end_clock": 571,
+    "seconds": 90,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18139",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/stanford/boxscore/18139",
+    "period": 2,
+    "start_clock": 571,
+    "end_clock": 457,
+    "seconds": 114,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU12",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18139",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/stanford/boxscore/18139",
+    "period": 2,
+    "start_clock": 457,
+    "end_clock": 324,
+    "seconds": 133,
+    "players": [
+      "CU01",
+      "CU11",
+      "CU12",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18139",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/stanford/boxscore/18139",
+    "period": 2,
+    "start_clock": 324,
+    "end_clock": 226,
+    "seconds": 98,
+    "players": [
+      "CU05",
+      "CU11",
+      "CU12",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18139",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/stanford/boxscore/18139",
+    "period": 2,
+    "start_clock": 226,
+    "end_clock": 158,
+    "seconds": 68,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU12",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18139",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/stanford/boxscore/18139",
+    "period": 2,
+    "start_clock": 158,
+    "end_clock": 0,
+    "seconds": 158,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18140",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/grand-canyon/boxscore/18140",
+    "period": 1,
+    "start_clock": 1200,
+    "end_clock": 949,
+    "seconds": 251,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18140",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/grand-canyon/boxscore/18140",
+    "period": 1,
+    "start_clock": 949,
+    "end_clock": 883,
+    "seconds": 66,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18140",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/grand-canyon/boxscore/18140",
+    "period": 1,
+    "start_clock": 883,
+    "end_clock": 792,
+    "seconds": 91,
+    "players": [
+      "CU01",
+      "CU06",
+      "CU11",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18140",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/grand-canyon/boxscore/18140",
+    "period": 1,
+    "start_clock": 792,
+    "end_clock": 608,
+    "seconds": 184,
+    "players": [
+      "CU00",
+      "CU05",
+      "CU06",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18140",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/grand-canyon/boxscore/18140",
+    "period": 1,
+    "start_clock": 608,
+    "end_clock": 557,
+    "seconds": 51,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU05",
+      "CU12",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18140",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/grand-canyon/boxscore/18140",
+    "period": 1,
+    "start_clock": 557,
+    "end_clock": 502,
+    "seconds": 55,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU12",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18140",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/grand-canyon/boxscore/18140",
+    "period": 1,
+    "start_clock": 502,
+    "end_clock": 453,
+    "seconds": 49,
+    "players": [
+      "CU05",
+      "CU11",
+      "CU12",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18140",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/grand-canyon/boxscore/18140",
+    "period": 1,
+    "start_clock": 453,
+    "end_clock": 389,
+    "seconds": 64,
+    "players": [
+      "CU00",
+      "CU06",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18140",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/grand-canyon/boxscore/18140",
+    "period": 1,
+    "start_clock": 389,
+    "end_clock": 299,
+    "seconds": 90,
+    "players": [
+      "CU00",
+      "CU11",
+      "CU12",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18140",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/grand-canyon/boxscore/18140",
+    "period": 1,
+    "start_clock": 299,
+    "end_clock": 193,
+    "seconds": 106,
+    "players": [
+      "CU00",
+      "CU05",
+      "CU12",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18140",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/grand-canyon/boxscore/18140",
+    "period": 1,
+    "start_clock": 193,
+    "end_clock": 156,
+    "seconds": 37,
+    "players": [
+      "CU00",
+      "CU05",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18140",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/grand-canyon/boxscore/18140",
+    "period": 1,
+    "start_clock": 156,
+    "end_clock": 0,
+    "seconds": 156,
+    "players": [
+      "CU00",
+      "CU05",
+      "CU12",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18140",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/grand-canyon/boxscore/18140",
+    "period": 2,
+    "start_clock": 1200,
+    "end_clock": 941,
+    "seconds": 259,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18140",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/grand-canyon/boxscore/18140",
+    "period": 2,
+    "start_clock": 941,
+    "end_clock": 893,
+    "seconds": 48,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU06",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18140",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/grand-canyon/boxscore/18140",
+    "period": 2,
+    "start_clock": 893,
+    "end_clock": 817,
+    "seconds": 76,
+    "players": [
+      "CU00",
+      "CU05",
+      "CU06",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18140",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/grand-canyon/boxscore/18140",
+    "period": 2,
+    "start_clock": 817,
+    "end_clock": 771,
+    "seconds": 46,
+    "players": [
+      "CU05",
+      "CU06",
+      "CU11",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18140",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/grand-canyon/boxscore/18140",
+    "period": 2,
+    "start_clock": 771,
+    "end_clock": 679,
+    "seconds": 92,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU06",
+      "CU11",
+      "CU12"
+    ]
+  },
+  {
+    "game_id": "18140",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/grand-canyon/boxscore/18140",
+    "period": 2,
+    "start_clock": 679,
+    "end_clock": 545,
+    "seconds": 134,
+    "players": [
+      "CU01",
+      "CU06",
+      "CU11",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18140",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/grand-canyon/boxscore/18140",
+    "period": 2,
+    "start_clock": 545,
+    "end_clock": 530,
+    "seconds": 15,
+    "players": [
+      "CU01",
+      "CU11",
+      "CU12",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18140",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/grand-canyon/boxscore/18140",
+    "period": 2,
+    "start_clock": 530,
+    "end_clock": 454,
+    "seconds": 76,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU12",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18140",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/grand-canyon/boxscore/18140",
+    "period": 2,
+    "start_clock": 454,
+    "end_clock": 344,
+    "seconds": 110,
+    "players": [
+      "CU00",
+      "CU05",
+      "CU12",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18140",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/grand-canyon/boxscore/18140",
+    "period": 2,
+    "start_clock": 344,
+    "end_clock": 197,
+    "seconds": 147,
+    "players": [
+      "CU00",
+      "CU05",
+      "CU06",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18140",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/grand-canyon/boxscore/18140",
+    "period": 2,
+    "start_clock": 197,
+    "end_clock": 100,
+    "seconds": 97,
+    "players": [
+      "CU05",
+      "CU11",
+      "CU12",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18140",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/grand-canyon/boxscore/18140",
+    "period": 2,
+    "start_clock": 100,
+    "end_clock": 27,
+    "seconds": 73,
+    "players": [
+      "CU01",
+      "CU11",
+      "CU12",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18140",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/grand-canyon/boxscore/18140",
+    "period": 2,
+    "start_clock": 27,
+    "end_clock": 23,
+    "seconds": 4,
+    "players": [
+      "CU05",
+      "CU06",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18140",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/grand-canyon/boxscore/18140",
+    "period": 2,
+    "start_clock": 23,
+    "end_clock": 15,
+    "seconds": 8,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU06",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18140",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/grand-canyon/boxscore/18140",
+    "period": 2,
+    "start_clock": 15,
+    "end_clock": 12,
+    "seconds": 3,
+    "players": [
+      "CU00",
+      "CU05",
+      "CU06",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18140",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/grand-canyon/boxscore/18140",
+    "period": 2,
+    "start_clock": 12,
+    "end_clock": 0,
+    "seconds": 12,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU05",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18141",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/utep/boxscore/18141",
+    "period": 1,
+    "start_clock": 1200,
+    "end_clock": 961,
+    "seconds": 239,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18141",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/utep/boxscore/18141",
+    "period": 1,
+    "start_clock": 961,
+    "end_clock": 928,
+    "seconds": 33,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU05",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18141",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/utep/boxscore/18141",
+    "period": 1,
+    "start_clock": 928,
+    "end_clock": 868,
+    "seconds": 60,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU05",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18141",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/utep/boxscore/18141",
+    "period": 1,
+    "start_clock": 868,
+    "end_clock": 692,
+    "seconds": 176,
+    "players": [
+      "CU00",
+      "CU05",
+      "CU06",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18141",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/utep/boxscore/18141",
+    "period": 1,
+    "start_clock": 692,
+    "end_clock": 527,
+    "seconds": 165,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU06",
+      "CU11",
+      "CU12"
+    ]
+  },
+  {
+    "game_id": "18141",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/utep/boxscore/18141",
+    "period": 1,
+    "start_clock": 527,
+    "end_clock": 497,
+    "seconds": 30,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU06",
+      "CU08",
+      "CU11"
+    ]
+  },
+  {
+    "game_id": "18141",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/utep/boxscore/18141",
+    "period": 1,
+    "start_clock": 497,
+    "end_clock": 390,
+    "seconds": 107,
+    "players": [
+      "CU05",
+      "CU06",
+      "CU08",
+      "CU11",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18141",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/utep/boxscore/18141",
+    "period": 1,
+    "start_clock": 390,
+    "end_clock": 239,
+    "seconds": 151,
+    "players": [
+      "CU05",
+      "CU08",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18141",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/utep/boxscore/18141",
+    "period": 1,
+    "start_clock": 239,
+    "end_clock": 184,
+    "seconds": 55,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU12",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18141",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/utep/boxscore/18141",
+    "period": 1,
+    "start_clock": 184,
+    "end_clock": 0,
+    "seconds": 184,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18141",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/utep/boxscore/18141",
+    "period": 2,
+    "start_clock": 1200,
+    "end_clock": 917,
+    "seconds": 283,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18141",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/utep/boxscore/18141",
+    "period": 2,
+    "start_clock": 917,
+    "end_clock": 750,
+    "seconds": 167,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU05",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18141",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/utep/boxscore/18141",
+    "period": 2,
+    "start_clock": 750,
+    "end_clock": 631,
+    "seconds": 119,
+    "players": [
+      "CU00",
+      "CU05",
+      "CU06",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18141",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/utep/boxscore/18141",
+    "period": 2,
+    "start_clock": 631,
+    "end_clock": 563,
+    "seconds": 68,
+    "players": [
+      "CU00",
+      "CU06",
+      "CU11",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18141",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/utep/boxscore/18141",
+    "period": 2,
+    "start_clock": 563,
+    "end_clock": 457,
+    "seconds": 106,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU12"
+    ]
+  },
+  {
+    "game_id": "18141",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/utep/boxscore/18141",
+    "period": 2,
+    "start_clock": 457,
+    "end_clock": 258,
+    "seconds": 199,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU08",
+      "CU11",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18141",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/utep/boxscore/18141",
+    "period": 2,
+    "start_clock": 258,
+    "end_clock": 123,
+    "seconds": 135,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU03",
+      "CU08",
+      "CU32"
+    ]
+  },
+  {
+    "game_id": "18141",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/utep/boxscore/18141",
+    "period": 2,
+    "start_clock": 123,
+    "end_clock": 0,
+    "seconds": 123,
+    "players": [
+      "CU03",
+      "CU06",
+      "CU15",
+      "CU32",
+      "CU41"
+    ]
+  },
+  {
+    "game_id": "18142",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/colorado-st-/boxscore/18142",
+    "period": 1,
+    "start_clock": 1200,
+    "end_clock": 883,
+    "seconds": 317,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18142",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/colorado-st-/boxscore/18142",
+    "period": 1,
+    "start_clock": 883,
+    "end_clock": 804,
+    "seconds": 79,
+    "players": [
+      "CU00",
+      "CU05",
+      "CU12",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18142",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/colorado-st-/boxscore/18142",
+    "period": 1,
+    "start_clock": 804,
+    "end_clock": 726,
+    "seconds": 78,
+    "players": [
+      "CU00",
+      "CU05",
+      "CU06",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18142",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/colorado-st-/boxscore/18142",
+    "period": 1,
+    "start_clock": 726,
+    "end_clock": 670,
+    "seconds": 56,
+    "players": [
+      "CU00",
+      "CU06",
+      "CU11",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18142",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/colorado-st-/boxscore/18142",
+    "period": 1,
+    "start_clock": 670,
+    "end_clock": 591,
+    "seconds": 79,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU06",
+      "CU11",
+      "CU12"
+    ]
+  },
+  {
+    "game_id": "18142",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/colorado-st-/boxscore/18142",
+    "period": 1,
+    "start_clock": 591,
+    "end_clock": 527,
+    "seconds": 64,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU08",
+      "CU11",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18142",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/colorado-st-/boxscore/18142",
+    "period": 1,
+    "start_clock": 527,
+    "end_clock": 386,
+    "seconds": 141,
+    "players": [
+      "CU01",
+      "CU08",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18142",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/colorado-st-/boxscore/18142",
+    "period": 1,
+    "start_clock": 386,
+    "end_clock": 310,
+    "seconds": 76,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18142",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/colorado-st-/boxscore/18142",
+    "period": 1,
+    "start_clock": 310,
+    "end_clock": 309,
+    "seconds": 1,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU12",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18142",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/colorado-st-/boxscore/18142",
+    "period": 1,
+    "start_clock": 309,
+    "end_clock": 206,
+    "seconds": 103,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU05",
+      "CU12",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18142",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/colorado-st-/boxscore/18142",
+    "period": 1,
+    "start_clock": 206,
+    "end_clock": 61,
+    "seconds": 145,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU06",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18142",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/colorado-st-/boxscore/18142",
+    "period": 1,
+    "start_clock": 61,
+    "end_clock": 31,
+    "seconds": 30,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18142",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/colorado-st-/boxscore/18142",
+    "period": 1,
+    "start_clock": 31,
+    "end_clock": 0,
+    "seconds": 31,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU08",
+      "CU11",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18142",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/colorado-st-/boxscore/18142",
+    "period": 2,
+    "start_clock": 1200,
+    "end_clock": 898,
+    "seconds": 302,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18142",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/colorado-st-/boxscore/18142",
+    "period": 2,
+    "start_clock": 898,
+    "end_clock": 868,
+    "seconds": 30,
+    "players": [
+      "CU00",
+      "CU05",
+      "CU11",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18142",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/colorado-st-/boxscore/18142",
+    "period": 2,
+    "start_clock": 868,
+    "end_clock": 802,
+    "seconds": 66,
+    "players": [
+      "CU00",
+      "CU08",
+      "CU11",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18142",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/colorado-st-/boxscore/18142",
+    "period": 2,
+    "start_clock": 802,
+    "end_clock": 780,
+    "seconds": 22,
+    "players": [
+      "CU00",
+      "CU05",
+      "CU08",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18142",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/colorado-st-/boxscore/18142",
+    "period": 2,
+    "start_clock": 780,
+    "end_clock": 599,
+    "seconds": 181,
+    "players": [
+      "CU00",
+      "CU08",
+      "CU11",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18142",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/colorado-st-/boxscore/18142",
+    "period": 2,
+    "start_clock": 599,
+    "end_clock": 558,
+    "seconds": 41,
+    "players": [
+      "CU00",
+      "CU11",
+      "CU12",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18142",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/colorado-st-/boxscore/18142",
+    "period": 2,
+    "start_clock": 558,
+    "end_clock": 531,
+    "seconds": 27,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU05",
+      "CU12",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18142",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/colorado-st-/boxscore/18142",
+    "period": 2,
+    "start_clock": 531,
+    "end_clock": 443,
+    "seconds": 88,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18142",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/colorado-st-/boxscore/18142",
+    "period": 2,
+    "start_clock": 443,
+    "end_clock": 428,
+    "seconds": 15,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU11",
+      "CU12",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18142",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/colorado-st-/boxscore/18142",
+    "period": 2,
+    "start_clock": 428,
+    "end_clock": 347,
+    "seconds": 81,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU12"
+    ]
+  },
+  {
+    "game_id": "18142",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/colorado-st-/boxscore/18142",
+    "period": 2,
+    "start_clock": 347,
+    "end_clock": 251,
+    "seconds": 96,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18142",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/colorado-st-/boxscore/18142",
+    "period": 2,
+    "start_clock": 251,
+    "end_clock": 213,
+    "seconds": 38,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18142",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/colorado-st-/boxscore/18142",
+    "period": 2,
+    "start_clock": 213,
+    "end_clock": 208,
+    "seconds": 5,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18142",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/colorado-st-/boxscore/18142",
+    "period": 2,
+    "start_clock": 208,
+    "end_clock": 147,
+    "seconds": 61,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18142",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/colorado-st-/boxscore/18142",
+    "period": 2,
+    "start_clock": 147,
+    "end_clock": 139,
+    "seconds": 8,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18142",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/colorado-st-/boxscore/18142",
+    "period": 2,
+    "start_clock": 139,
+    "end_clock": 96,
+    "seconds": 43,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18142",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/colorado-st-/boxscore/18142",
+    "period": 2,
+    "start_clock": 96,
+    "end_clock": 94,
+    "seconds": 2,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU05",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18142",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/colorado-st-/boxscore/18142",
+    "period": 2,
+    "start_clock": 94,
+    "end_clock": 85,
+    "seconds": 9,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU05",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18142",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/colorado-st-/boxscore/18142",
+    "period": 2,
+    "start_clock": 85,
+    "end_clock": 71,
+    "seconds": 14,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU05",
+      "CU12",
+      "CU24"
+    ]
+  },
+  {
+    "game_id": "18142",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/colorado-st-/boxscore/18142",
+    "period": 2,
+    "start_clock": 71,
+    "end_clock": 31,
+    "seconds": 40,
+    "players": [
+      "CU01",
+      "CU05",
+      "CU11",
+      "CU24",
+      "CU34"
+    ]
+  },
+  {
+    "game_id": "18142",
+    "source": "https://cubuffs.com/sports/mens-basketball/stats/2026/colorado-st-/boxscore/18142",
+    "period": 2,
+    "start_clock": 31,
+    "end_clock": 0,
+    "seconds": 31,
+    "players": [
+      "CU00",
+      "CU01",
+      "CU11",
+      "CU12",
+      "CU24"
+    ]
+  }
+]

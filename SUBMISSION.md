@@ -8,9 +8,11 @@ The source guidelines conflict on course weight (20% on page 1; 15% on page 6). 
 
 ## Current status
 
+The app now defaults to CU official statistics: 14 stat-listed players, nine in the default candidate pool, nine reconciled game logs, and 76 observed lineups. Data run through December 5, 2026. Thirteen automated tests pass. Read DATA.md and use cu_experiments.py for current CU results; experiments.py remains the fictional baseline. Both defensive ratings are unmeasured scouting inputs initialized to neutral 5. No Kaggle model is used.
+
 Implemented: editable fictional roster; explicit opponent-response weights; next-lineup locks and full-horizon exclusions; exact next-lineup benchmark; Gurobi rotation planning; carried actual minutes and play/rest history; manual overrides; feasibility audits; scenario script; local launch instructions.
 
-A five-page technical memo draft is included as technical-memo.pdf, with editable text in technical-memo.txt. Seven backend tests and one app integration test pass.
+A five-page technical memo draft is included as technical-memo.pdf, with editable text in technical-memo.txt. The current suite contains thirteen passing backend, data, reconstruction, and app interaction tests.
 
 The team must review the chosen rating anchors and modeling assumptions, understand the mathematical formulation, run the app on its presentation computer with Gurobi access, add team/course identification to the memo, make the final recording, and upload the required files. No claim is made that staff reviewed the model or that fictional ratings represent CU athletes.
 
