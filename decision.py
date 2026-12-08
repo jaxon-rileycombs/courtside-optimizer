@@ -4,7 +4,7 @@ from datetime import datetime,timezone
 from pathlib import Path
 from backend import optimize,scores,verification_report
 from cu_experiments import balanced_minutes_policy
-MODEL_VERSION='2.0'
+MODEL_VERSION='2.1'
 def data_version():
     root=Path(__file__).parent/'data'
     return hashlib.sha256(b''.join((root/p).read_bytes() for p in ['cu_player_stats.csv','cu_provenance.json','cu_verified_stints.json','matchups.json','players.csv'])).hexdigest()[:16]

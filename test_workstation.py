@@ -1,0 +1,72 @@
+"""Workstation events must create real model restrictions and defensible comparisons."""
+import copy,unittest,json
+from pathlib import Path
+from streamlit.testing.v1 import AppTest
+from backend import optimize,settings,check_plan,enumerate_lineups
+from decision import fingerprint
+from workstation import *
+class WorkstationTests(unittest.TestCase):
+    def test_next_stint_exclusion_not_full_horizon(self):
+        i=initial_inputs();i['config']['next_exclusions']=['CU24'];r=solve(i,'Sit Hargress')
+        self.assertEqual(r['result']['status'],'OPTIMAL')
+        self.assertNotIn('CU24',r['result']['lineups'][0])
+        self.assertGreater(r['result']['minutes']['CU24'],0)
+        self.assertTrue(all('CU24' not in a['players'] for a in enumerate_lineups(i['players'],i['config'])))
+        bad=copy.deepcopy(r['result']);bad['lineups'][0]=['CU24']+bad['lineups'][0][1:]
+        with self.assertRaises(AssertionError):check_plan(i['players'],i['config'],bad)
+    def test_revisions_and_event_deduplication(self):
+        s=new_state();e=dict(id='one',revision=0,type='solve',inputs=s['inputs'],name='Baseline')
+        action(s,e);self.assertEqual(s['revision'],1);self.assertEqual(len(s['records']),1)
+        action(s,e);self.assertEqual(len(s['records']),1)
+        with self.assertRaises(ValueError):action(s,dict(id='old',revision=0,type='reset'))
+    def test_generate_real_candidates_and_conditional_ranking(self):
+        s=new_state();action(s,dict(id='base',revision=0,type='solve',name='Reference'))
+        action(s,dict(id='generate',revision=1,type='generate',inputs=s['inputs']))
+        self.assertEqual(len(s['records']),9)
+        rows=ranking(s['reference'],s['records'])
+        conditional=next(r for r in rows if r['name'].startswith('Unavailable'))
+        self.assertTrue(conditional['conditional']);self.assertIsNone(conditional['rank'])
+        scores=[r['common_score'] for r in rows if r['comparable']]
+        self.assertEqual(scores,sorted(scores,reverse=True))
+        self.assertTrue(all(v<=scores[0]+1e-5 for v in scores))
+        for r in rows:
+            if r['status']=='OPTIMAL':
+                b=s['records'][r['id']];self.assertTrue(check_plan(b['inputs']['players'],b['inputs']['config'],b['result']))
+        count=len(s['records']);key=rows[0]['id']
+        action(s,dict(id='dupe',revision=s['revision'],type='duplicate',key=key,name='Copy'))
+        self.assertEqual(len(s['records']),count+1)
+        duplicate=s['active'];action(s,dict(id='rename',revision=s['revision'],type='rename',key=duplicate,name='Edited name'))
+        self.assertEqual(s['records'][duplicate]['name'],'Edited name')
+        action(s,dict(id='delete',revision=s['revision'],type='delete',key=duplicate))
+        self.assertEqual(len(s['records']),count)
+    def test_continuity_sweep_is_independently_solved(self):
+        s=new_state();action(s,dict(id='sweep',revision=0,type='sweep',inputs=s['inputs'],penalties=[0,1.5,3,8]))
+        rows=list(s['records'].values());self.assertEqual(len(rows),4)
+        self.assertEqual([b['sweep_penalty'] for b in rows],[0,1.5,3,8])
+        self.assertTrue(all(b['result']['status']=='OPTIMAL' for b in rows))
+        entries=[b['result']['entrants'] for b in rows]
+        self.assertTrue(all(a>=b for a,b in zip(entries,entries[1:])))
+        for b in rows:self.assertAlmostEqual(b['result']['objective'],b['result']['raw_score_minutes']-b['sweep_penalty']*b['result']['entrants'])
+    def test_manual_assessment_and_infeasible_proposal(self):
+        i=initial_inputs();b=solve(i,'Base');q=b['result']['lineups'][0]
+        self.assertTrue(lineup_assessment(i,q)['feasible'])
+        self.assertFalse(lineup_assessment(i,q[:4])['feasible'])
+        bad=copy.deepcopy(i);bad['config']['locks']=[p['id'] for p in i['players'][:6]]
+        s=new_state();action(s,dict(id='bad',revision=0,type='solve',inputs=bad))
+        self.assertEqual(s['records'][s['active']]['result']['status'],'INFEASIBLE')
+        self.assertFalse(s['error'])
+        action(s,dict(id='undo',revision=1,type='undo'));self.assertEqual(s['inputs'],i)
+    def test_actual_history_completion_and_missing_weights(self):
+        s=new_state();b=solve(s['inputs'],'base');q=b['result']['lineups'][0];old=copy.deepcopy(s['inputs'])
+        action(s,dict(id='actual',revision=0,type='commit',inputs=old,lineup=q))
+        self.assertEqual(sum(p['minutes_played'] for p in s['inputs']['players']),10)
+        self.assertEqual(s['inputs']['config']['stints'],7)
+        bad=copy.deepcopy(s['inputs']);bad['config']['weights']=dict.fromkeys(ATTRS,0)
+        count=len(s['records']);action(s,dict(id='invalid',revision=1,type='solve',inputs=bad))
+        self.assertTrue(s['error']);self.assertEqual(len(s['records']),count)
+    def test_custom_component_app_boots(self):
+        a=AppTest.from_file(str(Path(__file__).with_name('app.py'))).run(timeout=30)
+        self.assertFalse(a.exception)
+        s=a.session_state['workstation'];self.assertEqual(s['records'][s['active']]['result']['status'],'OPTIMAL')
+        exposed=public_state(s);self.assertNotIn('undo',exposed);self.assertEqual(len(exposed['boards']['score']),1)
+if __name__=='__main__':unittest.main()

@@ -5,3 +5,5 @@ __pycache__/
 *.lic
 .streamlit/secrets.toml
 .DS_Store
+
+frontend/node_modules/

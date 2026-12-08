@@ -1,0 +1,1 @@
+{"name":"courtside-workstation","version":"2.1.0","private":true,"type":"module","scripts":{"build":"vite build","dev":"vite --host 127.0.0.1"},"dependencies":{"react":"18.3.1","react-dom":"18.3.1","streamlit-component-lib":"2.0.0","lucide-react":"0.468.0","katex":"0.16.11"},"devDependencies":{"vite":"6.4.1"}}

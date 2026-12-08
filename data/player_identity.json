@@ -1,0 +1,100 @@
+{
+  "CU24": {
+    "name": "Barrington Hargress",
+    "portrait": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fcubuffs.com%2Fimages%2F2026%2F9%2F18%2Fweb_Barrington_Hargress.jpg&width=240&height=320&type=webp",
+    "source": "https://cubuffs.com/sports/mens-basketball/roster/2026-27",
+    "jersey": 24,
+    "position": "G"
+  },
+  "CU12": {
+    "name": "Justin Neely",
+    "portrait": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fcubuffs.com%2Fimages%2F2026%2F9%2F18%2Fweb_Justin_Neely.jpg&width=240&height=320&type=webp",
+    "source": "https://cubuffs.com/sports/mens-basketball/roster/2026-27",
+    "jersey": 12,
+    "position": "F"
+  },
+  "CU05": {
+    "name": "Josiah Sanders",
+    "portrait": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fcubuffs.com%2Fimages%2F2026%2F9%2F18%2Fweb_Josiah_Sanders.jpg&width=240&height=320&type=webp",
+    "source": "https://cubuffs.com/sports/mens-basketball/roster/2026-27",
+    "jersey": 5,
+    "position": "G"
+  },
+  "CU11": {
+    "name": "Jalin Holland",
+    "portrait": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fcubuffs.com%2Fimages%2F2026%2F9%2F18%2Fweb_Jalin_Holland.jpg&width=240&height=320&type=webp",
+    "source": "https://cubuffs.com/sports/mens-basketball/roster/2026-27",
+    "jersey": 11,
+    "position": "G"
+  },
+  "CU00": {
+    "name": "Ian Inman",
+    "portrait": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fcubuffs.com%2Fimages%2F2026%2F9%2F18%2Fweb_Ian_Inman.jpg&width=240&height=320&type=webp",
+    "source": "https://cubuffs.com/sports/mens-basketball/roster/2026-27",
+    "jersey": 0,
+    "position": "G/F"
+  },
+  "CU34": {
+    "name": "Noah Feddersen",
+    "portrait": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fcubuffs.com%2Fimages%2F2026%2F9%2F18%2Fweb_Noah_Feddersen.jpg&width=240&height=320&type=webp",
+    "source": "https://cubuffs.com/sports/mens-basketball/roster/2026-27",
+    "jersey": 34,
+    "position": "C"
+  },
+  "CU01": {
+    "name": "Alex Dickeson",
+    "portrait": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fcubuffs.com%2Fimages%2F2026%2F9%2F18%2Fweb_Alex_Dickeson.jpg&width=240&height=320&type=webp",
+    "source": "https://cubuffs.com/sports/mens-basketball/roster/2026-27",
+    "jersey": 1,
+    "position": "G"
+  },
+  "CU08": {
+    "name": "Goc Malual",
+    "portrait": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fcubuffs.com%2Fimages%2F2026%2F9%2F18%2Fweb_Goc_Malual.jpg&width=240&height=320&type=webp",
+    "source": "https://cubuffs.com/sports/mens-basketball/roster/2026-27",
+    "jersey": 8,
+    "position": "F"
+  },
+  "CU06": {
+    "name": "David Gomez",
+    "portrait": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fcubuffs.com%2Fimages%2F2026%2F9%2F18%2Fweb_David_Gomez.jpg&width=240&height=320&type=webp",
+    "source": "https://cubuffs.com/sports/mens-basketball/roster/2026-27",
+    "jersey": 6,
+    "position": "F"
+  },
+  "CU32": {
+    "name": "Eric Jacobsen",
+    "portrait": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fcubuffs.com%2Fimages%2F2026%2F9%2F18%2Fweb_Eric_Jacobsen.jpg&width=240&height=320&type=webp",
+    "source": "https://cubuffs.com/sports/mens-basketball/roster/2026-27",
+    "jersey": 32,
+    "position": "C"
+  },
+  "CU03": {
+    "name": "Amir Jones",
+    "portrait": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fcubuffs.com%2Fimages%2F2026%2F9%2F18%2Fweb_Amir_Jones.jpg&width=240&height=320&type=webp",
+    "source": "https://cubuffs.com/sports/mens-basketball/roster/2026-27",
+    "jersey": 3,
+    "position": "G"
+  },
+  "CU23": {
+    "name": "Chase Hill",
+    "portrait": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fcubuffs.com%2Fimages%2F2026%2F9%2F18%2Fweb_Chase_Hill.jpg&width=240&height=320&type=webp",
+    "source": "https://cubuffs.com/sports/mens-basketball/roster/2026-27",
+    "jersey": 23,
+    "position": "F"
+  },
+  "CU15": {
+    "name": "Rider Portela",
+    "portrait": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fcubuffs.com%2Fimages%2F2026%2F9%2F18%2Fweb_Rider_Portela.jpg&width=240&height=320&type=webp",
+    "source": "https://cubuffs.com/sports/mens-basketball/roster/2026-27",
+    "jersey": 15,
+    "position": "G"
+  },
+  "CU41": {
+    "name": "Nick Randall",
+    "portrait": "https://images.sidearmdev.com/crop?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fcubuffs.com%2Fimages%2F2026%2F9%2F18%2Fweb_Nick_Randall.jpg&width=240&height=320&type=webp",
+    "source": "https://cubuffs.com/sports/mens-basketball/roster/2026-27",
+    "jersey": 41,
+    "position": "F"
+  }
+}

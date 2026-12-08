@@ -25,7 +25,7 @@ def load_roster(path=None):
 
 def settings(**updates):
     c = dict(stints=8, duration=2, max_run=3, min_rest=1, min_shooters=2,
-             continuity=1.5, locks=[], exclusions=[], weights=dict(zip(ATTRS, PROFILES['Balanced'])))
+             continuity=1.5, locks=[], exclusions=[], next_exclusions=[], weights=dict(zip(ATTRS, PROFILES['Balanced'])))
     c.update(updates)
     return c
 
@@ -43,7 +43,7 @@ def validate(players, c):
     if set(w) != set(ATTRS) or any(not math.isfinite(v) or v < 0 for v in w.values()) or sum(w.values()) <= 0:
         raise ValueError('Provide six nonnegative finite weights with positive total.')
     ids = {p['id'] for p in players}
-    if (set(c['locks']) | set(c['exclusions'])) - ids:
+    if (set(c['locks']) | set(c['exclusions']) | set(c.get('next_exclusions',[]))) - ids:
         raise ValueError('Unknown locked or excluded player ID.')
     for p in players:
         for a in ATTRS:
@@ -75,7 +75,7 @@ def lineup_ok(lineup, players, c):
     return (len(ps) == 5 and all(usable(p, c) and p['minutes_cap'] - p['minutes_played'] >= c['duration']
             and p['prior_run'] < c['max_run']
             and (p['prior_run'] > 0 or p['prior_rest'] >= c['min_rest']) for p in ps)
-            and set(c['locks']) <= set(lineup) and sum(p['handler'] for p in ps) >= 1
+            and set(c['locks']) <= set(lineup) and not(set(c.get('next_exclusions',[])) & set(lineup)) and sum(p['handler'] for p in ps) >= 1
             and sum(p['big'] for p in ps) >= 1
             and sum(p['shooting'] >= 7 for p in ps) >= c['min_shooters'])
 
@@ -131,6 +131,8 @@ def optimize(players, c, single=False):
                 m.addConstr(c['duration'] * gp.quicksum(x[i,t] for t in range(n)) <= p['minutes_cap']-p['minutes_played'], name=f'minutes_{i}')
             for i in c['locks']:
                 m.addConstr(x[i,0] == 1, name=f'next_lineup_lock_{i}')
+            for i in c.get('next_exclusions',[]):
+                m.addConstr(x[i,0] == 0, name=f'next_lineup_exclude_{i}')
             s = scores(players, c)
             raw = gp.quicksum(c['duration'] * s[i] * x[i,t] for i in ids for t in range(n))
             # Pregame initial selections are not substitutions.
@@ -181,7 +183,7 @@ def verification_report(players,c,result):
             else:rest[i]+=1;run[i]=0
     record('Role and shooter coverage',coverage,'Handler, interior qualification and shooter minimum in each stint')
     record('Availability and exclusions',eligibility,'No unavailable, excluded or fouled-out selections')
-    record('Next-lineup locks',bool(lineups) and set(c['locks'])<=set(lineups[0]),'Locks apply only to the next stint')
+    record('Next-lineup locks',bool(lineups) and set(c['locks'])<=set(lineups[0]) and not(set(c.get('next_exclusions',[])) & set(lineups[0])),'Locks and next-stint exclusions apply only to the next stint')
     record('Consecutive playing limit',run_ok,'Simulated from actual carried playing history')
     record('Required rest',rest_ok,'Simulated from actual carried bench history')
     record('Individual minute bounds',all(used[p['id']]+p['minutes_played']<=p['minutes_cap'] for p in players),'Actual plus planned minutes do not exceed caps')

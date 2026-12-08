@@ -7,7 +7,7 @@ from cu_data import load_cu_roster,history_for,read_json
 def balanced_minutes_policy(players,c):
     state=copy.deepcopy(players);plan=[];s=scores(players,c)
     for t in range(c['stints']):
-        local=dict(c,locks=c['locks'] if t==0 else [])
+        local=dict(c,locks=c['locks'] if t==0 else [],next_exclusions=c.get('next_exclusions',[]) if t==0 else [])
         choices=enumerate_lineups(state,local)
         if not choices:return dict(status='INFEASIBLE',completed_stints=len(plan),message='Heuristic ran out of feasible next lineups; no full-plan improvement claimed.')
         minutes={p['id']:p['minutes_played'] for p in state}

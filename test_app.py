@@ -1,4 +1,4 @@
-"""Actual Streamlit interaction tests; optimization is never replaced by canned results."""
+"""Preserved evidence-interface Streamlit interaction tests; optimization is never replaced by canned results."""
 import copy
 import unittest
 from pathlib import Path
@@ -7,7 +7,7 @@ from streamlit.testing.v1 import AppTest
 
 class AppTests(unittest.TestCase):
     def app(self):
-        a=AppTest.from_file(str(Path(__file__).with_name('app.py'))).run(timeout=30)
+        a=AppTest.from_file(str(Path(__file__).with_name('legacy_app.py'))).run(timeout=30)
         self.assertFalse(a.exception)
         return a
     def widget(self,a,kind,label):return next(w for w in getattr(a,kind) if w.label==label)
