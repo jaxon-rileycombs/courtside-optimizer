@@ -1,386 +1,386 @@
-test_infeasibility_and_actual_history (test_app.AppTests.test_infeasibility_and_actual_history) ... 2026-12-08 00:28:10.416 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
-2026-12-08 00:28:10.602 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
-2026-12-08 00:28:10.602 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
-2026-12-08 00:28:10.602 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
-2026-12-08 00:28:10.603 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
-2026-12-08 00:28:10.742 DEBUG   streamlit.runtime.caching.cache_data_api: Creating new DataCache (key=61c16a190a810c0a4154deaf2c1c8fa4, persist=None, max_entries=None, max_size_bytes=None, ttl=None)
-2026-12-08 00:28:10.742 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:10.743 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache MISS: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:10.743 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache MISS: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:10.755 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
-2026-12-08 00:28:10.755 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
-2026-12-08 00:28:10.758 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
-2026-12-08 00:28:10.759 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
-2026-12-08 00:28:10.759 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
-2026-12-08 00:28:10.759 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
-2026-12-08 00:28:10.759 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
-2026-12-08 00:28:10.789 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:10.790 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:10.804 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
-2026-12-08 00:28:10.804 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
-2026-12-08 00:28:10.807 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
-2026-12-08 00:28:10.807 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
-2026-12-08 00:28:10.807 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
-2026-12-08 00:28:10.807 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
-2026-12-08 00:28:10.808 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
-2026-12-08 00:28:10.836 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:10.837 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:11.011 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
-2026-12-08 00:28:11.011 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
-2026-12-08 00:28:11.011 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
-2026-12-08 00:28:11.011 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
-2026-12-08 00:28:11.012 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
-2026-12-08 00:28:11.012 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
-2026-12-08 00:28:11.013 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:11.014 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:11.077 DEBUG   streamlit.runtime.memory_media_file_storage: Adding media file bfc8a476d7543773b5fa3bb07b7f7d80
-2026-12-08 00:28:11.080 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
-2026-12-08 00:28:11.080 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
-2026-12-08 00:28:11.083 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
-2026-12-08 00:28:11.083 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
-2026-12-08 00:28:11.083 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
-2026-12-08 00:28:11.084 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
-2026-12-08 00:28:11.084 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
-2026-12-08 00:28:11.114 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:11.115 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:11.154 DEBUG   streamlit.runtime.memory_media_file_storage: Adding media file bfc8a476d7543773b5fa3bb07b7f7d80
-2026-12-08 00:28:11.154 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
-2026-12-08 00:28:11.155 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
-2026-12-08 00:28:11.157 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
-2026-12-08 00:28:11.157 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
-2026-12-08 00:28:11.158 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
-2026-12-08 00:28:11.158 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
-2026-12-08 00:28:11.158 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
-2026-12-08 00:28:11.187 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:11.201 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:11.242 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
-2026-12-08 00:28:11.242 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
-2026-12-08 00:28:11.243 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
-2026-12-08 00:28:11.243 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
-2026-12-08 00:28:11.243 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
-2026-12-08 00:28:11.243 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
-2026-12-08 00:28:11.245 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:11.245 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:11.247 WARNING streamlit.elements.lib.policies: The widget with key "horizon_minutes" was created with a default value but also had its value set via the Session State API.
-2026-12-08 00:28:11.254 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
-2026-12-08 00:28:11.255 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
-2026-12-08 00:28:11.257 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
-2026-12-08 00:28:11.257 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
-2026-12-08 00:28:11.257 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
-2026-12-08 00:28:11.257 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
-2026-12-08 00:28:11.257 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
-2026-12-08 00:28:11.287 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:11.287 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:11.295 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
-2026-12-08 00:28:11.296 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
-2026-12-08 00:28:11.298 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
-2026-12-08 00:28:11.298 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
-2026-12-08 00:28:11.298 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
-2026-12-08 00:28:11.298 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
-2026-12-08 00:28:11.298 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
-2026-12-08 00:28:11.328 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:11.329 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:11.405 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
-2026-12-08 00:28:11.405 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
-2026-12-08 00:28:11.405 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
-2026-12-08 00:28:11.405 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
-2026-12-08 00:28:11.406 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
-2026-12-08 00:28:11.406 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
-2026-12-08 00:28:11.407 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:11.408 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:11.416 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
-2026-12-08 00:28:11.416 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+test_infeasibility_and_actual_history (test_app.AppTests.test_infeasibility_and_actual_history) ... 2026-12-08 00:30:13.534 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-08 00:30:13.684 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-12-08 00:30:13.684 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-12-08 00:30:13.684 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-12-08 00:30:13.685 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-12-08 00:30:13.804 DEBUG   streamlit.runtime.caching.cache_data_api: Creating new DataCache (key=61c16a190a810c0a4154deaf2c1c8fa4, persist=None, max_entries=None, max_size_bytes=None, ttl=None)
+2026-12-08 00:30:13.804 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:13.804 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache MISS: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:13.805 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache MISS: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:13.814 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-12-08 00:30:13.814 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+2026-12-08 00:30:13.817 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
+2026-12-08 00:30:13.818 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-12-08 00:30:13.818 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-12-08 00:30:13.818 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-12-08 00:30:13.818 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-12-08 00:30:13.846 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:13.847 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:13.859 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-12-08 00:30:13.860 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+2026-12-08 00:30:13.863 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
+2026-12-08 00:30:13.863 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-12-08 00:30:13.864 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-12-08 00:30:13.864 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-12-08 00:30:13.864 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-12-08 00:30:13.892 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:13.893 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:14.062 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-12-08 00:30:14.062 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+2026-12-08 00:30:14.062 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-12-08 00:30:14.062 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-12-08 00:30:14.062 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-12-08 00:30:14.063 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-12-08 00:30:14.064 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:14.065 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:14.121 DEBUG   streamlit.runtime.memory_media_file_storage: Adding media file ebfd182bce7acb34215ca0d0b2b11a99
+2026-12-08 00:30:14.125 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-12-08 00:30:14.125 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+2026-12-08 00:30:14.128 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
+2026-12-08 00:30:14.128 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-12-08 00:30:14.128 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-12-08 00:30:14.128 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-12-08 00:30:14.129 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-12-08 00:30:14.158 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:14.158 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:14.195 DEBUG   streamlit.runtime.memory_media_file_storage: Adding media file ebfd182bce7acb34215ca0d0b2b11a99
+2026-12-08 00:30:14.196 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-12-08 00:30:14.196 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+2026-12-08 00:30:14.199 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
+2026-12-08 00:30:14.199 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-12-08 00:30:14.199 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-12-08 00:30:14.199 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-12-08 00:30:14.200 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-12-08 00:30:14.229 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:14.229 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:14.268 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-12-08 00:30:14.268 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+2026-12-08 00:30:14.268 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-12-08 00:30:14.269 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-12-08 00:30:14.269 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-12-08 00:30:14.269 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-12-08 00:30:14.270 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:14.271 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:14.273 WARNING streamlit.elements.lib.policies: The widget with key "horizon_minutes" was created with a default value but also had its value set via the Session State API.
+2026-12-08 00:30:14.281 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-12-08 00:30:14.281 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+2026-12-08 00:30:14.284 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
+2026-12-08 00:30:14.284 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-12-08 00:30:14.284 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-12-08 00:30:14.284 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-12-08 00:30:14.285 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-12-08 00:30:14.313 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:14.313 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:14.322 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-12-08 00:30:14.322 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+2026-12-08 00:30:14.325 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
+2026-12-08 00:30:14.325 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-12-08 00:30:14.325 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-12-08 00:30:14.325 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-12-08 00:30:14.326 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-12-08 00:30:14.354 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:14.354 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:14.429 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-12-08 00:30:14.429 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+2026-12-08 00:30:14.429 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-12-08 00:30:14.429 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-12-08 00:30:14.430 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-12-08 00:30:14.430 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-12-08 00:30:14.431 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:14.432 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:14.441 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-12-08 00:30:14.441 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
 ok
-test_navigation_staleness_and_persistent_restrictions (test_app.AppTests.test_navigation_staleness_and_persistent_restrictions) ... 2026-12-08 00:28:11.418 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
-2026-12-08 00:28:11.492 DEBUG   streamlit.components.v2.manifest_scanner: Filtered 69 packages down to 1 candidates for component scanning
-2026-12-08 00:28:11.492 DEBUG   streamlit.components.v2.manifest_scanner: Scanning 1 candidate packages for component manifests using 1 worker threads
-2026-12-08 00:28:11.518 DEBUG   streamlit.components.v2.manifest_scanner: Found 0 component manifests total
-2026-12-08 00:28:11.519 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
-2026-12-08 00:28:11.519 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
-2026-12-08 00:28:11.519 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
-2026-12-08 00:28:11.520 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
-2026-12-08 00:28:11.520 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
-2026-12-08 00:28:11.548 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:11.548 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:11.553 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
-2026-12-08 00:28:11.554 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
-2026-12-08 00:28:11.556 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
-2026-12-08 00:28:11.556 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
-2026-12-08 00:28:11.557 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
-2026-12-08 00:28:11.557 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
-2026-12-08 00:28:11.557 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
-2026-12-08 00:28:11.587 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:11.588 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:11.729 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
-2026-12-08 00:28:11.730 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
-2026-12-08 00:28:11.730 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
-2026-12-08 00:28:11.730 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
-2026-12-08 00:28:11.730 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
-2026-12-08 00:28:11.730 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
-2026-12-08 00:28:11.731 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:11.732 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:11.741 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
-2026-12-08 00:28:11.742 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
-2026-12-08 00:28:11.743 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
-2026-12-08 00:28:11.744 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
-2026-12-08 00:28:11.744 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
-2026-12-08 00:28:11.744 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
-2026-12-08 00:28:11.744 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
-2026-12-08 00:28:11.773 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:11.773 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:11.845 DEBUG   streamlit.runtime.memory_media_file_storage: Adding media file b93634edd921e3a125b03f238962adf0
-2026-12-08 00:28:11.846 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
-2026-12-08 00:28:11.846 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
-2026-12-08 00:28:11.849 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
-2026-12-08 00:28:11.850 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
-2026-12-08 00:28:11.851 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
-2026-12-08 00:28:11.851 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
-2026-12-08 00:28:11.851 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
-2026-12-08 00:28:11.883 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:11.884 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:11.894 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
-2026-12-08 00:28:11.894 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
-2026-12-08 00:28:11.897 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
-2026-12-08 00:28:11.897 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
-2026-12-08 00:28:11.897 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
-2026-12-08 00:28:11.897 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
-2026-12-08 00:28:11.898 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
-2026-12-08 00:28:11.927 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:11.928 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:11.941 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
-2026-12-08 00:28:11.941 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
-2026-12-08 00:28:11.944 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
-2026-12-08 00:28:11.944 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
-2026-12-08 00:28:11.944 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
-2026-12-08 00:28:11.945 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
-2026-12-08 00:28:11.945 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
-2026-12-08 00:28:11.974 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:11.975 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:11.986 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
-2026-12-08 00:28:11.993 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
-2026-12-08 00:28:11.995 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
-2026-12-08 00:28:11.995 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
-2026-12-08 00:28:11.996 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
-2026-12-08 00:28:11.996 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
-2026-12-08 00:28:11.996 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
-2026-12-08 00:28:12.026 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:12.026 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:12.149 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
-2026-12-08 00:28:12.150 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
-2026-12-08 00:28:12.150 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
-2026-12-08 00:28:12.150 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
-2026-12-08 00:28:12.150 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
-2026-12-08 00:28:12.151 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
-2026-12-08 00:28:12.152 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:12.153 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:12.196 DEBUG   streamlit.runtime.memory_media_file_storage: Adding media file 2336c824788de926c778d5cf0fdafae7
-2026-12-08 00:28:12.197 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
-2026-12-08 00:28:12.197 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
-2026-12-08 00:28:12.201 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
-2026-12-08 00:28:12.201 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
-2026-12-08 00:28:12.201 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
-2026-12-08 00:28:12.201 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
-2026-12-08 00:28:12.202 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
-2026-12-08 00:28:12.231 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:12.232 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:12.244 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
-2026-12-08 00:28:12.244 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+test_navigation_staleness_and_persistent_restrictions (test_app.AppTests.test_navigation_staleness_and_persistent_restrictions) ... 2026-12-08 00:30:14.442 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-08 00:30:14.504 DEBUG   streamlit.components.v2.manifest_scanner: Filtered 69 packages down to 1 candidates for component scanning
+2026-12-08 00:30:14.504 DEBUG   streamlit.components.v2.manifest_scanner: Scanning 1 candidate packages for component manifests using 1 worker threads
+2026-12-08 00:30:14.538 DEBUG   streamlit.components.v2.manifest_scanner: Found 0 component manifests total
+2026-12-08 00:30:14.539 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
+2026-12-08 00:30:14.540 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-12-08 00:30:14.540 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-12-08 00:30:14.540 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-12-08 00:30:14.540 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-12-08 00:30:14.569 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:14.569 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:14.573 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-12-08 00:30:14.574 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+2026-12-08 00:30:14.576 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
+2026-12-08 00:30:14.576 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-12-08 00:30:14.576 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-12-08 00:30:14.577 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-12-08 00:30:14.577 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-12-08 00:30:14.604 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:14.605 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:14.744 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-12-08 00:30:14.744 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+2026-12-08 00:30:14.744 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-12-08 00:30:14.745 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-12-08 00:30:14.745 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-12-08 00:30:14.745 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-12-08 00:30:14.746 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:14.746 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:14.757 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-12-08 00:30:14.757 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+2026-12-08 00:30:14.760 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
+2026-12-08 00:30:14.760 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-12-08 00:30:14.761 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-12-08 00:30:14.761 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-12-08 00:30:14.761 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-12-08 00:30:14.791 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:14.791 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:14.878 DEBUG   streamlit.runtime.memory_media_file_storage: Adding media file 7c280b56e083f9ca7c8cd378f87f7688
+2026-12-08 00:30:14.879 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-12-08 00:30:14.880 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+2026-12-08 00:30:14.883 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
+2026-12-08 00:30:14.884 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-12-08 00:30:14.885 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-12-08 00:30:14.887 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-12-08 00:30:14.888 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-12-08 00:30:14.951 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:14.951 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:14.962 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-12-08 00:30:14.962 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+2026-12-08 00:30:14.964 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
+2026-12-08 00:30:14.965 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-12-08 00:30:14.965 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-12-08 00:30:14.965 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-12-08 00:30:14.965 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-12-08 00:30:14.997 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:14.997 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:15.011 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-12-08 00:30:15.011 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+2026-12-08 00:30:15.013 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
+2026-12-08 00:30:15.014 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-12-08 00:30:15.014 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-12-08 00:30:15.014 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-12-08 00:30:15.014 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-12-08 00:30:15.046 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:15.047 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:15.056 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-12-08 00:30:15.057 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+2026-12-08 00:30:15.059 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
+2026-12-08 00:30:15.059 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-12-08 00:30:15.060 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-12-08 00:30:15.060 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-12-08 00:30:15.061 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-12-08 00:30:15.094 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:15.095 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:15.223 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-12-08 00:30:15.223 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+2026-12-08 00:30:15.224 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-12-08 00:30:15.224 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-12-08 00:30:15.224 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-12-08 00:30:15.224 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-12-08 00:30:15.226 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:15.226 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:15.291 DEBUG   streamlit.runtime.memory_media_file_storage: Adding media file e23b72a39e8a936573085005b64da163
+2026-12-08 00:30:15.292 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-12-08 00:30:15.292 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+2026-12-08 00:30:15.294 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
+2026-12-08 00:30:15.295 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-12-08 00:30:15.295 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-12-08 00:30:15.295 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-12-08 00:30:15.295 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-12-08 00:30:15.328 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:15.328 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:15.338 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-12-08 00:30:15.338 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
 ok
-test_saved_experiments_and_pool_reset (test_app.AppTests.test_saved_experiments_and_pool_reset) ... 2026-12-08 00:28:12.245 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
-2026-12-08 00:28:12.309 DEBUG   streamlit.components.v2.manifest_scanner: Filtered 69 packages down to 1 candidates for component scanning
-2026-12-08 00:28:12.310 DEBUG   streamlit.components.v2.manifest_scanner: Scanning 1 candidate packages for component manifests using 1 worker threads
-2026-12-08 00:28:12.336 DEBUG   streamlit.components.v2.manifest_scanner: Found 0 component manifests total
-2026-12-08 00:28:12.336 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
-2026-12-08 00:28:12.337 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
-2026-12-08 00:28:12.337 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
-2026-12-08 00:28:12.337 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
-2026-12-08 00:28:12.337 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
-2026-12-08 00:28:12.366 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:12.367 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:12.372 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
-2026-12-08 00:28:12.373 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
-2026-12-08 00:28:12.375 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
-2026-12-08 00:28:12.375 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
-2026-12-08 00:28:12.376 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
-2026-12-08 00:28:12.376 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
-2026-12-08 00:28:12.376 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
-2026-12-08 00:28:12.406 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:12.406 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:12.411 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
-2026-12-08 00:28:12.411 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
-2026-12-08 00:28:12.414 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
-2026-12-08 00:28:12.415 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
-2026-12-08 00:28:12.415 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
-2026-12-08 00:28:12.415 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
-2026-12-08 00:28:12.415 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
-2026-12-08 00:28:12.471 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:12.471 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:12.829 DEBUG   streamlit.runtime.memory_media_file_storage: Adding media file 0a99374b2be57ac1d5d3e9f44e3a84ec
-2026-12-08 00:28:12.830 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
-2026-12-08 00:28:12.830 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
-2026-12-08 00:28:12.833 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
-2026-12-08 00:28:12.834 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
-2026-12-08 00:28:12.834 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
-2026-12-08 00:28:12.834 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
-2026-12-08 00:28:12.834 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
-2026-12-08 00:28:12.863 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:12.863 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:12.877 DEBUG   streamlit.runtime.memory_media_file_storage: Adding media file 0a99374b2be57ac1d5d3e9f44e3a84ec
-2026-12-08 00:28:12.878 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
-2026-12-08 00:28:12.879 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+test_saved_experiments_and_pool_reset (test_app.AppTests.test_saved_experiments_and_pool_reset) ... 2026-12-08 00:30:15.339 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-08 00:30:15.463 DEBUG   streamlit.components.v2.manifest_scanner: Filtered 69 packages down to 1 candidates for component scanning
+2026-12-08 00:30:15.464 DEBUG   streamlit.components.v2.manifest_scanner: Scanning 1 candidate packages for component manifests using 1 worker threads
+2026-12-08 00:30:15.515 DEBUG   streamlit.components.v2.manifest_scanner: Found 0 component manifests total
+2026-12-08 00:30:15.516 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
+2026-12-08 00:30:15.516 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-12-08 00:30:15.516 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-12-08 00:30:15.517 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-12-08 00:30:15.517 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-12-08 00:30:15.553 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:15.554 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:15.560 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-12-08 00:30:15.561 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+2026-12-08 00:30:15.563 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
+2026-12-08 00:30:15.563 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-12-08 00:30:15.564 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-12-08 00:30:15.564 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-12-08 00:30:15.565 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-12-08 00:30:15.609 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:15.611 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:15.618 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-12-08 00:30:15.618 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+2026-12-08 00:30:15.621 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
+2026-12-08 00:30:15.622 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-12-08 00:30:15.622 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-12-08 00:30:15.622 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-12-08 00:30:15.623 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-12-08 00:30:15.653 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:15.653 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:16.055 DEBUG   streamlit.runtime.memory_media_file_storage: Adding media file 7f969eade7ebc4f92acde58b4016c53e
+2026-12-08 00:30:16.056 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-12-08 00:30:16.056 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+2026-12-08 00:30:16.058 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
+2026-12-08 00:30:16.058 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-12-08 00:30:16.059 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-12-08 00:30:16.059 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-12-08 00:30:16.059 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-12-08 00:30:16.089 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:16.089 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:16.104 DEBUG   streamlit.runtime.memory_media_file_storage: Adding media file 7f969eade7ebc4f92acde58b4016c53e
+2026-12-08 00:30:16.105 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-12-08 00:30:16.105 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
 ok
-test_shortest_horizon_completion_and_invalid_weights (test_app.AppTests.test_shortest_horizon_completion_and_invalid_weights) ... 2026-12-08 00:28:12.881 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
-2026-12-08 00:28:12.947 DEBUG   streamlit.components.v2.manifest_scanner: Filtered 69 packages down to 1 candidates for component scanning
-2026-12-08 00:28:12.948 DEBUG   streamlit.components.v2.manifest_scanner: Scanning 1 candidate packages for component manifests using 1 worker threads
-2026-12-08 00:28:12.977 DEBUG   streamlit.components.v2.manifest_scanner: Found 0 component manifests total
-2026-12-08 00:28:12.978 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
-2026-12-08 00:28:12.978 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
-2026-12-08 00:28:12.978 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
-2026-12-08 00:28:12.979 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
-2026-12-08 00:28:12.979 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
-2026-12-08 00:28:13.007 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:13.007 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:13.012 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
-2026-12-08 00:28:13.012 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
-2026-12-08 00:28:13.014 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
-2026-12-08 00:28:13.014 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
-2026-12-08 00:28:13.014 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
-2026-12-08 00:28:13.015 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
-2026-12-08 00:28:13.015 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
-2026-12-08 00:28:13.044 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:13.044 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:13.048 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
-2026-12-08 00:28:13.048 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
-2026-12-08 00:28:13.050 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
-2026-12-08 00:28:13.050 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
-2026-12-08 00:28:13.050 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
-2026-12-08 00:28:13.051 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
-2026-12-08 00:28:13.051 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
-2026-12-08 00:28:13.080 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:13.080 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:13.090 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
-2026-12-08 00:28:13.090 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
-2026-12-08 00:28:13.092 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
-2026-12-08 00:28:13.093 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
-2026-12-08 00:28:13.093 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
-2026-12-08 00:28:13.093 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
-2026-12-08 00:28:13.094 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
-2026-12-08 00:28:13.122 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:13.122 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:13.192 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
-2026-12-08 00:28:13.193 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
-2026-12-08 00:28:13.193 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
-2026-12-08 00:28:13.193 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
-2026-12-08 00:28:13.193 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
-2026-12-08 00:28:13.193 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
-2026-12-08 00:28:13.195 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:13.195 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:13.232 DEBUG   streamlit.runtime.memory_media_file_storage: Adding media file 098b9b41d8bb17184d7d6bc837938abd
-2026-12-08 00:28:13.233 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
-2026-12-08 00:28:13.234 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
-2026-12-08 00:28:13.236 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
-2026-12-08 00:28:13.236 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
-2026-12-08 00:28:13.236 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
-2026-12-08 00:28:13.236 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
-2026-12-08 00:28:13.236 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
-2026-12-08 00:28:13.267 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:13.267 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:13.312 DEBUG   streamlit.runtime.memory_media_file_storage: Adding media file 098b9b41d8bb17184d7d6bc837938abd
-2026-12-08 00:28:13.313 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
-2026-12-08 00:28:13.313 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
-2026-12-08 00:28:13.315 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
-2026-12-08 00:28:13.316 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
-2026-12-08 00:28:13.316 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
-2026-12-08 00:28:13.316 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
-2026-12-08 00:28:13.316 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
-2026-12-08 00:28:13.346 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:13.347 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:13.384 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
-2026-12-08 00:28:13.385 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
-2026-12-08 00:28:13.385 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
-2026-12-08 00:28:13.385 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
-2026-12-08 00:28:13.386 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
-2026-12-08 00:28:13.386 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
-2026-12-08 00:28:13.387 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:13.387 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:13.396 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
-2026-12-08 00:28:13.397 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
-2026-12-08 00:28:13.399 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
-2026-12-08 00:28:13.399 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
-2026-12-08 00:28:13.399 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
-2026-12-08 00:28:13.400 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
-2026-12-08 00:28:13.400 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
-2026-12-08 00:28:13.429 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:13.429 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:13.438 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
-2026-12-08 00:28:13.438 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
-2026-12-08 00:28:13.441 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
-2026-12-08 00:28:13.441 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
-2026-12-08 00:28:13.441 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
-2026-12-08 00:28:13.442 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
-2026-12-08 00:28:13.442 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
-2026-12-08 00:28:13.471 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:13.471 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:13.482 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
-2026-12-08 00:28:13.483 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
-2026-12-08 00:28:13.485 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
-2026-12-08 00:28:13.486 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
-2026-12-08 00:28:13.486 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
-2026-12-08 00:28:13.486 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
-2026-12-08 00:28:13.486 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
-2026-12-08 00:28:13.515 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:13.515 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:13.525 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
-2026-12-08 00:28:13.525 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
-2026-12-08 00:28:13.528 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
-2026-12-08 00:28:13.528 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
-2026-12-08 00:28:13.528 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
-2026-12-08 00:28:13.529 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
-2026-12-08 00:28:13.529 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
-2026-12-08 00:28:13.560 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:13.560 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:13.672 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
-2026-12-08 00:28:13.673 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+test_shortest_horizon_completion_and_invalid_weights (test_app.AppTests.test_shortest_horizon_completion_and_invalid_weights) ... 2026-12-08 00:30:16.107 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-08 00:30:16.176 DEBUG   streamlit.components.v2.manifest_scanner: Filtered 69 packages down to 1 candidates for component scanning
+2026-12-08 00:30:16.184 DEBUG   streamlit.components.v2.manifest_scanner: Scanning 1 candidate packages for component manifests using 1 worker threads
+2026-12-08 00:30:16.212 DEBUG   streamlit.components.v2.manifest_scanner: Found 0 component manifests total
+2026-12-08 00:30:16.213 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
+2026-12-08 00:30:16.213 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-12-08 00:30:16.213 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-12-08 00:30:16.213 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-12-08 00:30:16.214 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-12-08 00:30:16.242 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:16.243 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:16.247 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-12-08 00:30:16.247 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+2026-12-08 00:30:16.249 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
+2026-12-08 00:30:16.250 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-12-08 00:30:16.250 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-12-08 00:30:16.250 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-12-08 00:30:16.250 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-12-08 00:30:16.279 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:16.279 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:16.283 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-12-08 00:30:16.283 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+2026-12-08 00:30:16.286 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
+2026-12-08 00:30:16.286 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-12-08 00:30:16.287 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-12-08 00:30:16.287 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-12-08 00:30:16.287 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-12-08 00:30:16.314 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:16.315 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:16.324 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-12-08 00:30:16.324 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+2026-12-08 00:30:16.327 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
+2026-12-08 00:30:16.327 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-12-08 00:30:16.328 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-12-08 00:30:16.328 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-12-08 00:30:16.328 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-12-08 00:30:16.357 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:16.357 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:16.423 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-12-08 00:30:16.423 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+2026-12-08 00:30:16.423 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-12-08 00:30:16.423 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-12-08 00:30:16.423 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-12-08 00:30:16.424 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-12-08 00:30:16.425 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:16.425 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:16.463 DEBUG   streamlit.runtime.memory_media_file_storage: Adding media file fb4f6d3785c7ba0f7f14cd73b979ba29
+2026-12-08 00:30:16.464 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-12-08 00:30:16.464 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+2026-12-08 00:30:16.466 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
+2026-12-08 00:30:16.467 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-12-08 00:30:16.467 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-12-08 00:30:16.467 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-12-08 00:30:16.467 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-12-08 00:30:16.496 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:16.496 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:16.539 DEBUG   streamlit.runtime.memory_media_file_storage: Adding media file fb4f6d3785c7ba0f7f14cd73b979ba29
+2026-12-08 00:30:16.540 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-12-08 00:30:16.540 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+2026-12-08 00:30:16.543 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
+2026-12-08 00:30:16.543 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-12-08 00:30:16.543 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-12-08 00:30:16.543 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-12-08 00:30:16.544 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-12-08 00:30:16.577 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:16.578 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:16.618 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-12-08 00:30:16.620 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+2026-12-08 00:30:16.620 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-12-08 00:30:16.621 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-12-08 00:30:16.622 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-12-08 00:30:16.622 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-12-08 00:30:16.624 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:16.624 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:16.649 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-12-08 00:30:16.650 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+2026-12-08 00:30:16.654 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
+2026-12-08 00:30:16.654 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-12-08 00:30:16.655 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-12-08 00:30:16.655 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-12-08 00:30:16.655 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-12-08 00:30:16.684 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:16.685 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:16.698 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-12-08 00:30:16.699 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+2026-12-08 00:30:16.701 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
+2026-12-08 00:30:16.701 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-12-08 00:30:16.702 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-12-08 00:30:16.702 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-12-08 00:30:16.702 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-12-08 00:30:16.731 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:16.731 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:16.741 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-12-08 00:30:16.742 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+2026-12-08 00:30:16.744 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
+2026-12-08 00:30:16.744 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-12-08 00:30:16.744 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-12-08 00:30:16.745 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-12-08 00:30:16.745 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-12-08 00:30:16.774 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:16.774 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:16.785 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-12-08 00:30:16.785 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+2026-12-08 00:30:16.787 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
+2026-12-08 00:30:16.788 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-12-08 00:30:16.788 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-12-08 00:30:16.788 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-12-08 00:30:16.788 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-12-08 00:30:16.817 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:16.817 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:16.928 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-12-08 00:30:16.929 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
 ok
-test_solver_error_withholds_previous_recommendation (test_app.AppTests.test_solver_error_withholds_previous_recommendation) ... 2026-12-08 00:28:13.674 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
-2026-12-08 00:28:13.738 DEBUG   streamlit.components.v2.manifest_scanner: Filtered 69 packages down to 1 candidates for component scanning
-2026-12-08 00:28:13.738 DEBUG   streamlit.components.v2.manifest_scanner: Scanning 1 candidate packages for component manifests using 1 worker threads
-2026-12-08 00:28:13.768 DEBUG   streamlit.components.v2.manifest_scanner: Found 0 component manifests total
-2026-12-08 00:28:13.768 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
-2026-12-08 00:28:13.769 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
-2026-12-08 00:28:13.769 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
-2026-12-08 00:28:13.769 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
-2026-12-08 00:28:13.769 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
-2026-12-08 00:28:13.798 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:13.799 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:13.802 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
-2026-12-08 00:28:13.803 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
-2026-12-08 00:28:13.805 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
-2026-12-08 00:28:13.805 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
-2026-12-08 00:28:13.806 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
-2026-12-08 00:28:13.806 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
-2026-12-08 00:28:13.806 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
-2026-12-08 00:28:13.834 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:13.835 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:13.983 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
-2026-12-08 00:28:13.983 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
-2026-12-08 00:28:13.984 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
-2026-12-08 00:28:13.984 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
-2026-12-08 00:28:13.984 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
-2026-12-08 00:28:13.984 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
-2026-12-08 00:28:13.986 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:13.986 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:13.997 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
-2026-12-08 00:28:13.997 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
-2026-12-08 00:28:14.000 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
-2026-12-08 00:28:14.001 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
-2026-12-08 00:28:14.002 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
-2026-12-08 00:28:14.002 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
-2026-12-08 00:28:14.002 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
-2026-12-08 00:28:14.031 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:14.031 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
-2026-12-08 00:28:14.140 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
-2026-12-08 00:28:14.141 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+test_solver_error_withholds_previous_recommendation (test_app.AppTests.test_solver_error_withholds_previous_recommendation) ... 2026-12-08 00:30:16.931 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-08 00:30:16.991 DEBUG   streamlit.components.v2.manifest_scanner: Filtered 69 packages down to 1 candidates for component scanning
+2026-12-08 00:30:16.991 DEBUG   streamlit.components.v2.manifest_scanner: Scanning 1 candidate packages for component manifests using 1 worker threads
+2026-12-08 00:30:17.017 DEBUG   streamlit.components.v2.manifest_scanner: Found 0 component manifests total
+2026-12-08 00:30:17.017 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
+2026-12-08 00:30:17.018 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-12-08 00:30:17.018 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-12-08 00:30:17.018 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-12-08 00:30:17.018 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-12-08 00:30:17.047 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:17.047 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:17.051 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-12-08 00:30:17.052 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+2026-12-08 00:30:17.054 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
+2026-12-08 00:30:17.055 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-12-08 00:30:17.055 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-12-08 00:30:17.055 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-12-08 00:30:17.056 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-12-08 00:30:17.085 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:17.085 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:17.225 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-12-08 00:30:17.225 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+2026-12-08 00:30:17.225 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-12-08 00:30:17.225 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-12-08 00:30:17.226 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-12-08 00:30:17.226 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-12-08 00:30:17.227 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:17.227 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:17.237 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-12-08 00:30:17.237 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+2026-12-08 00:30:17.239 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
+2026-12-08 00:30:17.240 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-12-08 00:30:17.240 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-12-08 00:30:17.240 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-12-08 00:30:17.240 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-12-08 00:30:17.268 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:17.269 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache HIT: 8982f9767d064b4337015e82604f5a91
+2026-12-08 00:30:17.382 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-12-08 00:30:17.382 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
 ok
 test_actual_commit_preserves_minutes (test_backend.BasketballTests.test_actual_commit_preserves_minutes) ... ok
 test_exact_lineup_comparison (test_backend.BasketballTests.test_exact_lineup_comparison) ... ok
@@ -403,57 +403,4 @@ test_tampering_cannot_pass_audit (test_decision.DecisionTests.test_tampering_can
 test_changed_inputs_create_separate_batch_and_local_ranking (test_experiment_history.HistoryTests.test_changed_inputs_create_separate_batch_and_local_ranking) ... ok
 test_continuity_and_selection_do_not_merge_strategy_batches (test_experiment_history.HistoryTests.test_continuity_and_selection_do_not_merge_strategy_batches) ... ok
 test_history_removal_and_restoration_are_recoverable (test_experiment_history.HistoryTests.test_history_removal_and_restoration_are_recoverable) ... ok
-test_identical_strategy_runs_reuse_without_solving (test_experiment_history.HistoryTests.test_identical_strategy_runs_reuse_without_solving) ... ok
-test_metadata_actions_do_not_reset_input_revision (test_experiment_history.HistoryTests.test_metadata_actions_do_not_reset_input_revision) ... ok
-test_partial_batch_is_not_reused_after_failure (test_experiment_history.HistoryTests.test_partial_batch_is_not_reused_after_failure) ... ok
-test_saved_copy_is_separate_from_continuity (test_experiment_history.HistoryTests.test_saved_copy_is_separate_from_continuity) ... ok
-test_cache_replay_checks_raw_hash_and_never_fills_missing_data (test_intelligence.IntelligenceTests.test_cache_replay_checks_raw_hash_and_never_fills_missing_data) ... ok
-test_failed_refresh_preserves_last_accepted_file (test_intelligence.IntelligenceTests.test_failed_refresh_preserves_last_accepted_file) ... ok
-test_fallback_and_upcoming_coverage (test_intelligence.IntelligenceTests.test_fallback_and_upcoming_coverage) ... ok
-test_frozen_snapshot_and_cu_recovery_agree (test_intelligence.IntelligenceTests.test_frozen_snapshot_and_cu_recovery_agree) ... ok
-test_future_or_conflicting_games_and_wrong_season_rejected (test_intelligence.IntelligenceTests.test_future_or_conflicting_games_and_wrong_season_rejected) ... ok
-test_gate_rejects_corruption_and_missing_counts (test_intelligence.IntelligenceTests.test_gate_rejects_corruption_and_missing_counts) ... ok
-test_policy_uses_documented_reference_and_shrinkage (test_intelligence.IntelligenceTests.test_policy_uses_documented_reference_and_shrinkage) ... ok
-test_proxies_are_optional_and_shrunk (test_intelligence.IntelligenceTests.test_proxies_are_optional_and_shrunk) ... ok
-test_real_fit_and_sensitivity_preserve_comparison_rules (test_intelligence.IntelligenceTests.test_real_fit_and_sensitivity_preserve_comparison_rules) ... ok
-test_coverage_is_granular_and_conflicts_are_not_zero_filled (test_scouting.ScoutingTests.test_coverage_is_granular_and_conflicts_are_not_zero_filled) ... ok
-test_current_wrapper_is_not_historical_season_evidence (test_scouting.ScoutingTests.test_current_wrapper_is_not_historical_season_evidence) ... ok
-test_failed_refresh_keeps_previous_snapshot (test_scouting.ScoutingTests.test_failed_refresh_keeps_previous_snapshot) ... ok
-test_historical_coverage_and_formulas (test_scouting.ScoutingTests.test_historical_coverage_and_formulas) ... ok
-test_identity_matching_does_not_guess_or_accept_untrusted_images (test_scouting.ScoutingTests.test_identity_matching_does_not_guess_or_accept_untrusted_images) ... ok
-test_presentation_updates_cannot_change_optimization_data_version (test_scouting.ScoutingTests.test_presentation_updates_cannot_change_optimization_data_version) ... ok
-test_roster_assets_and_statistical_joins (test_scouting.ScoutingTests.test_roster_assets_and_statistical_joins) ... ok
-test_v3_engine_policy_and_evidence_are_unchanged (test_scouting.ScoutingTests.test_v3_engine_policy_and_evidence_are_unchanged) ... ok
-test_actual_history_completion_and_missing_weights (test_workstation.WorkstationTests.test_actual_history_completion_and_missing_weights) ... ok
-test_completed_play_consumes_only_next_stint_restrictions (test_workstation.WorkstationTests.test_completed_play_consumes_only_next_stint_restrictions) ... ok
-test_continuity_sweep_is_independently_solved (test_workstation.WorkstationTests.test_continuity_sweep_is_independently_solved) ... ok
-test_custom_component_app_boots (test_workstation.WorkstationTests.test_custom_component_app_boots) ... 2026-12-08 00:28:24.832 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
-2026-12-08 00:28:24.913 DEBUG   streamlit.components.v2.manifest_scanner: Filtered 69 packages down to 1 candidates for component scanning
-2026-12-08 00:28:24.913 DEBUG   streamlit.components.v2.manifest_scanner: Scanning 1 candidate packages for component manifests using 1 worker threads
-2026-12-08 00:28:24.942 DEBUG   streamlit.components.v2.manifest_scanner: Found 0 component manifests total
-2026-12-08 00:28:24.943 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
-2026-12-08 00:28:24.943 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
-2026-12-08 00:28:24.943 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
-2026-12-08 00:28:24.944 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
-2026-12-08 00:28:24.944 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
-2026-12-08 00:28:24.970 DEBUG   streamlit.runtime.caching.cache_resource_api: Creating new ResourceCache (key=2f88f9e1aff7733115c275240a527bc1)
-2026-12-08 00:28:24.971 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 3a9509d4b36b746763cc6c944a108df3
-COURTSIDE RELEASE 92ba211a1bad0d0f80dc460a47e5709b893d5ad1
-2026-12-08 00:28:25.036 DEBUG   streamlit.runtime.caching.cache_data_api: Creating new DataCache (key=24e3f9445b85e8beae0e10c2e2f61e61, persist=None, max_entries=None, max_size_bytes=None, ttl=None)
-2026-12-08 00:28:25.036 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: dcf21e31b1c04ccfd54a713512ca0250
-2026-12-08 00:28:25.036 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache MISS: dcf21e31b1c04ccfd54a713512ca0250
-2026-12-08 00:28:25.036 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache MISS: dcf21e31b1c04ccfd54a713512ca0250
-2026-12-08 00:28:25.051 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
-2026-12-08 00:28:25.051 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
-ok
-test_generate_real_candidates_and_conditional_ranking (test_workstation.WorkstationTests.test_generate_real_candidates_and_conditional_ranking) ... ok
-test_json_numeric_roundtrip_preserves_solve_identity (test_workstation.WorkstationTests.test_json_numeric_roundtrip_preserves_solve_identity) ... ok
-test_manual_assessment_and_infeasible_proposal (test_workstation.WorkstationTests.test_manual_assessment_and_infeasible_proposal) ... ok
-test_next_stint_exclusion_not_full_horizon (test_workstation.WorkstationTests.test_next_stint_exclusion_not_full_horizon) ... ok
-test_revisions_and_event_deduplication (test_workstation.WorkstationTests.test_revisions_and_event_deduplication) ... ok
-test_undo_final_completed_stint_restores_replanning (test_workstation.WorkstationTests.test_undo_final_completed_stint_restores_replanning) ... ok
-
-----------------------------------------------------------------------
-Ran 57 tests in 15.652s
-
-OK
+test_identical_strategy_runs_reuse_without_solving (test_experiment_history.HistoryTests.test_identical_strategy_runs_reuse_without_solving) ... 

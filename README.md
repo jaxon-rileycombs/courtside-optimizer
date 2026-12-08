@@ -25,7 +25,7 @@ V4 extends the custom React application served by Streamlit, with Python/Gurobi 
 7. **Continuity explorer:** independently solve a set of entry penalties. Select a curve point or allocation cell to open its actual court/rotation. Raw preference, entries, costs, own objectives and exact inputs remain inspectable.
 8. **Model & evidence:** objective waterfall, player contributions, actual independent checks, rendered full equations, diagnostics, source facts and historical reconstruction evidence.
 
-The compact shell shares matchup, draft inputs, scenario and solver status. Input fingerprints canonicalize JSON numbers, so 1 and 1.0 do not create false changes. Revision tokens reject stale events and IDs deduplicate repeats. Data facts are cached by content; solver results are never substituted from a cache. Saved scenarios retain complete immutable inputs, data/model versions and actual solver evidence. Export the session library before closing.
+The compact shell shares matchup, draft inputs, scenario and solver status. Input fingerprints canonicalize JSON numbers, so 1 and 1.0 do not create false changes. Revision tokens reject stale events and IDs deduplicate repeats. Data facts are cached by content; completed identical experiments are explicitly reused with a notice; changed inputs trigger new solves. Saved scenarios retain complete immutable inputs, data/model versions and actual solver evidence. Export the session library before closing.
 
 Actual completed play is a separate explicit confirmation in game settings. It records the actual five, increments minutes/streaks and reduces the planning horizon. At the segment's end, select a new horizon before continuing. Availability and caps are hypothetical until reviewed.
 

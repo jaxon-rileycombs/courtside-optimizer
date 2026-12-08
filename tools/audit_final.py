@@ -83,12 +83,12 @@ def audit(output):
     action(state,dict(id='invalid',revision=1,type='solve',inputs=bad))
     assert state['error'] and len(state['records'])==count and state['active']==successful
     with patch('decision.optimize',return_value=dict(status='UNSUCCESSFUL',message='Audit-injected time limit without certified optimum',diagnostics=dict(solver_status=9))):
-        action(state,dict(id='limited',revision=2,type='solve',inputs=base))
+        action(state,dict(id='limited',revision=2,type='solve',inputs=base,name='Audit time limit'))
     failed=state['records'][state['active']]
     assert failed['result']['status']=='UNSUCCESSFUL' and not public_state(state)['pairs']
     assert all(r['id']!=state['active'] or r['rank'] is None for r in ranking(state['reference'],state['records']))
     with patch('decision.optimize',side_effect=RuntimeError('Audit-injected license failure')):
-        action(state,dict(id='license',revision=3,type='solve',inputs=base))
+        action(state,dict(id='license',revision=3,type='solve',inputs=base,name='Audit license failure'))
     assert 'license failure' in state['error']
     # Independent enumeration of all 6 choose 5 lineups over three stints.
     ps=load_roster()[:6]

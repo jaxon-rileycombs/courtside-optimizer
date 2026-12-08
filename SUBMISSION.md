@@ -19,7 +19,7 @@ See [the final audit](docs/FINAL_AUDIT.md) and its committed JSON/test evidence 
 ## Prepared
 
 - Custom React coaching workstation served by Streamlit/Gurobi: direct player manipulation, manual five, synchronized playback/timeline, player profiles, common-reference strategy rankings and continuity sweeps. The original release remains recoverable.
-- Exact mathematical formulation, thirteen per-solution audit checks, 50 Python tests and ten frontend reconciliation tests, original-objective regressions and browser QA.
+- Exact mathematical formulation, thirteen per-solution audit checks, 57 Python tests and ten frontend reconciliation tests, original-objective regressions and browser QA.
 - Official CU counts through December 5, nine reconstructed games and one verified game sample per opponent, with sources and transformations.
 - Reproducible baseline, workload, continuity, opponent, regulation and infeasible experiments. Common-reference comparisons prevent invalid raw-objective claims.
 - Final five-page technical memo in `technical-memo.pdf`, searchable text, approved layout source and regeneration script.

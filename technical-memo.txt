@@ -131,7 +131,7 @@ Implementation and verification
 The Python backend uses Gurobi 13 with one thread, a 30-second time limit and zero target relative gap. Only optimal
 solutions passing the independent business-rule and objective checks are displayed as recommendations. Infeasible
 cases return a named irreducible inconsistent subsystem; invalid inputs, failed solves and license failures return no
-recommendation. The V4 development records report 50 passing Python tests and 10 frontend tests, exact enumeration
+recommendation. The V4 development records report 57 passing Python tests and 10 frontend tests, exact enumeration
 of small instances, regression checks and offline data replay. The V4 preservation manifest confirms that the V3
 optimizer, policy, checker and saved experiment data remain unchanged.
 Experiment 1: Optimization versus a feasible benchmark

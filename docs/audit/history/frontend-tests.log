@@ -1,13 +1,13 @@
-✔ JS matchup coefficients reproduce every saved Python policy (0.693417ms)
-✔ JS preference decomposition reconciles actual backend raw objectives (0.184542ms)
-✔ manual proposal catches cardinality and next-stint exclusion conflicts (0.719666ms)
-✔ timeline entry accounting matches independently audited Python result (0.217958ms)
-✔ V3 server-provided policies and every actual raw result reconcile in the browser (0.903416ms)
-✔ five completed seasons and partial current season remain separate (1.118042ms)
-✔ missing and rejected historical metrics are omitted rather than plotted as zero (0.198708ms)
-✔ roster profiles join only accepted statistical identities (0.335041ms)
-✔ tiny samples never displace qualified observed personnel leaders (0.09925ms)
-✔ historical inspection leaves current model inputs and counts immutable (1.136875ms)
+✔ JS matchup coefficients reproduce every saved Python policy (0.790917ms)
+✔ JS preference decomposition reconciles actual backend raw objectives (0.213167ms)
+✔ manual proposal catches cardinality and next-stint exclusion conflicts (0.717208ms)
+✔ timeline entry accounting matches independently audited Python result (0.1785ms)
+✔ V3 server-provided policies and every actual raw result reconcile in the browser (1.887541ms)
+✔ five completed seasons and partial current season remain separate (1.445375ms)
+✔ missing and rejected historical metrics are omitted rather than plotted as zero (0.184959ms)
+✔ roster profiles join only accepted statistical identities (0.312625ms)
+✔ tiny samples never displace qualified observed personnel leaders (0.098875ms)
+✔ historical inspection leaves current model inputs and counts immutable (1.553583ms)
 ℹ tests 10
 ℹ suites 0
 ℹ pass 10
@@ -15,4 +15,4 @@
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 59.224375
+ℹ duration_ms 86.372625

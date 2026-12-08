@@ -31,11 +31,4 @@ opponent_18142 OPTIMAL 438.97613899980036
 opponent_season:uca OPTIMAL 440.6859976686552
 opponent_season:calpoly OPTIMAL 439.9499201609285
 opponent_season:purdue OPTIMAL 440.1703613298316
-Traceback (most recent call last):
-  File "/Users/jax/Documents/Codex/2026-12-07/files-mentioned-by-the-user-projectguidelines/outputs/basketball-optimization/tools/audit_final.py", line 110, in <module>
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--output',type=Path,required=True);a=p.parse_args();audit(a.output)
-                                                                                                                       ^^^^^^^^^^^^^^^
-  File "/Users/jax/Documents/Codex/2026-12-07/files-mentioned-by-the-user-projectguidelines/outputs/basketball-optimization/tools/audit_final.py", line 88, in audit
-    assert failed['result']['status']=='UNSUCCESSFUL' and not public_state(state)['pairs']
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-AssertionError
+PASS 35 real rotation solves plus immediate solves; exhaustive 216 sequences

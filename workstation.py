@@ -91,7 +91,7 @@ def action(state,event,progress=None):
     if not event or event.get('id')==state.get('last_event'):return state
     if event.get('revision')!=state['revision']:raise ValueError('This action belongs to an older workspace. Review the refreshed inputs and try again.')
     migrate(state)
-    kind=event['type'];state['last_action']=kind;state['last_event']=event['id'];state['error']=None
+    kind=event['type'];state['notice']='';state['last_action']=kind;state['last_event']=event['id'];state['error']=None
     batch=None
     def save(b):
         if batch:b['batch_id']=batch['id']
