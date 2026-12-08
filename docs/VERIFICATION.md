@@ -36,3 +36,7 @@ The local application was launched and operated in Chrome at **1440×1000**, **9
 Browser inspection caught and corrected covered player markers, clipped chart labels, a cramped run button and narrow analytical columns. Automated checks caught and corrected the one-stint slider edge case. One local server was restarted with telemetry disabled/file watching off to avoid sandbox-only home-directory writes; these are testing-environment flags, not different model logic. No manual takeover was required.
 
 The memo was generated from actual saved results, confirmed to contain **five pages**, rendered to page images and visually inspected for legibility, overflow and table alignment. It remains a team-review draft. A recorded demonstration, staff validation, predictive validation and the final Canvas upload have **not** been performed.
+
+## Published release check
+
+The overhaul was pushed to `main` and the public Streamlit deployment was opened in Chrome. The new navigation/scouting interface loaded, an actual live Run optimization completed, and the current recommendation showed objective **435.49**, benchmark advantage **30.87**, **11** entrants and **0.00%** certified gap (about **0.07 seconds** solver time in that cloud run). The deployed court rendered the actual five, profile, historical exposure, timeline and minutes table. Local and cloud schedules can differ among tied optima; their audited objective and aggregate minutes agree. The live app tab was retained as the user-facing result.
