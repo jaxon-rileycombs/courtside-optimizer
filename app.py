@@ -1,5 +1,6 @@
 """React coaching workstation, served by Streamlit with the verified Python optimizer."""
 import json
+import subprocess
 from pathlib import Path
 import streamlit as st
 import streamlit.components.v1 as components
@@ -21,6 +22,16 @@ else:
     iframe{display:block;border:none}
     footer{display:none}
     </style>''',unsafe_allow_html=True)
+    @st.cache_resource(show_spinner=False)
+    def log_release():
+        try:
+            commit=subprocess.check_output(['git','rev-parse','HEAD'],cwd=Path(__file__).parent,text=True,stderr=subprocess.DEVNULL).strip()
+        except (OSError,subprocess.CalledProcessError):
+            manifest=Path(__file__).with_name('PACKAGE_MANIFEST.json')
+            commit=json.loads(manifest.read_text()).get('commit','unknown') if manifest.exists() else 'unknown'
+        print('COURTSIDE RELEASE '+commit,flush=True)
+        return commit
+    log_release()
     @st.cache_data(show_spinner=False)
     def get_catalog(version):return catalog()
     if 'workstation' not in st.session_state:
