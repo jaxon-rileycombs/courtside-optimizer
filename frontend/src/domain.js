@@ -10,6 +10,7 @@ export function assess(inputs,q){
  return {rules,feasible:rules.every(r=>r[1]),raw,entries,penalized:raw-c.continuity*entries};
 }
 export function matchupWeights(sample,all){
+ if(sample.season_weights)return copy(sample.season_weights);
  const metric=s=>({security:s.opponent_stats.steals*200/s.opponent_stats.minutes,perimeter:s.opponent_stats.three_pa/s.opponent_stats.fga,rebounding:s.opponent_stats.orb/(s.opponent_stats.orb+s.cu.drb)});
  const own=metric(sample),peers=all.filter(p=>p.id!==sample.id).map(metric),w=Object.fromEntries(ATTRS.map(a=>[a,1]));
  for(const a of ['security','perimeter','rebounding']){const mean=peers.reduce((n,p)=>n+p[a],0)/peers.length;w[a]=mean?Math.max(.75,Math.min(1.5,own[a]/mean)):1;}return w;

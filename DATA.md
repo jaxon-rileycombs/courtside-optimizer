@@ -1,5 +1,16 @@
 # CU data: useful facts, explicit assumptions
 
+## V3 accepted season panel
+
+The December 7 upgrade adds a separate `data/intelligence.json` snapshot: 12 teams including Colorado, 170 team-player rows and 115 team-game records. Each team has 8–11 games; through-dates are Dec 1–6. The [targeted availability audit](docs/V3_DATA_AUDIT.md) lists all URLs, access results, manual/key options, acceptance checks and refresh commands. The [V3 report](docs/V3_REPORT.md) specifies metric units, peer population, shrinkage, event-proxy limitations and numerical responses.
+
+`tools/refresh_intelligence.py` reuses the official table/box-count infrastructure with separate Sidearm and WMT/ESPN adapters. It hashes/caches raw responses, reconciles player and game counts, compares official/ESPN common totals, rejects future dates and conflicting sources, and atomically publishes only accepted profiles. Failed CU/insufficient-coverage refreshes preserve the accepted file. Individual rejected teams use the unchanged V2 fallback. Providence is rejected for 612 official versus 613 ESPN FGA; it never enters the season reference mean. Missing fields are not zero-filled. Runtime performs no external data fetch.
+
+The current panel is for prospective planning as of its cutoff. Do not apply it to a past decision as though later games were known. Future scheduled game scores are not included. Raw source responses can be replayed from the accompanying cache archive; provider corrections require a new dated snapshot and human review. Public access is not a blanket license to redistribute provider logos, photographs or complete page content. The app stores derived counts/provenance and links portraits from the official CU roster.
+
+The remaining sections document the **preserved V2 source and rating baseline**, which continues to supply Colorado's player ratings, historical reconstruction and one-game fallback. V3 does not overwrite those files.
+
+
 ## Included and verified
 
 The app defaults to a saved 2026–27 CU snapshot through **December 5, 2026**, covering nine games and fourteen players with published statistics. It does not refresh silently during use. The default candidate pool contains nine players with at least 60 recorded season minutes; the sidebar can include all fourteen. This cutoff is a modeling policy, not a determination of actual availability.

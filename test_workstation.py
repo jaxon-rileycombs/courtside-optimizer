@@ -22,7 +22,7 @@ class WorkstationTests(unittest.TestCase):
     def test_generate_real_candidates_and_conditional_ranking(self):
         s=new_state();action(s,dict(id='base',revision=0,type='solve',name='Reference'))
         action(s,dict(id='generate',revision=1,type='generate',inputs=s['inputs']))
-        self.assertEqual(len(s['records']),9)
+        self.assertEqual(len(s['records']),11)
         rows=ranking(s['reference'],s['records'])
         conditional=next(r for r in rows if r['name'].startswith('Unavailable'))
         self.assertTrue(conditional['conditional']);self.assertIsNone(conditional['rank'])

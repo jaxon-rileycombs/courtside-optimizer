@@ -1,5 +1,10 @@
 # Executed numerical experiments
 
+## V3 experiments
+
+Run `python v3_experiments.py`. The 33 saved actual bundles in `v3_results.json` cover V2 recovery, current CSU season response, twelve balanced/response pairs, an explicit all-player event-proxy experiment, and six sensitivity cases. [V3 methods and executed findings](V3_REPORT.md) distinguish changed coefficient units from common-reference performance. Default season changes preserve aggregate minutes; optional proxy assumptions move Sanders from 10 to 4, Holland 10 to 12 and Feddersen 0 to 4. This is sensitivity to assumptions, not a validated improvement in basketball outcomes. The V2 experiments below are preserved as historical regression evidence.
+
+
 Run `python overhaul_experiments.py` to regenerate `overhaul_results.json`. Each record contains exact players, weights, restrictions, opponent context, content/model versions, actual Gurobi outputs and benchmark. These are newly computed illustrative planning cases, not observed CU rotations or basketball outcome predictions. Equal-score schedules may differ.
 
 The default baseline uses Colorado St.'s December 5 sample, Matchup response, nine CU candidates, hypothetical rested availability, 32-minute caps, 16 minutes in eight two-minute stints, run limit 3, rest 1, two shooters and entrant penalty 1.5.

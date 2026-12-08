@@ -8,14 +8,14 @@ The objective is a **weighted coaching preference score**, not predicted points 
 
 ## The strategy workstation
 
-V2 is a custom React application served by Streamlit, with Python/Gurobi remaining authoritative. The verified V1 is recoverable at tag `courtside-v1-verified`; its evidence interface remains in `legacy_app.py` and at `?view=evidence` as a separate sandbox. The React build is committed: running/deploying does not require Node or a second API service.
+V3 extends the custom React application served by Streamlit, with Python/Gurobi remaining authoritative. The verified V1 is recoverable at tag `courtside-v1-verified`; its evidence interface remains in `legacy_app.py` and at `?view=evidence` as a separate sandbox. The React build is committed: running/deploying does not require Node or a second API service.
 
 1. **Coaching workspace:** a real initial baseline is solved once when the session opens. Drag a bench player onto the court to propose a next-stint lock; drag court→bench to propose sitting that stint; drag into the unavailable zone to restrict the horizon. Click controls do the same. Proposed changes never overwrite a solved five. Click Re-optimize for a new certified recommendation.
 2. **Manual five:** drag a bench player onto an existing player to replace them, or remove/add players. See immediate coverage/eligibility/workload/rest checks. Re-optimize forces the proposed next five while retaining hard restrictions, then solves the remaining rotation. Court slots are illustrative, not optimized positions.
 3. **Rotation control:** playback, previous/next buttons and scrubbing review the computed sequence. Clicking a timeline cell selects both player and stint. Bench, entry/exit cues, inspector and coverage slack update together. Playback never records actual minutes.
 4. **Player management:** official CU portraits, caps, availability, role flags, observed counts, actual history, editable ratings and coefficient decomposition. Compare two players under the same weights. Images use official roster links with initials fallbacks.
-5. **Matchup intelligence:** search nine verified opponent samples and inspect observation → priority → coefficient. A changed opponent requires a new solve; manual policies make opponent selection contextual.
-6. **Strategy board:** generate eight actual candidate solves, name/duplicate/open/edit/rename/delete scenarios, and rank compatible plans using common-reference scoring, entries, raw preference, workload or a consistent benchmark. Changed game conditions are conditional and unranked. Pareto labels expose raw-preference/entry tradeoffs.
+5. **Matchup intelligence:** review eleven verified opponent season profiles plus Providence’s labeled one-game fallback, recent games and personnel; inspect observation → priority → coefficient → paired optimized minutes. A changed opponent requires a new solve; manual policies make opponent selection contextual.
+6. **Strategy board:** generate ten actual candidate solves, name/duplicate/open/edit/rename/delete scenarios, and rank compatible plans using common-reference scoring, entries, raw preference, workload or a consistent benchmark. Changed game conditions are conditional and unranked. Pareto labels expose raw-preference/entry tradeoffs.
 7. **Continuity explorer:** independently solve a set of entry penalties. Select a curve point or allocation cell to open its actual court/rotation. Raw preference, entries, costs, own objectives and exact inputs remain inspectable.
 8. **Model & evidence:** objective waterfall, player contributions, actual independent checks, rendered full equations, diagnostics, source facts and historical reconstruction evidence.
 
@@ -29,7 +29,9 @@ Binary player-by-stint decisions choose exactly five players in every two-minute
 
 The default saved official CU snapshot covers nine games through **December 5, 2026**: fourteen published player rows, nine default candidates with at least 60 recorded minutes, 222 reconstructed stints and 76 observed lineups. Four derived ratings use disclosed shrinkage and conversion assumptions. Both defensive ratings start neutral. Availability, caps, role flags and the rested initial game state require coach review. Fictional data remain available for controlled demonstrations.
 
-The matchup-response rule adjusts security, perimeter and rebounding weights using opponent steals, three-point attempt share and offensive rebounding relative to the other eight samples, bounded to [0.75,1.50]. It is an explicit coaching-policy hypothesis, not an estimated causal effect. Other manual scoring policies make opponent selection contextual. Neutral perimeter ratings cannot distinguish individual defensive quality.
+The season response uses three-point/two-point shot shares, forced turnover rate and offensive rebound share relative to the other accepted opponents. Weights shrink toward 1 using five prior games and remain within [0.75,1.50]. This is a disclosed coaching policy, not a learned tactical effect. The new snapshot contains 12 teams (including CU), 170 team-player rows and 115 team-game records as of December 7. It includes the next three opponents: Central Arkansas, Cal Poly and Purdue. Providence remains on the V2 fallback because its sources disagree. See [the data availability audit](docs/V3_DATA_AUDIT.md) for exact URLs, cutoffs and credential/manual-download options.
+
+The scouting editor adds source labels, coach notes and an optional shrunk defensive-event preference. Neutral defense remains the default. Strategy-board sensitivity runs six actual scenarios and reports minute ranges and next-five counts; these counts are not probabilities and may reflect tied optima. The default experiments honestly show unchanged aggregate minutes across season-weight changes. [V3 report and limitations](docs/V3_REPORT.md).
 
 ## Launch locally
 
@@ -49,13 +51,14 @@ On Windows use `.venv\Scripts\activate`. Use a valid Gurobi license compatible w
 ```sh
 python -m pip install -r requirements-data.txt
 python -m unittest discover -v
+python v3_experiments.py
 python v2_experiments.py
 python overhaul_experiments.py
 python cu_experiments.py
 python experiments.py
 ```
 
-The combined suite has **31 passing Python tests** plus **4 frontend reconciliation tests**: exact lineup comparisons, a seven-player/two-stint exhaustive rotation, pre-overhaul objective regressions, independent objective/entry audits, input failures, infeasibility, full regulation accounting, real scenario changes and Streamlit state/error interactions. See [V2 verification evidence](docs/V2_VERIFICATION.md) for executed checks and browser coverage. `v2_results.json` contains sixteen reproduced workstation/continuity/manual records; `overhaul_results.json` preserves earlier cases. CU and fictional scripts preserve earlier experiments. Runtime and tied optimal lineups can vary.
+The combined suite has **40 passing Python tests** plus **5 frontend reconciliation tests**: exact lineup comparisons, a seven-player/two-stint exhaustive rotation, pre-overhaul objective regressions, independent objective/entry audits, input failures, infeasibility, full regulation accounting, real scenario changes and Streamlit state/error interactions. See [V3 findings](docs/V3_REPORT.md) and [V2 verification evidence](docs/V2_VERIFICATION.md) for executed checks and browser coverage. `v3_results.json` contains 33 new actual scenario bundles; `v2_results.json` contains sixteen reproduced workstation/continuity/manual records; `overhaul_results.json` preserves earlier cases. CU and fictional scripts preserve earlier experiments. Runtime and tied optimal lineups can vary.
 
 ## Frontend development
 
@@ -70,6 +73,7 @@ Commit both source/lockfile and the generated `frontend/dist` after rebuilding. 
 
 ## Documentation and handoff
 
+- [V3 data availability audit](docs/V3_DATA_AUDIT.md) · [V3 methods and numerical findings](docs/V3_REPORT.md)
 - [V2 architecture, interactions and numerical findings](docs/V2_REPORT.md) · [V2 test evidence](docs/V2_VERIFICATION.md)
 - [Model and units](MODEL.md) · [Sources and transformations](DATA.md)
 - [Numerical experiments](docs/EXPERIMENTS.md) · [Verification](docs/VERIFICATION.md)
@@ -78,8 +82,8 @@ Commit both source/lockfile and the generated `frontend/dist` after rebuilding. 
 - [Five-page memo draft](technical-memo.pdf) · [Editable memo text](technical-memo.txt)
 - [AI-use disclosure](AI_USE.md) · [Submission checklist](SUBMISSION.md)
 
-`frontend/src/` contains the custom interface; `workstation.py` validates events, solves scenarios and produces defensible ranking boards; `backend.py` contains the optimization and independent checker; `decision.py` orchestrates snapshots, solves and comparable evaluation; `matchup.py` implements the explicit opponent policy; `visuals.py` and `ui.py` hold reusable presentation; `cu_data.py` and `tools/` prepare source evidence. Runtime performs no remote data retrieval. Optional fonts have local fallbacks; no player imagery is required.
+`frontend/src/` contains the custom interface; `workstation.py` validates events, solves scenarios and produces defensible ranking boards; `backend.py` contains the optimization and independent checker; `decision.py` orchestrates snapshots, solves and comparable evaluation; `intelligence.py` implements season measures, the explicit response and sensitivity; `matchup.py` preserves the V2 fallback; `visuals.py` and `ui.py` hold reusable presentation; `cu_data.py` and `tools/` prepare source evidence. Runtime performs no remote data retrieval. Optional fonts have local fallbacks; no player imagery is required.
 
-The remaining limits are material: nine-game observational coverage, uncalibrated rating anchors/priors and opponent response, neutral defense until scouted, additive scores without chemistry or outcome prediction, manual game history and approximate two-minute substitution boundaries. No staff validation, possession-level counterfactual evidence or live feed is claimed. Overtime and partial two-minute endings are outside scope.
+The remaining limits are material: eight-to-eleven-game opponent coverage and nine-game CU player coverage, uncalibrated rating anchors/priors and opponent response, neutral defense until scouted or explicitly replaced by limited event proxies, additive scores without chemistry or outcome prediction, manual game history and approximate two-minute substitution boundaries. No staff validation, possession-level counterfactual evidence or live feed is claimed. Overtime and partial two-minute endings are outside scope.
 
 Team members should review and understand the model, add their identification to the memo, record a 10–15-minute live demonstration and submit the package. A recording has **not** been created. Add collaborators through GitHub settings; the private source repository requires access. The live app remains shareable.

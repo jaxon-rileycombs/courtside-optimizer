@@ -4,10 +4,12 @@ from datetime import datetime,timezone
 from pathlib import Path
 from backend import optimize,scores,verification_report
 from cu_experiments import balanced_minutes_policy
-MODEL_VERSION='2.1'
+MODEL_VERSION='3.0'
 def data_version():
     root=Path(__file__).parent/'data'
-    return hashlib.sha256(b''.join((root/p).read_bytes() for p in ['cu_player_stats.csv','cu_provenance.json','cu_verified_stints.json','matchups.json','players.csv'])).hexdigest()[:16]
+    names=['cu_player_stats.csv','cu_provenance.json','cu_verified_stints.json','matchups.json','players.csv']
+    if (root/'intelligence.json').exists():names.append('intelligence.json')
+    return hashlib.sha256(b''.join((root/p).read_bytes() for p in names)).hexdigest()[:16]
 def canonical(value):
     # JSON transports numbers without preserving Python's int/float distinction.
     if isinstance(value,dict):return {k:canonical(v) for k,v in value.items()}

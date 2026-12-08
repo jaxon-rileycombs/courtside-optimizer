@@ -1,5 +1,14 @@
 # Model, data dictionary, and decision scope
 
+## V3 information layer (same optimization constraints)
+
+V3 leaves the player-by-stint MILP and independent checker unchanged. Accepted season counts and an explicit coaching response change only the weight inputs `w_a`; optional coach-selected event proxies or scouting edits change rating inputs `r_ia`. Formula details and units are in [the V3 report](docs/V3_REPORT.md). Each scenario still uses `s_i = sum_a(w_a r_ia)/sum_a(w_a)` and the original objective/constraints below.
+
+Season-response weights are `clip(1+n/(n+5)*(observed/reference-1),0.75,1.50)` for perimeter, interior, security and rebounding. The reference is the equal-team mean of other accepted opponents (excluding CU and the selected opponent), not the national population. Five prior games and the scaling bounds are declared coaching assumptions. The original one-game policy remains only as a labeled fallback. Current cumulative observations cannot support historical evaluation before their cutoff.
+
+Balanced-versus-matchup analysis solves both complete models with otherwise identical inputs. Its contribution decomposition is `r_ia * (w_a/sum(w)-1/6)`. Actual minute differences appear only for matching saved inputs/data. Scenario boards retain common-reference rescoring and feasibility checks; own objectives with different weights are not directly ranked. The six sensitivity cases are deterministic one-factor-at-a-time re-solves; no robust/minimax objective or probability distribution is asserted. Returned next-five counts can reflect tied optimal schedules.
+
+
 CU official-statistics mode is now the app default. The formulation below is shared by both modes. The fictional data description remains applicable to the demonstration only; see [DATA.md](DATA.md) for CU data, derived ratings, source dates, initial role hypotheses, and verified historical rotations.
 
 ## Decision and intended user

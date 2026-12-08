@@ -12,28 +12,28 @@ The application chooses simultaneous five-player lineups in consecutive two-minu
 Court-centered workflow
 A custom React workstation is served by Streamlit while Python remains authoritative for model inputs, solver results, audits and ranking. A compact navigation rail opens coaching, matchup, player, strategy, continuity and evidence workspaces. The initial baseline is actually solved once per session. Bench-to-court dragging proposes a next-stint lock; court-to-bench dragging proposes a next-stint exclusion. Unavailable-zone dragging changes horizon eligibility. Click controls provide equivalent actions. Proposals never overwrite a solved five: the user explicitly reoptimizes. Event IDs and revision tokens reject duplicate or stale operations.
 
-Direct analytical interaction
-Manual five mode supports drag-to-replace, immediate coverage/eligibility/history checks and a constrained next-five solve. Official roster portraits have initials fallbacks. Timeline cells coordinate player and stint selection; playback and scrubbing review actual computed rotations without recording future play as actual. The inspector separates observed counts, hypothetical restrictions and weighted coefficients. The strategy board creates actual alternative solves, ranks comparable plans and opens a selected plan on the court. A continuity explorer solves multiple entry penalties independently; curve points open their actual rotations. Court placement is illustrative, not an optimized tactical assignment.
+Analytical interaction
+The existing court, portraits, pointer dragging, manual five and synchronized rotation timeline are preserved. V3 adds season opponent evidence, personnel and recent-game context, a traceable observation-to-weight-to-coefficient table, and paired balanced/matchup solves. Scouting notes distinguish source facts, derived preferences, neutral assumptions and coach-selected event proxies. Ten competing strategy candidates and six sensitivity scenarios use actual model runs. Scenario ranking retains fixed-reference rescoring and feasibility checks; court placement remains illustrative, not an optimized tactical assignment.
 
 Interpretation
 The objective measures a weighted coaching preference, not predicted points, scoring margin or win probability. Mathematical optimality is conditional on disclosed assumptions. This independent course project is not affiliated with or endorsed by CU Athletics. The included five-page memo is a team-review draft: team identification, final human review, the required recording and Canvas submission remain outstanding.
 
-2. Data and opponent response
+2. Verified data and coaching assumptions
 
-Observed snapshot
-Official CU Athletics statistics cover nine games through December 5, 2026, with fourteen published player rows. The default pool includes nine players with at least 60 season minutes, an explicit sample-size policy rather than actual availability. Published player totals reconcile to 676 points and 1,800 player-minutes. Official substitution logs reconstruct 222 unchanged-five stints and 76 distinct lineups. Each game covers 2,400 seconds with five players; reconstructed individual times agree with rounded box minutes within 61 seconds.
+Audit before analysis
+The targeted audit tested official university statistics, NCAA, ESPN and College Basketball Data before changing coefficients. The accepted December 7, 2026 panel contains 12 teams including Colorado, 170 team-player season rows and 115 team-game records (not unique games). It covers eight existing opponents plus upcoming Central Arkansas, Cal Poly and Purdue. Teams have 8-11 completed games; through-dates vary from December 1 to December 6. NCAA returned 403 and CBBD API required a key; neither blocked the selected credential-free pipeline. Exact URLs and optional manual/key datasets are in docs/V3_DATA_AUDIT.md.
 
-Derived ratings
-Observed counts remain separate from six editable ratings on [1,10]. For count X and season minutes M, adjusted X/40 = 40*(X+100*mu_X/40)/(M+100), with pooled mu_X=40*sum(X)/sum(M). Shooting accuracy q=(3PM+20*q_team)/(3PA+20). Clamp and round: shooting=1+9*(0.7*q/0.50+0.3*adjusted 3PA/40/8); creation=1+9*adjusted AST/40/7; rebounding=1+9*adjusted REB/40/12. Security=1+9*(AST+10*a_team)/(AST+TO+10), with pooled assist share a_team. Priors, anchors and mixture weights are assumptions, not fitted outcome estimates.
+Reconciliation and fallback
+Official Sidearm season/player/game tables are corroborated with ESPN common counts and completed-game scores. For SDSU, Stanford and Purdue, public official-site WMT team tables agree with sums of ESPN boxes, which also supply individual and game histories. Counting identities, individual sums, team-event residuals, dates and source hashes are checked. Providence is quarantined: official/player/game FGA totals are 612, ESPN 613 for ten games. It retains its verified one-game fallback and never enters the season peer mean. Original CU facts and 222 verified historical stints remain unchanged.
 
-Missing information and operating assumptions
-Perimeter and interior defense start neutral at 5; box-score steals and blocks are not substituted for overall defensive quality. Handler flags initially require listed guard position, 60 minutes and adjusted assists/40 >=3. Interior flags use listed F/C positions. These are editable role hypotheses. Availability, 32-minute caps, zero actual game minutes/fouls and a rested state are hypothetical. Two roster members without statistical rows are omitted rather than assigned zero ability.
+Descriptive measures and time
+Estimated possessions P are the paired mean of FGA-ORB+TO+0.475*FTA. The coefficient is a declared approximation. Unadjusted offense/defense = points scored/allowed per 100 P; pace = 200*P/team player-minutes, accounting for overtime. eFG=(FGM+0.5*3PM)/FGA; 3PA share=3PA/FGA; 2P%=(FGM-3PM)/(FGA-3PA); ORB%=ORB/(ORB+opponent DRB), DRB% analogously; turnover rates use P; free-throw rate=FTA/FGA. Missing denominators remain unavailable. Recent three-game scoring, margin and pooled eFG are context only. Current cumulative data cannot be used as a leakage-free replay before its displayed cutoff.
 
-Explicit named-opponent policy
-The same nine official games supply one opponent team sample apiece. Matchup response maps opponent steals/40 to security, three-point attempt share to perimeter, and offensive rebound percentage to rebounding. Each weight is clamp(observation / mean of the other eight opponent observations, 0.75, 1.50); the other three weights remain 1. This bounded rule is a coach-policy hypothesis, not a learned causal effect. Manual scoring policies make opponent selection contextual. Neutral defensive ratings cannot discriminate individual defensive quality.
+Explicit opponent response
+For perimeter shot share, complementary two-point share, forced turnover rate and offensive rebound share, compare the selected opponent with the equal-team mean of the ten other accepted opponents, excluding CU and itself. Map these to perimeter, interior, security and rebounding weights: clamp(1+n/(n+5)*(observation/reference-1),0.75,1.50). Shooting and creation stay 1. Five prior games, bounds, mappings and the selected reference panel are disclosed coaching assumptions, not fitted tactical effects or national percentiles. Manual weights override the response. The V2 one-game policy remains separately labeled for fallback.
 
-Provenance and exclusions
-Source URLs, dates, integer counts, transformations and game audits accompany the submitted snapshots. Effective field-goal percentage and historical lineup exposure are contextual, not objective bonuses. A CBBD export was excluded because its time/scoring totals did not reconcile to the official snapshot; unexplained Kaggle action labels are also unused. No live feed, opponent season-wide profile, national percentile or possession-level effect is inferred. DATA.md documents refresh and source handling.
+Colorado ratings and optional defense
+CU player facts still cover nine games through December 5: 676 points, 1,800 player-minutes and fourteen rows; nine default candidates have 60+ minutes. Count rates shrink with 100 prior minutes at pooled CU rates; three-point accuracy uses 20 prior attempts and security 10 prior AST/TO events. Existing four transforms/anchors remain documented in DATA.md. Defense stays neutral at 5 until coached. Optional event preferences use the same 100-minute shrinkage: perimeter=clip(1+9*STL40/4); interior=clip(1+9*(0.7*BLK40/4+0.3*DRB40/10)), bounds 1-10. These subjective event scalings omit containment, rotations, contests and assignments; they are not complete defensive ability. Coach notes/overrides retain provenance.
 
 3. Mathematical formulation and implementation
 
@@ -54,39 +54,41 @@ Local and deployed versions use the same Gurobi 13 formulation, one thread, a 30
 
 4. Verification and numerical experiments
 
-Executed verification
-Thirty-one Python tests and four frontend reconciliation tests pass. Original profile objectives match saved fixtures, immediate lineups match enumeration, and a tiny rotation matches exhaustive enumeration. Thirteen per-result checks reconcile feasibility, history, minutes, raw preference, entrants and penalized objective; deliberate tampering fails even under Python -O. New tests cover real candidate generation, conditional ranking, event revisions/deduplication, scenario lifecycle, continuity solves, manual constraints and failures. Frontend coefficients and entry accounting reconcile to Python outputs. Numeric canonicalization keeps JSON values 1 and 1.0 equivalent for result freshness.
+Executed checks
+Forty Python tests and five frontend tests pass. Original objective fixtures, exact lineup enumeration, a tiny exhaustive rotation, full-game accounting and thirteen per-result checks are preserved. New checks cover wrong seasons/future dates, missing/corrupt counts, cache hashes, unsuccessful refresh preservation, fallback behavior, optional proxy shrinkage and actual paired/sensitivity solves. The frozen refresh replays offline to identical JSON. Browser checks exercise season/paired views, upcoming planning, six sensitivity cases, scouting proposals and solve, Providence fallback, and 1440/native 900/600-pixel layouts.
 
-Baseline and benchmark
-The default Colorado St. matchup case solves to 435.486607, compared with 404.619806 for an independently audited minutes-balancing rule using identical inputs. The optimizer gains 30.866801 preference score-minutes. The benchmark chooses the feasible next five with least accumulated minutes, breaking ties by immediate preference. If it cannot complete a feasible horizon, no improvement is claimed.
+Current baseline and fair comparisons
+The V3 CSU response solves to 438.976139, versus 407.763269 for the same-input minutes-balancing benchmark; eleven entrants. The preserved V2 one-game CSU objective is 435.486607. These objectives use different weights: their numeric difference is not improvement. Under fixed V2 scoring the returned V3 plan has zero loss and unchanged total minutes. All twelve opponent response cases return the same aggregate minutes as their balanced references with default neutral defense. Stint order or tied optima may still differ. Constraints and relative coefficients, rather than a request for visual diversity, determine the result.
 
 Scenario results
-All values below come from actual solves in v2_results.json and preserved overhaul_results.json. Own objectives use each case's own weights and penalty; different penalties, opponents or horizons require common-reference evaluation.
+All rows below come from actual runs in v3_results.json. Own objectives have scenario-specific weights/ratings and are not directly ranked. Common-reference comparison re-evaluates each plan under one reference and checks its feasibility.
 
-Baseline | 451.987 | 11 | 435.487
-Neely cap 8 | 448.209 | 11 | 431.709
-Continuity 8 | 449.518 | 10 | 369.518
-Entry penalty 0 | 452.114 | 13 | 452.114
-Coach next five | 451.846 | 12 | 433.846
-Tradeoffs and fair ranking
-The eight-minute Neely cap shifts four minutes to Feddersen and costs 3.777810 under baseline scoring. Forcing the baseline next five with Feddersen replacing Neely instead loses 1.640331, with twelve rather than eleven entrants. The continuity sweep at costs 0,1.5,3,5,8,10 yields entry counts 13,11,10,10,10,10. Moving from 1.5 to 3 sacrifices 2.468626 raw preference or 0.968626 under baseline penalized scoring. Ranking rescales every eligible plan using fixed reference ratings/weights/cost and checks reference feasibility. Changed availability, actual history, opponent, exclusions, horizon/pool or data version remain conditional and unranked. Pareto labels identify raw-preference/entry tradeoffs; they are not universal superiority claims.
+V2 CSU recovery | 451.987 | 11 | 435.487
+V3 CSU season | 455.476 | 11 | 438.976
+Central Arkansas | 457.186 | 11 | 440.686
+Optional event proxies | 432.159 | 11 | 415.659
+Optional-proxy experiment
+Explicitly opting all nine players into the disclosed event preferences in the CSU case gives Sanders 4 rather than 10 minutes, Holland 12 rather than 10, and Feddersen 4 rather than 0. It loses 0.220832 under the neutral-defense common reference. This demonstrates sensitivity to assumptions, not improved basketball outcomes. The app allows a coach to opt in one player at a time or supply film-based ratings. Role flags, constraints and the four original derived ratings remain unchanged.
 
-Accounting, browser checks and boundaries
-Full regulation allocates exactly 200 player-minutes. Six next-stint locks are infeasible; no restriction is silently relaxed. Actual browser tests exercise drag-to-lock/sit/unavailable, manual replacement, playback, timeline selection, real strategy generation and sorting, duplicate/rename/delete, continuity solves and curve-point rotation selection. The review corrected native drag behavior, post-drop click suppression and false numeric staleness. Batch runtime depends on the number of models and their 30-second limits. Mathematical checks establish implementation consistency, not basketball predictive validity.
+Sensitivity and ties
+Six CSU scenarios vary one factor at a time: baseline; four matchup weights times 0.85 and 1.15; the highest current coefficient player: two defense ratings plus/minus 1; all minute caps minus 2. All six solve optimally with identical aggregate minutes and three returned next fives. Inman, Dickeson and Malual appear in all six next fives. Counts describe one returned optimum per scenario, not probabilities or unique optimality. The cap stress is nonbinding here. No minimax objective, stochastic distribution or comprehensive uncertainty guarantee is asserted.
 
-5. Recommendations, limitations and reproducibility
+5. Managerial recommendations and reproducibility
 
-Managerial recommendations
-Use the tool to make restrictions and preference tradeoffs explicit. Review handler/interior qualifications, shooter thresholds, availability and actual minutes before relying on a schedule. The workload experiment quantifies a preference cost of reducing a key allocation; the continuity experiment shows how one fewer entrant changes the plan. These are conditional choices for coach review. A fully used cap is a utilization fact, not proof of positive marginal value. Inspect observed exposure before trying an unseen combination, without treating lack of exposure as evidence of poor performance.
+Use and interpretation
+Use verified season tendencies and opponent personnel to inform preparation, then review coach ratings, availability, actual history and workload. Run paired solves to see whether information changes the allocation. Compare strategies under a chosen common reference and inspect the actual temporal plan. No change is a valid result: uniform defensive assumptions cannot identify a stronger defender. Preserve coach overrides, discuss binding constraints and investigate disagreement instead of manufacturing differentiation.
 
-Limits of evidence
-The nine-game sample, shrinkage priors, rating anchors and opponent response are not externally calibrated. Scores are additive and omit chemistry, opposing lineups, possession context, uncertainty and learned tactical effects. Neutral defense needs scouting. Historical replay cannot establish the outcome of an unplayed lineup. Manual actual state and two-minute boundaries approximate substitution opportunities; partial endings and overtime are outside scope. No basketball staff or predictive validation has been performed.
+Material limitations
+The selected early-season panel is not nationally representative and is not strength-of-schedule adjusted. Provider agreement is corroboration, not proof against shared upstream errors. Box-derived possession counts are estimates. Player scores are additive preferences without learned chemistry, predictive validation or causal tactical effects. Defense event proxies remain optional. Actual game updates are manual, and two-minute boundaries approximate substitution opportunities. No staff review, live feed, counterfactual outcome validation, overtime planning or partial-stint model is claimed.
 
-Reproduction and delivery
-Install requirements.txt in Python 3.12 with compatible Gurobi access, then run python -m streamlit run app.py. The compiled React component is included; no Node runtime or separate API is required to deploy. Frontend developers run npm ci and npm run build in frontend/. Install requirements-data.txt, run python -m unittest discover -v, and node --test frontend/src/domain.test.js. Run python v2_experiments.py to reproduce sixteen strategy/frontier/manual records; earlier scripts preserve original scenarios. Complete exports retain inputs, versions and actual diagnostics. The verified V1 is recoverable at tag courtside-v1-verified.
+Reproducible refresh and recovery
+Install requirements-data.txt and run python tools/refresh_intelligence.py --cache-dir CACHE --as-of 2026-12-07; use --offline to replay saved responses and --refresh with a new dated cache to fetch updates. Content-addressed raw files have URL/time/hash metadata. Only validated profiles enter an atomic snapshot; rejected teams use V2 fallback. A failed CU or insufficient-coverage refresh preserves the accepted JSON. Review each attempt report and cutoff before committing. The runtime does not fetch remote statistics. V1 and V2 remain recoverable at courtside-v1-verified and courtside-v2-verified.
 
-Academic status and responsible AI
-Source, snapshots, experiment evidence, documentation and this five-page memo draft are prepared. The team must add identification, review assumptions and AI disclosure, record 10–15 minutes of actual app use and upload the package on Canvas by December 10, 2026. The recording is not completed. OpenAI Codex assisted with formulation, public-data preparation, code, visuals, tests and writing. Verification checks implementation and consistency; the team remains responsible for understanding results and accurate disclosure. No LLM runs inside the coaching app.
+Launch, tests and delivery
+Use Python 3.12, install requirements.txt and compatible Gurobi access, then python -m streamlit run app.py. The compiled React component is included; Node is needed only to rebuild frontend source with npm ci and npm run build. Run python -m unittest discover -v; python v3_experiments.py; and node --test frontend/src/domain.test.js. V3 saves 33 actual scenario bundles with complete inputs, versions and diagnostics. Earlier scripts/results remain regression evidence. The live GitHub README links the shareable deployment.
 
-References
-CU Athletics season statistics: https://cubuffs.com/sports/mens-basketball/stats/2026-27; roster: https://cubuffs.com/sports/mens-basketball/roster/2026-27; individual game links in data/cu_game_audit.json and data/matchups.json. Gurobi Python model reference: https://docs.gurobi.com/projects/optimizer/en/current/reference/python/model.html. Streamlit API/testing documentation: https://docs.streamlit.io/develop/api-reference. Assignment: supplied MSBC 5680 Fall 2026 Team Project Guidelines, Track B. Detailed provenance and exclusions are in DATA.md.
+Academic and AI status
+This five-page memo and source package are team-review drafts. The team must add identification, review assumptions and AI disclosure, record 10-15 minutes of actual app use and submit on Canvas by December 10, 2026. The recording is not completed. OpenAI Codex assisted with source audit, data preparation, formulations, code, tests, interface and writing. No LLM runs inside the coaching app; the team remains responsible for understanding and accurately presenting results.
+
+Primary references
+Official source URLs/hashes: data/intelligence_sources.json, data/intelligence.json, data/cu_provenance.json and data/cu_game_audit.json. CU: https://cubuffs.com/sports/mens-basketball/stats/2026-27. ESPN: https://www.espn.com/mens-college-basketball/team/stats/_/id/38/season/2027. Optional CBBD: https://www.collegebasketballdata.com/exporter. Solver: https://docs.gurobi.com/projects/optimizer/en/current/reference/python/model.html. Streamlit: https://docs.streamlit.io. Assignment: supplied MSBC 5680 Fall 2026 Team Project Guidelines, Track B. Detailed methods and limitations: docs/V3_REPORT.md.

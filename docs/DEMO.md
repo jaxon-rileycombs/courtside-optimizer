@@ -1,5 +1,10 @@
 # Tested V2 demonstration workflow — about 12 minutes
 
+## V3 demonstration additions
+
+Use Matchup intelligence to show Colorado State's ten-game profile, the per-source through-date and observation -> response table. Run **Solve balanced vs matchup** and show the actual unchanged total minutes alongside coefficient changes; explain why neutral defense and constraints can preserve an optimum. Select Central Arkansas to demonstrate upcoming planning. Show Providence's explicitly labeled one-game fallback and its 612/613 FGA source conflict in the audit. In a CU player inspector, enter a coach note or explicitly select event proxies, then re-optimize. Explain the event-only limitation. On the Strategy board, run six sensitivity scenarios and inspect minute ranges/next-five counts; discuss ties and why counts are not probabilities. Keep the entire recording within the assignment's 10–15 minutes by shortening the older walkthrough below.
+
+
 Start a fresh session at the live app. The app computes an actual initial baseline, rather than loading a predetermined result. Defaults: Colorado St. sample, nine official CU candidates, Matchup response, sixteen minutes, run limit 3, rest 1, two shooters and entry penalty 1.5. The hypothetical state is not a report of actual availability. Explain preference score-minutes before interpreting numbers.
 
 | Time | Actual interaction and explanation |

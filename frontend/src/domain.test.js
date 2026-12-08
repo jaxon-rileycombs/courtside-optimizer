@@ -29,3 +29,12 @@ test('timeline entry accounting matches independently audited Python result',()=
   assert.equal(entries,b.result.entrants);
  }
 });
+const v3=JSON.parse(fs.readFileSync(new URL('../../v3_results.json',import.meta.url)));
+test('V3 server-provided policies and every actual raw result reconcile in the browser',()=>{
+ for(const b of Object.values(v3.records)){
+  const supplied={season_weights:b.inputs.config.weights},w=matchupWeights(supplied,[]);
+  assert.deepEqual(w,b.inputs.config.weights);w.shooting+=1;assert.notEqual(w.shooting,supplied.season_weights.shooting);
+  const raw=b.inputs.players.reduce((sum,p)=>sum+b.result.minutes[p.id]*coefficient(p,b.inputs.config),0);
+  assert.ok(Math.abs(raw-b.result.raw_score_minutes)<1e-7);
+ }
+});

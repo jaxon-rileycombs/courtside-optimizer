@@ -1,5 +1,10 @@
 # Submission and team handoff
 
+## V3 package update
+
+The application now includes the audited season-intelligence layer and an updated five-page technical memo. Review `docs/V3_DATA_AUDIT.md` and `docs/V3_REPORT.md` before presenting. `v3_results.json` contains actual new experiments; the older results and recovery tags remain available. The source bundle includes the compiled React build so deployment does not require Node. The optional raw-cache archive supports exact offline refresh replay. No API credentials are required. Team identification, human review, recording and Canvas upload remain outstanding.
+
+
 Track B is due on Canvas Thursday, December 10, 2026. Submit the app source, saved data, dependency files, README, a 3–5-page memo, a 10–15-minute live screen demonstration and a brief AI-use statement. A private GitHub link supplements the uploaded package and requires collaborator access. The supplied guidelines conflict on overall course weight (20% on page 1 / 15% on page 6); confirm that detail with the instructor.
 
 ## Prepared

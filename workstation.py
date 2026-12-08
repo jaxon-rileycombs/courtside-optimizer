@@ -5,13 +5,15 @@ from backend import ATTRS,settings,scores,load_roster,validate,lineup_ok,advance
 from cu_data import load_cu_roster,facts,evidence,read_json,historical_lineups
 from matchup import samples,scouting_weights,weight_evidence,metrics
 from decision import run,fingerprint,comparison,evaluate,data_version,MODEL_VERSION
+from intelligence import library,defensive_proxies,robustness_cases,stability
 
 POLICIES={'Balanced':(1,1,1,1,1,1),'Shooting':(3,2,1,1,1,1),'Ball security':(1,2,3,1,1,1),'Rebounding':(1,1,1,1,1,3)}
 def catalog():
-    return dict(rosters={'default':load_cu_roster(),'all':load_cu_roster(True),'fictional':load_roster()},matchups=samples(),identities=read_json('player_identity.json'),facts=facts(),ratings=evidence(),history=historical_lineups(),provenance=read_json('cu_provenance.json'),game_audit=read_json('cu_game_audit.json'))
+    matchups,intelligence=library(samples())
+    return dict(rosters={'default':load_cu_roster(),'all':load_cu_roster(True),'fictional':load_roster()},matchups=matchups,intelligence=intelligence,defensive_proxies=defensive_proxies(facts()),identities=read_json('player_identity.json'),facts=facts(),ratings=evidence(),history=historical_lineups(),provenance=read_json('cu_provenance.json'),game_audit=read_json('cu_game_audit.json'))
 def initial_inputs():
-    sample=samples()[-1]
-    return dict(players=load_cu_roster(),config=settings(weights=scouting_weights(sample)),context=dict(opponent_id=sample['id'],opponent=sample['opponent'],strategy='Matchup response',roster='CU official statistics',include_limited=False,weight_policy='Matchup response'))
+    matchups,_=library(samples());sample=next(s for s in matchups if s['id']=='18142')
+    return dict(players=load_cu_roster(),config=settings(weights=sample.get('season_weights') or scouting_weights(sample)),context=dict(opponent_id=sample['id'],opponent=sample['opponent'],strategy='Matchup response',roster='CU official statistics',include_limited=False,weight_policy='Matchup response'))
 def validate_inputs(inputs):
     validate(inputs['players'],inputs['config'])
     c=inputs['config']
@@ -65,6 +67,8 @@ def presets(inputs):
     inputs=copy.deepcopy(inputs);cases=[('Current-input baseline',inputs)]
     for name,weights in POLICIES.items():
         q=copy.deepcopy(inputs);q['config']['weights']=dict(zip(ATTRS,weights));q['context'].update(strategy=name,weight_policy=name);cases.append((name,q))
+    for name,attribute in [('Perimeter protection','perimeter'),('Interior protection','interior')]:
+        q=copy.deepcopy(inputs);q['config']['weights'][attribute]*=1.5;q['context'].update(strategy=name,weight_policy=name);cases.append((name,q))
     q=copy.deepcopy(inputs);q['config']['continuity']=8;cases.append(('High continuity',q))
     target=max(inputs['players'],key=lambda p:scores(inputs['players'],inputs['config'])[p['id']])['id']
     q=copy.deepcopy(inputs);p=next(p for p in q['players'] if p['id']==target);p['minutes_cap']=min(p['minutes_cap'],p['minutes_played']+8);cases.append(('Workload cap · '+p['name'].split()[-1],q))
@@ -88,7 +92,7 @@ def action(state,event,progress=None):
         if state['reference'] is None and b['result']['status']=='OPTIMAL':state['reference']=key
         return key
     try:
-        if kind in ['solve','generate','sweep','apply','commit']:
+        if kind in ['solve','generate','sweep','robustness','matchup_fit','apply','commit']:
             proposed=copy.deepcopy(event.get('inputs',state['inputs']));validate_inputs(proposed)
             state['undo'].append(copy.deepcopy(state['inputs']));state['undo']=state['undo'][-12:];state['inputs']=proposed
         if kind=='solve':
@@ -104,6 +108,19 @@ def action(state,event,progress=None):
                 q=copy.deepcopy(state['inputs']);q['config']['continuity']=value
                 if progress:progress(f'Entry penalty {value}')
                 b=solve(q,f'Entry penalty {value:g}');b['experiment']='continuity';b['sweep_penalty']=value;b['sweep_group']=event['id'];save(b)
+        elif kind=='robustness':
+            for name,inputs in robustness_cases(state['inputs']):
+                if progress:progress(name)
+                b=solve(inputs,name);b['experiment']='robustness';b['sensitivity_group']=event['id'];save(b)
+        elif kind=='matchup_fit':
+            sample=next(s for s in catalog()['matchups'] if s['id']==state['inputs']['context']['opponent_id'])
+            weights=sample.get('season_weights') or scouting_weights(sample)
+            for name,w in [('Balanced fit reference',dict.fromkeys(ATTRS,1.0)),('Matchup fit response',weights)]:
+                q=copy.deepcopy(state['inputs']);q['config']['weights']=w
+                q['context'].update(strategy='Balanced' if name.startswith('Balanced') else 'Matchup response',weight_policy='Balanced' if name.startswith('Balanced') else 'Matchup response')
+                if progress:progress(name)
+                b=solve(q,name);b['experiment']='matchup_fit';b['fit_group']=event['id'];key=save(b)
+                if name.startswith('Matchup'):state['active']=key;state['inputs']=copy.deepcopy(q)
         elif kind=='open':
             b=state['records'][event['key']];state['inputs']=copy.deepcopy(b['inputs']);state['active']=event['key']
         elif kind=='reference':
@@ -129,7 +146,7 @@ def action(state,event,progress=None):
             else:state['completed']=True
             state['active']=None
         else:raise ValueError('Unknown workstation action')
-        if kind in ['reset','open','apply','solve']:state['completed']=False
+        if kind in ['reset','open','apply','solve','matchup_fit']:state['completed']=False
     except Exception as e:state['error']=str(e)
     state['revision']+=1
     return state
@@ -141,4 +158,6 @@ def public_state(state):
     active=state['records'].get(state['active'])
     value['pairs']={k:comparison(active,b) for k,b in state['records'].items()} if active and active['result']['status']=='OPTIMAL' else {}
     value['boards']={key:ranking(state['reference'],state['records'],key) for key in ['score','entries','raw','workload','benchmark']}
+    groups={b['sensitivity_group'] for b in state['records'].values() if b.get('sensitivity_group')}
+    value['stability']={g:stability([b for b in state['records'].values() if b.get('sensitivity_group')==g]) for g in groups}
     return value

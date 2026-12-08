@@ -1,0 +1,15 @@
+[
+  {"id":"cu","name":"Colorado","espn_id":"38","url":"https://cubuffs.com/sports/mens-basketball/stats/2026-27"},
+  {"id":"acu","name":"Abilene Christian","espn_id":"2000","legacy_id":"18134","url":"https://acusports.com/sports/mens-basketball/stats/2026-27"},
+  {"id":"sdsu","name":"San Diego St.","espn_id":"21","legacy_id":"18135","url":"https://goaztecs.com/sports/mens-basketball/stats","adapter":"wmt"},
+  {"id":"usd","name":"San Diego","espn_id":"301","legacy_id":"18136","url":"https://usdtoreros.com/sports/mens-basketball/stats/2026-27"},
+  {"id":"providence","name":"Providence","espn_id":"2507","legacy_id":"18137","url":"https://friars.com/sports/mens-basketball/stats/2026-27"},
+  {"id":"portland","name":"Portland","espn_id":"2501","legacy_id":"18138","url":"https://portlandpilots.com/sports/mens-basketball/stats/2026-27"},
+  {"id":"stanford","name":"Stanford","espn_id":"24","legacy_id":"18139","url":"https://gostanford.com/sports/mens-basketball/stats","adapter":"wmt"},
+  {"id":"gcu","name":"Grand Canyon","espn_id":"2253","legacy_id":"18140","url":"https://gculopes.com/sports/mens-basketball/stats/2026-27"},
+  {"id":"utep","name":"UTEP","espn_id":"2638","legacy_id":"18141","url":"https://utepminers.com/sports/mens-basketball/stats/2026-27"},
+  {"id":"csu","name":"Colorado St.","espn_id":"36","legacy_id":"18142","url":"https://csurams.com/sports/mens-basketball/stats/2026-27"},
+  {"id":"uca","name":"Central Arkansas","espn_id":"2110","upcoming":"2026-12-12","url":"https://ucasports.com/sports/mens-basketball/stats/2026-27"},
+  {"id":"calpoly","name":"Cal Poly","espn_id":"13","upcoming":"2026-12-15","url":"https://gopoly.com/sports/mens-basketball/stats/2026-27"},
+  {"id":"purdue","name":"Purdue","espn_id":"2509","upcoming":"2026-12-19","url":"https://purduesports.com/sports/mens-basketball/stats/season/2026-27","adapter":"wmt"}
+]

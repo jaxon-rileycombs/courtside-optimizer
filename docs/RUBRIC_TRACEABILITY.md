@@ -1,5 +1,19 @@
 # MSBC 5680 Track B traceability
 
+## V3 traceability supplement
+
+| Requirement | Concrete V3 evidence |
+|---|---|
+| Meaningful managerial decision | Season evidence -> coaching priorities -> coefficients -> paired actual rotation solves in Matchup intelligence |
+| Reliable real data | `docs/V3_DATA_AUDIT.md`, `data/intelligence.json`, content-addressed raw cache, `tools/refresh_intelligence.py` |
+| Optimization rigor | Same MILP, exact benchmark and independent audits; original objective regressions remain passing |
+| Managerial alternatives/sensitivity | Ten strategy candidates, common-reference ranking, six independent sensitivity scenarios, `v3_results.json` |
+| Honest data assumptions | Small-sample policy, declared peer panel, Providence quarantine, neutral defense default, optional labeled event proxies |
+| Reproducible validation | 40 Python + 5 frontend tests; offline replay; `v3_experiments.py`; browser verification in V3 report |
+| Written explanation | Updated five-page memo, `DATA.md`, `MODEL.md`, V3 audit/report |
+| Remaining team submission work | Add team identification, review AI use, record 10–15-minute demonstration and submit on Canvas |
+
+
 The supplied ProjectGuidelines_F2026_TwoTracks PDF is the assignment authority. Course weight conflicts in the PDF (20% / 15%) require instructor clarification; this does not change project deliverables. Implementation evidence below supports requirements; it is not a prediction of the grade.
 
 | Criterion | Weight | Location and demonstration | Verification / remaining work |
