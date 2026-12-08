@@ -39,6 +39,9 @@ Principal finding. For the Colorado State (CSU) season-response case, the optimi
 preference objective by 7.65% over a feasible minutes-balancing benchmark. This is an improvement in the specified
 objective, not a predicted increase in points or wins. The application supports coaching judgment rather than replacing
 it.
+Full game plans 40 regulation minutes; First half plans 20. The 16-minute baseline is preserved.
+Confirmed play advances actual time; preview does not. Halftime adds no modeled rest. No overtime.
+Refinement: 19 targeted Python tests, 13 frontend tests; unchanged model and reference evaluation.
 Prepared by: Jaxon Riley Combs, James McKenzie, Bashar Alallawi
 
 
