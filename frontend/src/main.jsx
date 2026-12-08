@@ -60,7 +60,7 @@ function App({payload}){
  const byid=Object.fromEntries(players.map(p=>[p.id,p]));
  const old=!fresh&&mode!=='manual';
  useEffect(()=>{setDraft(copy(data.inputs));setBusy(false);setPlaying(false);setT(0);setHistory([]);setManual([]);setMode('solution');if(active)setName(active.name);if(!data.inputs.players.some(p=>p.id===selected))setSelected(data.inputs.players[0].id);},[data.input_revision]);
- useEffect(()=>{setBusy(false);if(['generate','robustness'].includes(data.last_action)){setHistoryType(data.last_action==='generate'?'strategy':'sensitivity');setBatchChoice(data.selected_batch);setCrossCompare(false)}},[data.revision]);
+ useEffect(()=>{setBusy(false);if(['generate','robustness','restore_history'].includes(data.last_action)){setHistoryType(data.last_action==='restore_history'?(data.history||[]).find(g=>g.id===data.selected_batch)?.kind||'saved':data.last_action==='generate'?'strategy':'sensitivity');setBatchChoice(data.selected_batch);setCrossCompare(false)}},[data.revision]);
  useEffect(()=>{if(!playing||!plan.length)return;const handle=setInterval(()=>setT(x=>{if(x>=plan.length-1){setPlaying(false);return x}return x+1}),1350);return()=>clearInterval(handle)},[playing,plan.length]);
  useEffect(()=>{if(!toast)return;const handle=setTimeout(()=>setToast(''),6000);return()=>clearTimeout(handle)},[toast]);
  useEffect(()=>{Streamlit.setFrameHeight(window.innerWidth<700?1100:980);},[page,settingsOpen,data.revision]);

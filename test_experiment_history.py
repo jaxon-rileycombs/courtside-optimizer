@@ -17,6 +17,8 @@ class HistoryTests(unittest.TestCase):
         for k,v in old.items():self.assertEqual(v,self.s['records'][k])
         p=public_state(self.s);g=next(g for g in p['history'] if g['id']==b)
         self.assertEqual({r['id'] for r in p['batch_boards'][b]['score']},set(g['record_ids']))
+        self.event('remove_history',batch_ids=[b]);self.assertEqual(self.s['selected_batch'],a)
+        self.assertEqual(self.s['records'][self.s['reference']]['batch_id'],a)
     def test_continuity_and_selection_do_not_merge_strategy_batches(self):
         self.event('generate');a=self.s['selected_batch'];self.event('sweep',penalties=[0,8]);b=self.s['selected_batch']
         count=len(self.s['records'])
@@ -30,6 +32,7 @@ class HistoryTests(unittest.TestCase):
         self.event('generate');before=copy.deepcopy(self.s['records']);ids=list(self.s['batches'])
         self.event('remove_history',batch_ids=ids);self.assertEqual(self.s['records'],{});self.assertIsNone(self.s['reference'])
         self.event('restore_history');self.assertEqual(self.s['records'],before);self.assertIsNotNone(self.s['reference'])
+        self.assertEqual(self.s['records'][self.s['reference']]['batch_id'],self.s['selected_batch'])
     def test_metadata_actions_do_not_reset_input_revision(self):
         self.event('generate');rev=self.s['input_revision'];k=next(iter(self.s['records']));bid=self.s['selected_batch']
         self.event('reference',key=k);self.event('rename',key=k,name='Reviewed');self.event('view_batch',batch_id=bid)

@@ -158,7 +158,9 @@ def action(state,event,progress=None):
             previous=state.pop('removed_history',None)
             if previous:
                 state['batches'].update(previous['batches']);state['records'].update(previous['records'])
-                if state['reference'] is None:state['reference']=next((k for k,b in state['records'].items() if b['result']['status']=='OPTIMAL'),None)
+                restored=max(previous['batches'].values(),key=lambda g:g.get('created_at') or '')
+                state['selected_batch']=restored['id']
+                state['reference']=next((k for k,b in state['records'].items() if b.get('batch_id')==restored['id'] and b['result']['status']=='OPTIMAL'),None)
         elif kind=='compare_set':
             ids=event.get('keys',[])
             if not set(ids)<=set(state['records']):raise ValueError('Unknown comparison plan')
