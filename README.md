@@ -65,7 +65,7 @@ python cu_experiments.py
 python experiments.py
 ```
 
-The combined suite has **48 passing Python tests** plus **10 frontend reconciliation tests**: exact lineup comparisons, a seven-player/two-stint exhaustive rotation, pre-overhaul objective regressions, independent objective/entry audits, input failures, infeasibility, full regulation accounting, real scenario changes and Streamlit state/error interactions. See [V4 preservation and verification](docs/V4_REPORT.md), [V3 findings](docs/V3_REPORT.md) and [V2 verification evidence](docs/V2_VERIFICATION.md) for executed checks and browser coverage. `v3_results.json` contains 33 new actual scenario bundles; `v2_results.json` contains sixteen reproduced workstation/continuity/manual records; `overhaul_results.json` preserves earlier cases. CU and fictional scripts preserve earlier experiments. Runtime and tied optimal lineups can vary.
+The combined suite has **50 passing Python tests** plus **10 frontend reconciliation tests**: exact lineup comparisons, a seven-player/two-stint exhaustive rotation, pre-overhaul objective regressions, independent objective/entry audits, input failures, infeasibility, full regulation accounting, real scenario changes and Streamlit state/error interactions. See [V4 preservation and verification](docs/V4_REPORT.md), [V3 findings](docs/V3_REPORT.md) and [V2 verification evidence](docs/V2_VERIFICATION.md) for executed checks and browser coverage. `v3_results.json` contains 33 new actual scenario bundles; `v2_results.json` contains sixteen reproduced workstation/continuity/manual records; `overhaul_results.json` preserves earlier cases. CU and fictional scripts preserve earlier experiments. Runtime and tied optimal lineups can vary.
 
 ## Frontend development
 

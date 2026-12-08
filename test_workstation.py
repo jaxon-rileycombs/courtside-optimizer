@@ -67,6 +67,32 @@ class WorkstationTests(unittest.TestCase):
         bad=copy.deepcopy(s['inputs']);bad['config']['weights']=dict.fromkeys(ATTRS,0)
         count=len(s['records']);action(s,dict(id='invalid',revision=1,type='solve',inputs=bad))
         self.assertTrue(s['error']);self.assertEqual(len(s['records']),count)
+    def test_completed_play_consumes_only_next_stint_restrictions(self):
+        s=new_state();q=solve(s['inputs'],'base')['result']['lineups'][0]
+        i=copy.deepcopy(s['inputs']);i['config']['locks']=[q[0]]
+        off=next(p['id'] for p in i['players'] if p['id'] not in q)
+        i['config']['next_exclusions']=[off];i['config']['exclusions']=[off]
+        action(s,dict(id='actual',revision=0,type='commit',inputs=i,lineup=q))
+        self.assertEqual(s['inputs']['config']['locks'],[])
+        self.assertEqual(s['inputs']['config']['next_exclusions'],[])
+        self.assertEqual(s['inputs']['config']['exclusions'],[off])
+        self.assertEqual(sum(p['minutes_played'] for p in s['inputs']['players']),10)
+        action(s,dict(id='undo',revision=1,type='undo'))
+        self.assertEqual(s['inputs'],initial_inputs())
+        self.assertFalse(s.get('completed'))
+
+    def test_undo_final_completed_stint_restores_replanning(self):
+        s=new_state();i=copy.deepcopy(s['inputs']);i['config']['stints']=1
+        q=solve(i,'short')['result']['lineups'][0]
+        action(s,dict(id='short',revision=0,type='apply',inputs=i))
+        action(s,dict(id='actual',revision=1,type='commit',lineup=q))
+        self.assertTrue(s['completed'])
+        action(s,dict(id='undo',revision=2,type='undo'))
+        self.assertFalse(s['completed'])
+        self.assertEqual(s['inputs'],i)
+        action(s,dict(id='replan',revision=3,type='solve'))
+        self.assertEqual(s['records'][s['active']]['result']['status'],'OPTIMAL')
+
     def test_json_numeric_roundtrip_preserves_solve_identity(self):
         s=new_state();action(s,dict(id='base',revision=0,type='solve',name='Reference'))
         before=s['records'][s['active']]['fingerprint']

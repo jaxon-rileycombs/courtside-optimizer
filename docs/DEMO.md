@@ -1,4 +1,4 @@
-# Tested V2 demonstration workflow — about 12 minutes
+# Final V4 demonstration workflow — about 12 minutes
 
 ## V4 final walkthrough adjustments
 
@@ -10,12 +10,12 @@ Begin with a named opponent brief and logo/record. Select a scoring or creation 
 Use Matchup intelligence to show Colorado State's ten-game profile, the per-source through-date and observation -> response table. Run **Solve balanced vs matchup** and show the actual unchanged total minutes alongside coefficient changes; explain why neutral defense and constraints can preserve an optimum. Select Central Arkansas to demonstrate upcoming planning. Show Providence's explicitly labeled one-game fallback and its 612/613 FGA source conflict in the audit. In a CU player inspector, enter a coach note or explicitly select event proxies, then re-optimize. Explain the event-only limitation. On the Strategy board, run six sensitivity scenarios and inspect minute ranges/next-five counts; discuss ties and why counts are not probabilities. Keep the entire recording within the assignment's 10–15 minutes by shortening the older walkthrough below.
 
 
-Start a fresh session at the live app. The app computes an actual initial baseline, rather than loading a predetermined result. Defaults: Colorado St. sample, nine official CU candidates, Matchup response, sixteen minutes, run limit 3, rest 1, two shooters and entry penalty 1.5. The hypothetical state is not a report of actual availability. Explain preference score-minutes before interpreting numbers.
+Start a fresh session at the live app. The app computes an actual initial baseline, rather than loading a predetermined result. Defaults: Colorado St. season response, nine official CU candidates, Matchup response, sixteen minutes, run limit 3, rest 1, two shooters and entry penalty 1.5. The hypothetical state is not a report of actual availability. Explain preference score-minutes before interpreting numbers.
 
 | Time | Actual interaction and explanation |
 |---|---|
-| 0:00–1:00 | Introduce the coach's five-player/stint allocation decision. Point out the central court, candidate bench, objective, status and synchronized bottom timeline. The initial baseline is about 435.487 versus a 404.620 feasible benchmark. |
-| 1:00–2:00 | Matchup intelligence: one-game observations map to bounded weights. Explain that a 50% three-point attempt share changes perimeter emphasis, but neutral defense cannot distinguish defenders. |
+| 0:00–1:00 | Introduce the coach's five-player/stint allocation decision. Point out the central court, candidate bench, objective, status and synchronized bottom timeline. The initial baseline is about 438.976 versus a 407.763 feasible benchmark. |
+| 1:00–2:00 | Matchup intelligence: reconciled current-season team observations map to bounded weights; Providence alone uses the labeled one-game fallback. Explain that a 50% three-point attempt share changes perimeter emphasis, but neutral defense cannot distinguish defenders. |
 | 2:00–3:15 | Return to Coaching. Click a portrait; inspect planned/actual/benchmark minutes and weighted coefficient. Click a timeline cell and play/pause the rotation. Nothing becomes actual played time. |
 | 3:15–4:30 | Drag a bench player onto the court. Show the proposed next-stint lock and previous-snapshot label, then Re-optimize. Drag a player to the bench to propose sitting only the next stint. Undo or revise; click controls provide alternatives. |
 | 4:30–5:45 | Manual five: start from the baseline first five; replace Neely with Feddersen. Show immediate checks and submit the five. The reproduced exact case loses about 1.640331 under baseline scoring and has twelve rather than eleven entrants. Equal-score ties can change the initial five; use the actual five currently shown and describe actual results. |
@@ -23,8 +23,8 @@ Start a fresh session at the live app. The app computes an actual initial baseli
 | 7:30–9:00 | Continuity explorer: run penalties 0, 1.5, 3, 5, 8, 10. These generate actual models. Entries reduce 13→11→10 in the reproduced case. Select the penalty-8 point and inspect its rotation. Explain own objective versus common-reference score; use exact evidence table for raw values. |
 | 9:00–10:15 | Model & evidence: show objective waterfall, per-player contributions, thirteen computed checks, actual solver dimensions/gap and full equations. Explain exact enumeration and independent small-instance regression tests. |
 | 10:15–11:00 | Infeasibility: request six next-stint locks (use Require next for six distinct players), Re-optimize and inspect the conflict set. Undo/restore a solved reference. No rules are silently relaxed. |
-| 11:00–12:00 | Explain observed/derived/assumed data, neutral defense, one-game opponent scope, approximate two-minute boundaries and lack of predictive/staff validation. Export the scenario library and identify the source, memo and AI disclosure. |
+| 11:00–12:00 | Explain observed/derived/assumed data, neutral defense, small early-season opponent samples, approximate two-minute boundaries and lack of predictive/staff validation. Export the scenario library and identify the source, memo and AI disclosure. |
 
-Optional: game settings → explicitly confirm and record actual completed play. Use a hypothetical demonstration disclosure. Confirm ten new player-minutes and a two-minute reduction in remaining horizon; the final segment blocks further solves until a new horizon is chosen.
+Optional: game settings → explicitly confirm and record actual completed play. Use a hypothetical demonstration disclosure. Confirm ten new player-minutes and a two-minute reduction in remaining horizon; next-stint locks and sit-next requests expire after that recorded stint. The final segment blocks further solves until a new horizon is chosen; Undo restores the pre-recording state.
 
-Local launch: install `requirements.txt` and compatible Gurobi access, then `python -m streamlit run app.py`. The built React frontend is included. Reproduce numerical cases with `python v2_experiments.py`. Team members must review the model, add identification, finalize AI disclosure, record 10–15 minutes of actual interaction and submit the files on Canvas. **The recording is not completed.**
+Local launch: install `requirements.txt` and compatible Gurobi access, then `python -m streamlit run app.py`. The built React frontend is included. Reproduce the current baseline with `python v4_verify.py` and the final audit with `python tools/audit_final.py --output final-audit.json`. The V2 experiment script reproduces archival one-game cases. Team members must review the model, finalize AI disclosure, record 10–15 minutes of actual interaction and submit the files on Canvas. **The recording is not completed.**

@@ -95,7 +95,7 @@ def action(state,event,progress=None):
     try:
         if kind in ['solve','generate','sweep','robustness','matchup_fit','apply','commit']:
             proposed=copy.deepcopy(event.get('inputs',state['inputs']));validate_inputs(proposed)
-            state['undo'].append(copy.deepcopy(state['inputs']));state['undo']=state['undo'][-12:];state['inputs']=proposed
+            state['undo'].append(dict(inputs=copy.deepcopy(state['inputs']),completed=state.get('completed',False)));state['undo']=state['undo'][-12:];state['inputs']=proposed
         if kind=='solve':
             key=save(solve(state['inputs'],event.get('name','Coach plan')));state['active']=key
         elif kind=='generate':
@@ -137,12 +137,19 @@ def action(state,event,progress=None):
             if state['reference']==event['key']:state['reference']=next((k for k,b in state['records'].items() if b['result']['status']=='OPTIMAL'),None)
         elif kind=='apply':pass
         elif kind=='undo':
-            if state['undo']:state['inputs']=state['undo'].pop()
+            if state['undo']:
+                previous=state['undo'].pop()
+                # Accept old in-memory undo entries during a deployment transition.
+                state['inputs']=previous.get('inputs',previous)
+                state['completed']=previous.get('completed',False)
         elif kind=='reset':state['inputs']=initial_inputs();state['active']=None
         elif kind=='commit':
             q=event['lineup']
             if len(q)!=len(set(q)) or len(q)!=5 or not set(q)<={p['id'] for p in state['inputs']['players']}:raise ValueError('Choose exactly five known actual players.')
             state['inputs']['players']=advance(state['inputs']['players'],q,2)
+            # These requests describe the stint that just happened, not its successor.
+            state['inputs']['config']['locks']=[]
+            state['inputs']['config']['next_exclusions']=[]
             if state['inputs']['config']['stints']>1:state['inputs']['config']['stints']-=1
             else:state['completed']=True
             state['active']=None
