@@ -6,11 +6,12 @@ from cu_data import load_cu_roster,facts,evidence,read_json,historical_lineups
 from matchup import samples,scouting_weights,weight_evidence,metrics
 from decision import run,fingerprint,comparison,evaluate,data_version,MODEL_VERSION
 from intelligence import library,defensive_proxies,robustness_cases,stability
+from scouting import scouting_catalog
 
 POLICIES={'Balanced':(1,1,1,1,1,1),'Shooting':(3,2,1,1,1,1),'Ball security':(1,2,3,1,1,1),'Rebounding':(1,1,1,1,1,3)}
 def catalog():
     matchups,intelligence=library(samples())
-    return dict(rosters={'default':load_cu_roster(),'all':load_cu_roster(True),'fictional':load_roster()},matchups=matchups,intelligence=intelligence,defensive_proxies=defensive_proxies(facts()),identities=read_json('player_identity.json'),facts=facts(),ratings=evidence(),history=historical_lineups(),provenance=read_json('cu_provenance.json'),game_audit=read_json('cu_game_audit.json'))
+    return dict(rosters={'default':load_cu_roster(),'all':load_cu_roster(True),'fictional':load_roster()},matchups=matchups,intelligence=intelligence,scouting=scouting_catalog(),defensive_proxies=defensive_proxies(facts()),identities=read_json('player_identity.json'),facts=facts(),ratings=evidence(),history=historical_lineups(),provenance=read_json('cu_provenance.json'),game_audit=read_json('cu_game_audit.json'))
 def initial_inputs():
     matchups,_=library(samples());sample=next(s for s in matchups if s['id']=='18142')
     return dict(players=load_cu_roster(),config=settings(weights=sample.get('season_weights') or scouting_weights(sample)),context=dict(opponent_id=sample['id'],opponent=sample['opponent'],strategy='Matchup response',roster='CU official statistics',include_limited=False,weight_policy='Matchup response'))

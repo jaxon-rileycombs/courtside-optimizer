@@ -6,9 +6,15 @@ An explainable lineup and rotation decision-support platform for a collegiate co
 
 The objective is a **weighted coaching preference score**, not predicted points or win probability. Official CU facts, derived ratings, and hypothetical game-state assumptions are identified separately. Independent project; not affiliated with or endorsed by CU Athletics.
 
+## V4 final opponent scouting
+
+V4 completes the existing opponent workspace with team logos/records, searchable roster portraits and interactive player profiles, observed personnel leaders, Colorado comparisons, five-season trend charts and direct links from paired coaching solves to the actual rotation. The current V3 policy and Gurobi formulation remain unchanged; V3 is recoverable at `courtside-v3-verified`.
+
+Historical context covers 62 of 65 requested completed team-seasons across the 13 supported programs. Forty-five have full advanced metrics; the others retain only verified fields. Current 2026–27 values are clearly partial, and missing values are never zero-filled or interpolated. **Historical data and opponent player profiles do not enter model coefficients.** [V4 source audit and refresh instructions](docs/V4_DATA_AUDIT.md) · [V4 final report](docs/V4_REPORT.md).
+
 ## The strategy workstation
 
-V3 extends the custom React application served by Streamlit, with Python/Gurobi remaining authoritative. The verified V1 is recoverable at tag `courtside-v1-verified`; its evidence interface remains in `legacy_app.py` and at `?view=evidence` as a separate sandbox. The React build is committed: running/deploying does not require Node or a second API service.
+V4 extends the custom React application served by Streamlit, with Python/Gurobi remaining authoritative. The verified V1 is recoverable at tag `courtside-v1-verified`; its evidence interface remains in `legacy_app.py` and at `?view=evidence` as a separate sandbox. The React build is committed: running/deploying does not require Node or a second API service.
 
 1. **Coaching workspace:** a real initial baseline is solved once when the session opens. Drag a bench player onto the court to propose a next-stint lock; drag court→bench to propose sitting that stint; drag into the unavailable zone to restrict the horizon. Click controls do the same. Proposed changes never overwrite a solved five. Click Re-optimize for a new certified recommendation.
 2. **Manual five:** drag a bench player onto an existing player to replace them, or remove/add players. See immediate coverage/eligibility/workload/rest checks. Re-optimize forces the proposed next five while retaining hard restrictions, then solves the remaining rotation. Court slots are illustrative, not optimized positions.
@@ -51,6 +57,7 @@ On Windows use `.venv\Scripts\activate`. Use a valid Gurobi license compatible w
 ```sh
 python -m pip install -r requirements-data.txt
 python -m unittest discover -v
+python v4_verify.py
 python v3_experiments.py
 python v2_experiments.py
 python overhaul_experiments.py
@@ -58,7 +65,7 @@ python cu_experiments.py
 python experiments.py
 ```
 
-The combined suite has **40 passing Python tests** plus **5 frontend reconciliation tests**: exact lineup comparisons, a seven-player/two-stint exhaustive rotation, pre-overhaul objective regressions, independent objective/entry audits, input failures, infeasibility, full regulation accounting, real scenario changes and Streamlit state/error interactions. See [V3 findings](docs/V3_REPORT.md) and [V2 verification evidence](docs/V2_VERIFICATION.md) for executed checks and browser coverage. `v3_results.json` contains 33 new actual scenario bundles; `v2_results.json` contains sixteen reproduced workstation/continuity/manual records; `overhaul_results.json` preserves earlier cases. CU and fictional scripts preserve earlier experiments. Runtime and tied optimal lineups can vary.
+The combined suite has **48 passing Python tests** plus **10 frontend reconciliation tests**: exact lineup comparisons, a seven-player/two-stint exhaustive rotation, pre-overhaul objective regressions, independent objective/entry audits, input failures, infeasibility, full regulation accounting, real scenario changes and Streamlit state/error interactions. See [V4 preservation and verification](docs/V4_REPORT.md), [V3 findings](docs/V3_REPORT.md) and [V2 verification evidence](docs/V2_VERIFICATION.md) for executed checks and browser coverage. `v3_results.json` contains 33 new actual scenario bundles; `v2_results.json` contains sixteen reproduced workstation/continuity/manual records; `overhaul_results.json` preserves earlier cases. CU and fictional scripts preserve earlier experiments. Runtime and tied optimal lineups can vary.
 
 ## Frontend development
 
@@ -66,13 +73,14 @@ The combined suite has **40 passing Python tests** plus **5 frontend reconciliat
 cd frontend
 npm ci
 npm run build
-node --test src/domain.test.js
+node --test src/domain.test.js src/scouting.test.js
 ```
 
 Commit both source/lockfile and the generated `frontend/dist` after rebuilding. Vite uses relative asset paths for the component route. React 18.3.1 / Vite 6.4.1 were verified with Node 26.7.0. Optional Google fonts and official roster portraits have local font/initials fallbacks.
 
 ## Documentation and handoff
 
+- [V4 final report](docs/V4_REPORT.md) · [V4 historical/identity audit](docs/V4_DATA_AUDIT.md)
 - [V3 data availability audit](docs/V3_DATA_AUDIT.md) · [V3 methods and numerical findings](docs/V3_REPORT.md)
 - [V2 architecture, interactions and numerical findings](docs/V2_REPORT.md) · [V2 test evidence](docs/V2_VERIFICATION.md)
 - [Model and units](MODEL.md) · [Sources and transformations](DATA.md)
@@ -84,6 +92,6 @@ Commit both source/lockfile and the generated `frontend/dist` after rebuilding. 
 
 `frontend/src/` contains the custom interface; `workstation.py` validates events, solves scenarios and produces defensible ranking boards; `backend.py` contains the optimization and independent checker; `decision.py` orchestrates snapshots, solves and comparable evaluation; `intelligence.py` implements season measures, the explicit response and sensitivity; `matchup.py` preserves the V2 fallback; `visuals.py` and `ui.py` hold reusable presentation; `cu_data.py` and `tools/` prepare source evidence. Runtime performs no remote data retrieval. Optional fonts have local fallbacks; no player imagery is required.
 
-The remaining limits are material: eight-to-eleven-game opponent coverage and nine-game CU player coverage, uncalibrated rating anchors/priors and opponent response, neutral defense until scouted or explicitly replaced by limited event proxies, additive scores without chemistry or outcome prediction, manual game history and approximate two-minute substitution boundaries. No staff validation, possession-level counterfactual evidence or live feed is claimed. Overtime and partial two-minute endings are outside scope.
+The final iteration is complete. Historical context and linked assets have explicit gaps and provider dependence; they do not add predictive validity. The remaining limits are material: eight-to-eleven-game opponent coverage and nine-game CU player coverage, uncalibrated rating anchors/priors and opponent response, neutral defense until scouted or explicitly replaced by limited event proxies, additive scores without chemistry or outcome prediction, manual game history and approximate two-minute substitution boundaries. No staff validation, possession-level counterfactual evidence or live feed is claimed. Overtime and partial two-minute endings are outside scope.
 
 Team members should review and understand the model, add their identification to the memo, record a 10–15-minute live demonstration and submit the package. A recording has **not** been created. Add collaborators through GitHub settings; the private source repository requires access. The live app remains shareable.

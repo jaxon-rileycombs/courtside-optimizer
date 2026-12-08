@@ -1,5 +1,10 @@
 # Submission and team handoff
 
+## V4 final submission release
+
+V4 is the final targeted development iteration. Use the updated five-page memo and final source/data ZIP. Review `docs/V4_REPORT.md` and `docs/V4_DATA_AUDIT.md`; verify the package manifest and optional offline replays. The V3 checkpoint remains recoverable. The final app retains all V3 optimization capabilities and adds contextual opponent identity/personnel/history. Team identification, final human review, the required 10–15-minute recording and Canvas upload remain outstanding team actions.
+
+
 ## V3 package update
 
 The application now includes the audited season-intelligence layer and an updated five-page technical memo. Review `docs/V3_DATA_AUDIT.md` and `docs/V3_REPORT.md` before presenting. `v3_results.json` contains actual new experiments; the older results and recovery tags remain available. The source bundle includes the compiled React build so deployment does not require Node. The optional raw-cache archive supports exact offline refresh replay. No API credentials are required. Team identification, human review, recording and Canvas upload remain outstanding.

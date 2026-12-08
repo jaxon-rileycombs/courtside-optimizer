@@ -1,0 +1,11 @@
+{
+  "backend.py": "50f77e090953ebe4ceb89c7fb38b61ab42cab319c23f1a6df521cb52a0b5cd55",
+  "decision.py": "1cc2339f6c0aeed700ed8065e12c87a62700804753724879c4cb84bcb663f924",
+  "intelligence.py": "7b26fb9963441dc90a0ca1b234a2820e5beae7211de37c70c18640cd6a4f671b",
+  "matchup.py": "24ef2a81aa6ed324d116495438ecc21bf970eef1488ee13fbc02beb7bfe43119",
+  "data/intelligence.json": "35d649c055ae4b7593acd86b460e5fe4143592a6520553832c617018c030b148",
+  "data/cu_player_stats.csv": "562e2d6703d116128388edaf8b03fbeb803553e06e07400722d7c7bd86d98b81",
+  "data/cu_verified_stints.json": "22b4a4b49b5d4bdc3268ebbb7dd1e874daa94646b66d6670406823ee145a98c3",
+  "data/matchups.json": "d5204c30f5e2192608c755b4cd96030496904dee9a561d590f68cfc946a6b7ff",
+  "v3_results.json": "02fc51ddf32f7a503132ea9c17390ea80b99cf7a588665e26817c8538eaea338"
+}

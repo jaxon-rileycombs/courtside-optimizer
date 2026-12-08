@@ -1,5 +1,10 @@
 # CU data: useful facts, explicit assumptions
 
+## V4 final scouting context
+
+`data/scouting.json` adds 13 identities, 202 roster records, 199 linked portrait URLs and 62 accepted completed team-season contexts for 2021–22 through 2025–26. Only 45 histories contain full advanced inputs; metric-level and whole-season gaps remain explicit. Current 2026–27 statistics still use the unchanged V3 snapshot. No historical value or opponent individual profile changes model coefficients. Read [the V4 audit](docs/V4_DATA_AUDIT.md) for exact sources, record-only acceptance, full postseason/date checks, misleading ESPN wrappers, image joins and reproducible refresh. `tools/refresh_scouting.py` shares V3 cache/count infrastructure but writes a separate context file. `scouting.py` uses a separate presentation hash and checks compatibility with the frozen current dataset.
+
+
 ## V3 accepted season panel
 
 The December 7 upgrade adds a separate `data/intelligence.json` snapshot: 12 teams including Colorado, 170 team-player rows and 115 team-game records. Each team has 8–11 games; through-dates are Dec 1–6. The [targeted availability audit](docs/V3_DATA_AUDIT.md) lists all URLs, access results, manual/key options, acceptance checks and refresh commands. The [V3 report](docs/V3_REPORT.md) specifies metric units, peer population, shrinkage, event-proxy limitations and numerical responses.

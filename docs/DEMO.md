@@ -1,5 +1,10 @@
 # Tested V2 demonstration workflow — about 12 minutes
 
+## V4 final walkthrough adjustments
+
+Begin with a named opponent brief and logo/record. Select a scoring or creation leader to inspect the opponent profile, then show which current team measures inform the response and which are context only. In Program history, change a metric, select a completed season, toggle Colorado and point out the hollow/dashed partial-current marker. Show the displayed N and an honest gap (CSU 2024–25 scoring margin). Return to Coaching response, run paired solves and open the actual matchup rotation on court. Continue with one V3 drag/manual/scenario/continuity example. Do not spend the recording on all historical metrics: retain the required 10–15-minute duration and explain the same optimization formulation.
+
+
 ## V3 demonstration additions
 
 Use Matchup intelligence to show Colorado State's ten-game profile, the per-source through-date and observation -> response table. Run **Solve balanced vs matchup** and show the actual unchanged total minutes alongside coefficient changes; explain why neutral defense and constraints can preserve an optimum. Select Central Arkansas to demonstrate upcoming planning. Show Providence's explicitly labeled one-game fallback and its 612/613 FGA source conflict in the audit. In a CU player inspector, enter a coach note or explicitly select event proxies, then re-optimize. Explain the event-only limitation. On the Strategy board, run six sensitivity scenarios and inspect minute ranges/next-five counts; discuss ties and why counts are not probabilities. Keep the entire recording within the assignment's 10–15 minutes by shortening the older walkthrough below.

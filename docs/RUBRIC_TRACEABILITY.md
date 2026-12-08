@@ -1,5 +1,19 @@
 # MSBC 5680 Track B traceability
 
+## V4 final opponent enhancement
+
+| Requirement | V4 final evidence |
+|---|---|
+| Managerial relevance | Named opponent brief, interactive personnel, Colorado comparisons and historical trends |
+| Decisions linked to evidence | Current policy measures labeled; paired actual solves link directly to the court/rotation |
+| Optimization rigor preserved | Unchanged V3 engine/policy/data hashes and 438.976139 regression; no historical weight multiplier |
+| Verifiable/reproducible data | V4 audit, 238 raw-response provenance records, field-level gaps and offline cache replay |
+| Validation | 48 Python and 10 frontend tests, responsive browser checks, `v4_verify.py` |
+| Final deliverables | Updated five-page memo and reproducible source/data package; V3 recovery tag |
+
+The original Track B rubric remains authoritative. Team identification, human review, recording and Canvas submission are not replaced by added context.
+
+
 ## V3 traceability supplement
 
 | Requirement | Concrete V3 evidence |

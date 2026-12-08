@@ -5,6 +5,7 @@ import streamlit as st
 import streamlit.components.v1 as components
 from workstation import new_state,action,public_state,catalog
 from decision import data_version
+from scouting import presentation_version
 
 if st.query_params.get('view')=='evidence':
     exec(compile(Path(__file__).with_name('legacy_app.py').read_text(),'legacy_app.py','exec'))
@@ -28,7 +29,7 @@ else:
         st.session_state.workstation=value
     state=st.session_state.workstation
     component=components.declare_component('courtside_workstation',path=str(Path(__file__).parent/'frontend'/'dist'))
-    event=component(state=public_state(state),catalog=get_catalog(data_version()),key='coaching-workstation',default=None)
+    event=component(state=public_state(state),catalog=get_catalog(data_version()+presentation_version()),key='coaching-workstation',default=None)
     if event and event.get('id')!=state.get('last_event'):
         try:action(state,event)
         except Exception as e:

@@ -1,5 +1,10 @@
 # Model, data dictionary, and decision scope
 
+## V4 preservation
+
+The formulation, optimizer/checker and V3 weight/rating functions are unchanged. Historical program data and opponent personnel are presentation context only. A separate presentation signature refreshes the scouting catalog without changing optimization data identity. `v4_verify.py` and the protected-file hash fixture certify unchanged V3 inputs, model files and numerical baseline. [V4 report](docs/V4_REPORT.md).
+
+
 ## V3 information layer (same optimization constraints)
 
 V3 leaves the player-by-stint MILP and independent checker unchanged. Accepted season counts and an explicit coaching response change only the weight inputs `w_a`; optional coach-selected event proxies or scouting edits change rating inputs `r_ia`. Formula details and units are in [the V3 report](docs/V3_REPORT.md). Each scenario still uses `s_i = sum_a(w_a r_ia)/sum_a(w_a)` and the original objective/constraints below.
