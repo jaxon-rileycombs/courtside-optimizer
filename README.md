@@ -1,18 +1,34 @@
-# CourtSide Optimizer
+# COURTSIDE OPTIMIZER
 
-**[Open the live app](https://courtside-optimizer.streamlit.app/)** · Try the fictional roster, adjust coaching priorities, and compute new lineups and rotations in your browser.
+**[Open the live app](https://courtside-optimizer.streamlit.app/)** · Colorado Basketball Decision Intelligence
 
-An explainable basketball lineup and rotation decision-support app for MSBC 5680, Track B.
+An explainable lineup and rotation decision-support platform for a collegiate coach or basketball operations analyst. Choose an opponent sample, review player restrictions, run a real Gurobi model, and compare what-if decisions. MSBC 5680, Fall 2026, Track B.
 
-The CU data mode adds source dates, conservative small-sample adjustments, and 76 observed lineups reconstructed from nine official game logs. See [DATA.md](DATA.md) for assumptions, quality checks, and refresh instructions.
+The objective is a **weighted coaching preference score**, not predicted points or win probability. Official CU facts, derived ratings, and hypothetical game-state assumptions are identified separately. Independent project; not affiliated with or endorsed by CU Athletics.
 
-A coach can edit scouting ratings, choose an opponent-response profile, adjust minutes and rest restrictions, lock or exclude players, compare feasible five-player lineups, and solve a remaining-game rotation using Gurobi. After a completed stint, the coach can record the actual five and replan with updated minutes and play/rest history.
+## The decision workflow
 
-**Default mode uses official CU statistics through December 5, 2026. Ratings are disclosed modeling assumptions derived from those statistics; defensive ratings start neutral. A separate fictional demonstration mode is also included.** Preference scores are not predicted points or win probabilities. Independent project inspired by basketball coaching decisions; not affiliated with or endorsed by CU Athletics.
+1. **Command center:** choose the shared opponent, scoring policy and planning horizon. See the decision boundary and a concise, source-based matchup briefing. Click **Run optimization**.
+2. **Matchup scouting:** inspect same-game comparisons and the exact observed-measure-to-weight mapping. The nine opponents each have one verified game against CU; these are retrospective scouting samples, not live season profiles.
+3. **Court & rotation:** configure availability, caps, qualifications, editable ratings, actual play/rest history, next-lineup locks and exclusions. Inspect the simultaneous five for any planned stint, select a player, and review the rotation timeline, minutes allocation and exact cap utilization. Court coordinates are illustrative.
+4. **Scenario laboratory:** save an actual solve, change inputs and solve again. Or run the baseline, eight-minute key-player cap, and continuity-penalty experiments together. Compare player-minute changes and both allocations under the **reference scenario's objective and restrictions**. Export complete JSON snapshots.
+5. **Model & verification:** inspect rendered equations, current independent audit, solver runtime/gap/model size, coverage slack, observed source counts and historical reconstruction checks.
 
-## Run locally
+Changed model inputs hide old recommendations until a new run. Navigation preserves the shared roster and restrictions. Saved scenarios retain full immutable input snapshots; they remain in the browser session and should be exported before closing. No solver-result cache is used. Saved fact transformations are cached by content version.
 
-Python 3.12 was used for verification. In a terminal inside this folder:
+To record actual play, explicitly confirm a completed two-minute stint and its actual five. The app updates minutes and streak history and reduces the remaining planning horizon by two minutes. At the end of the segment, further solves wait for a newly specified horizon. Future recommendations are never recorded automatically as actual play.
+
+## Model and data
+
+Binary player-by-stint decisions choose exactly five players in every two-minute interval. Restrictions enforce availability/foul-out, overlapping handler and interior qualifications, a shooter minimum, actual-plus-planned minutes caps, maximum continuous play, minimum rest and carried actual history. Exact entry/exit variables support a continuity preference. Planning horizons range from 2 to 40 regulation minutes; a full game requires exactly **200 player-minutes**. Only certified optimal, independently audited results become recommendations.
+
+The default saved official CU snapshot covers nine games through **December 5, 2026**: fourteen published player rows, nine default candidates with at least 60 recorded minutes, 222 reconstructed stints and 76 observed lineups. Four derived ratings use disclosed shrinkage and conversion assumptions. Both defensive ratings start neutral. Availability, caps, role flags and the rested initial game state require coach review. Fictional data remain available for controlled demonstrations.
+
+The matchup-response rule adjusts security, perimeter and rebounding weights using opponent steals, three-point attempt share and offensive rebounding relative to the other eight samples, bounded to [0.75,1.50]. It is an explicit coaching-policy hypothesis, not an estimated causal effect. Other manual scoring policies make opponent selection contextual. Neutral perimeter ratings cannot distinguish individual defensive quality.
+
+## Launch locally
+
+Python 3.12 was used for verification.
 
 ```sh
 python3 -m venv .venv
@@ -21,56 +37,31 @@ python -m pip install -r requirements.txt
 python -m streamlit run app.py
 ```
 
-Windows: activate with `.venv\Scripts\activate` instead. Gurobi must have a valid license compatible with version 13. The included model is small; license availability still depends on your environment. No license files or credentials are included. If Gurobi fails to initialize, the app displays an error and produces no recommendation.
+On Windows use `.venv\Scripts\activate`. Use a valid Gurobi license compatible with version 13. The tested largest pool/horizon stays within the size-limited license dimensions; license availability still depends on the environment. No credentials or license files are included. Initialization failures produce an error and no recommendation. Streamlit Community Cloud runs `app.py` from `main`, using Python 3.12 and `requirements.txt`; deployment contains the same Gurobi formulation as local development.
 
-## Reproduce and verify
+## Reproduce and test
 
 ```sh
 python -m pip install -r requirements-data.txt
 python -m unittest discover -v
+python overhaul_experiments.py
 python cu_experiments.py
 python experiments.py
 ```
 
-`cu_results.json` contains current CU scenario inputs, solver results, and the minutes-balancing benchmark. `results.json` retains the fictional experiments. Run experiments again after changing inputs. Equal-score ties may produce a different optimal rotation.
+The overhaul suite has **23 passing tests**: exact lineup comparisons, a seven-player/two-stint exhaustive rotation, pre-overhaul objective regressions, independent objective/entry audits, input failures, infeasibility, full regulation accounting, real scenario changes and Streamlit state/error interactions. See [verification evidence](docs/VERIFICATION.md) for executed checks and browser coverage. `overhaul_results.json` contains full current scenario inputs and computed results. CU and fictional scripts preserve earlier experiments. Runtime and tied optimal lineups can vary.
 
-## How to use it
+## Documentation and handoff
 
-1. Choose CU official statistics or the fictional demonstration. CU mode defaults to nine players with at least 60 recorded minutes; the sidebar can include all 14 stat-listed players. Review the source, sample sizes, and observed lineups in the evidence panel.
-2. Select an opponent/strategy profile and inspect the six weights. A large opponent can motivate either interior defense or spacing; both profiles are available as coaching hypotheses.
-3. Edit the roster. `prior_run > 0` marks a player currently on court. Exactly five players must be current, or zero for pregame. For bench players, set `prior_run=0` and `prior_rest>0`.
-4. Set remaining two-minute stints, minutes caps, rest, coverage, next-lineup locks, exclusions, and continuity preference.
-5. Click **Optimize lineup and rotation**. Inspect solver status, alternatives, rotation, and projected minutes. Changed inputs invalidate old recommendations until you optimize again.
-6. To replan after actual play, select the actual five, explicitly confirm the stint happened, and commit it. The app updates actual history, never automatically treating a planned future stint as played. Reduce the remaining horizon yourself and reoptimize.
+- [Model and units](MODEL.md) · [Sources and transformations](DATA.md)
+- [Numerical experiments](docs/EXPERIMENTS.md) · [Verification](docs/VERIFICATION.md)
+- [Repository audit and preserved results](docs/REPOSITORY_AUDIT.md)
+- [Assignment traceability](docs/RUBRIC_TRACEABILITY.md) · [12-minute demo walkthrough](docs/DEMO.md)
+- [Five-page memo draft](technical-memo.pdf) · [Editable memo text](technical-memo.txt)
+- [AI-use disclosure](AI_USE.md) · [Submission checklist](SUBMISSION.md)
 
-The next-lineup comparison optimizes immediate scouting score; the rotation optimizes the whole remaining horizon with a continuity penalty. Their first lineups can differ.
+`backend.py` contains the optimization and independent checker; `decision.py` orchestrates snapshots, solves and comparable evaluation; `matchup.py` implements the explicit opponent policy; `visuals.py` and `ui.py` hold reusable presentation; `cu_data.py` and `tools/` prepare source evidence. Runtime performs no remote data retrieval. Optional fonts have local fallbacks; no player imagery is required.
 
-## Project files
+The remaining limits are material: nine-game observational coverage, uncalibrated rating anchors/priors and opponent response, neutral defense until scouted, additive scores without chemistry or outcome prediction, manual game history and approximate two-minute substitution boundaries. No staff validation, possession-level counterfactual evidence or live feed is claimed. Overtime and partial two-minute endings are outside scope.
 
-- `backend.py`: input validation, lineup enumeration, Gurobi MILP, independent feasibility audit, actual-history updates.
-- `app.py`: editable Streamlit interface and JSON export.
-- `data/players.csv`: fictional ten-player example, with a midgame actual state.
-- `data/cu_player_stats.csv`: official season counts for 14 players; raw facts stay separate from derived ratings.
-- `cu_data.py` / `cu_views.py`: rating transformations and coach-facing evidence.
-- `data/cu_verified_stints.json` / `data/cu_game_audit.json`: verified rotation history and source reconciliation.
-- `tools/refresh_cu_data.py`: reproducible official-data refresh with failure checks.
-- `cu_experiments.py` / `cu_results.json`: real-data scenarios, prior-strength sensitivity, and a minutes-balancing baseline.
-- `MODEL.md`: formulation, units, rating definitions, and limitations.
-- `experiments.py` / `results.json`: baseline and alternative scenarios.
-- `test_backend.py`: independent exact comparisons and business-rule tests.
-- `technical-memo.pdf` / `technical-memo.txt`: five-page technical memo draft and editable text.
-- `test_app.py`: optimize, actual-state update, and infeasible-input integration checks.
-- `SUBMISSION.md`: deliverables, remaining team actions, AI-use statement, and demonstration outline.
-
-## Scope and collaboration
-
-This is a course prototype with saved official data snapshots and manual game updates on a fixed two-minute grid. It reconstructs historical lineups from official substitutions, but does not estimate possession-level effects, predict outcomes, ingest live data, or claim staff validation. Role coverage uses player qualifications, not five mutually exclusive positions. Fouls automatically affect eligibility only at five; other foul management is a coach decision.
-
-Team workflow: clone the repository, create a feature branch, commit your work, and open a pull request. Discuss changes to model assumptions before changing constraints. The repository owner can grant team access in **Settings → Collaborators → Add people**. Do not commit private scouting, medical information, credentials, or Gurobi license files.
-
-## References
-
-- Course project guidelines supplied by the team (December 10, 2026 deadline).
-- [Gurobi Python model reference](https://docs.gurobi.com/projects/optimizer/en/current/reference/python/model.html).
-- [Streamlit data editor](https://docs.streamlit.io/develop/api-reference/data/st.data_editor).
-- [Streamlit AppTest](https://docs.streamlit.io/develop/api-reference/app-testing/st.testing.v1.apptest).
+Team members should review and understand the model, add their identification to the memo, record a 10–15-minute live demonstration and submit the package. A recording has **not** been created. Add collaborators through GitHub settings; the private source repository requires access. The live app remains shareable.

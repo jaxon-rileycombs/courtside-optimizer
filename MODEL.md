@@ -29,7 +29,7 @@ All six ratings use 1–10: 1 = very limited relative ability, 5 = average in th
 | prior_rest | Consecutive completed two-minute stints currently resting; zero if on court |
 | fouls | Actual fouls; five or more makes a player ineligible in this prototype |
 
-`id` is unique and stable; names have no modeling effect. Qualifying shooters have shooting >=7. Role qualifications may overlap; one player can satisfy both coverage tests. No measured statistics are included; future observed statistics must be stored separately from subjective ratings.
+`id` is unique and stable; names have no modeling effect. Qualifying shooters have shooting >=7. Role qualifications may overlap; one player can satisfy both coverage tests. Fictional rows contain no measured statistics. CU mode stores observed counts separately from the derived and subjective ratings.
 
 ## Scoring
 
@@ -37,7 +37,7 @@ For player i, attribute a, rating r_ia, nonnegative coaching weight w_a:
 
 s_i = sum_a(w_a r_ia) / sum_a(w_a).
 
-A lineup's scouting score is sum_i(s_i x_i), between 5 and 50. Equal weights form the baseline. Pressure defense uses weights (1,2,3,1,1,1); interior scoring/rebounding uses (1,1,1,1,3,3); perimeter shooting uses (1,1,1,3,1,1); spacing response uses (3,2,1,1,1,1). Order: shooting, creation, security, perimeter, interior, rebounding. Profiles are strategic hypotheses, not estimated matchup effects.
+A lineup's scouting score is sum_i(s_i x_i), between 5 and 50. Equal weights form the manual Balanced baseline. Named-opponent Matchup response is documented below. The legacy reproducibility profiles are preserved: Pressure defense uses weights (1,2,3,1,1,1); interior scoring/rebounding uses (1,1,1,1,3,3); perimeter shooting uses (1,1,1,3,1,1); spacing response uses (3,2,1,1,1,1). Order: shooting, creation, security, perimeter, interior, rebounding. Profiles are strategic hypotheses, not estimated matchup effects.
 
 Example: Alex's balanced rating is (8+9+8+6+2+3)/6 = 6.0. Against the pressure profile, it is (8+2*9+3*8+6+2+3)/9 = 61/9 = 6.778. The change expresses the coach's increased preference for creation and security.
 
@@ -66,8 +66,7 @@ For every player:
 
 - d * sum_t x_it <= minutes_cap_i - minutes_played_i.
 - x_i0=1 for each next-lineup lock.
-- e_it >= x_it-x_i,t-1; e_it <= x_it; e_it <=1-x_i,t-1.
-- l_it >= x_i,t-1-x_it; l_it <= x_i,t-1; l_it <=1-x_it.
+- e_it-l_it = x_it-x_i,t-1; e_it+l_it <=1, with binary e/l. If the assignment changes 0→1 these force (e,l)=(1,0); 1→0 forces (0,1); unchanged forces (0,0). These two constraints replace six equivalent inequalities, preserving the feasible set and objective while reducing model size for a full regulation horizon.
 - x_ik <=1-l_it for k=t,...,min(T-1,t+R-1).
 - Every window of L+1 consecutive stints ending at future t contains at most L on-court assignments, including any carried current playing streak.
 - If currently resting for b_i<R stints, force x_it=0 for t<R-b_i.
@@ -80,8 +79,18 @@ The planning grid approximates legal substitution opportunities; no claim is mad
 
 Only certified OPTIMAL solutions become recommendations. Infeasible models return a Gurobi irreducible inconsistent subsystem (IIS); an IIS identifies one conflict set and need not be the smallest or unique conflict. Other solver statuses produce no recommendation. License failures are shown explicitly.
 
-An independent audit simulates run/rest streaks and checks five players, coverage, availability, locks, minutes, and total player-minutes. Tests compare single-lineup objectives with enumeration and a seven-player/two-stint rotation with exhaustive plan enumeration. These checks verify the coded preference model, not the realism of its assumptions.
+An independent audit simulates run/rest streaks and checks horizon, five unique known players, coverage, availability/exclusions, locks, run/rest, individual minutes, total player-minutes, raw score, exact entrants and penalized objective. Checks explicitly raise errors even with Python optimization flags; they are not disabled assertions. Gurobi uses one thread, a 30-second limit and zero requested relative gap. Runtime, actual gap/bound and model dimensions are exported. Tests compare single-lineup objectives with enumeration and a seven-player/two-stint rotation with exhaustive plan enumeration. These checks verify the coded preference model, not the realism of its assumptions.
 
 ## Limitations and future work
 
-Scores are additive; player-pair chemistry, opponent lineup interaction, uncertainty, and score/clock-dependent utility are not learned. Coaches can express game strategy through weights, restrictions, and remaining horizon; the app does not automatically infer a strategy from the score or opponent's five. Actual history requires manual, consistent entry. There are no guarantees of athletic health or superior game outcomes. Historical data, predictive models, automatic feeds, and staff review remain future work and must not be described as completed validation.
+Scores are additive; player-pair chemistry, opponent lineup interaction, uncertainty, and score/clock-dependent utility are not learned. Coaches can express game strategy through weights, restrictions, and remaining horizon; the app does not automatically infer a strategy from the score or opponent's five. Actual history requires manual, consistent entry. There are no guarantees of athletic health or superior game outcomes. Historical exposure from reconciled official logs is available as context. Predictive models, automatic feeds and staff review remain future work and must not be described as completed validation.
+
+## Named-opponent response and valid comparisons
+
+`matchup.py` derives security, perimeter and rebounding weight factors from, respectively, opponent steals per 40 game minutes, three-point attempt share, and offensive rebound percentage. Each factor is `clamp(opponent observation / mean of other eight opponent observations, 0.75, 1.50)`. Other weights remain 1. The normalized player score formula is unchanged. This is a bounded coaching-policy hypothesis, not a learned opponent effect; each observation covers one game against CU. All-neutral perimeter ratings cannot discriminate defensive player quality. Effective field-goal percentage is contextual only. Manual policies override these factors and make opponent selection contextual unless weights are edited.
+
+Every saved scenario stores the full roster, configuration, matchup context, data-content hash, model version, result, benchmark and diagnostics. Fingerprints exclude the human display name but include every model/context input. Changed inputs withhold old recommendations. No optimization results are cached. Fact transformations use a data-content cache key.
+
+`decision.comparison` requires identical candidate player IDs and time grid, recomputes both plans under the reference ratings/weights/penalty, and independently checks whether the candidate obeys the reference restrictions. A candidate infeasible under those restrictions is explicitly labeled; its common score cannot establish dominance. Different horizons/pools or uncertified results are not compared. Own objective values use each scenario's own preferences and may not be comparable.
+
+The minutes-balancing benchmark chooses the feasible next five with least accumulated minutes, breaking ties by immediate score and IDs. Locks apply to its first stint only. It uses the same restrictions and is independently audited over the whole horizon. If it gets stuck, no full-plan improvement is reported.

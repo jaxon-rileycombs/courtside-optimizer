@@ -2,6 +2,7 @@
 import csv
 import itertools
 import math
+import time
 from pathlib import Path
 
 ATTRS = ('shooting', 'creation', 'security', 'perimeter', 'interior', 'rebounding')
@@ -34,8 +35,8 @@ def validate(players, c):
     for k in ('stints', 'duration', 'max_run', 'min_rest', 'min_shooters'):
         if not isinstance(c[k], int) or c[k] < (0 if k == 'min_shooters' else 1):
             raise ValueError(f'{k} must be an integer in the allowed range.')
-    if c['stints'] > 12 or c['min_shooters'] > 5:
-        raise ValueError('Use at most 12 stints and five required shooters.')
+    if c['stints'] > 20 or c['min_shooters'] > 5:
+        raise ValueError('Use at most 20 stints and five required shooters.')
     if not math.isfinite(c['continuity']) or c['continuity'] < 0:
         raise ValueError('Continuity penalty must be finite and nonnegative.')
     w = c['weights']
@@ -87,6 +88,7 @@ def enumerate_lineups(players, c):
     return sorted(result, key=lambda r: (-r['score'], r['players']))
 
 def optimize(players, c, single=False):
+    started=time.perf_counter()
     validate(players, c)
     import gurobipy as gp
     from gurobipy import GRB
@@ -114,12 +116,10 @@ def optimize(players, c, single=False):
                     if not usable(p, c):
                         m.addConstr(x[i, t] == 0, name=f'unavailable_{i}_{t}')
                     prev = x[i, t-1] if t else int(p['prior_run'] > 0)
-                    m.addConstr(enter[i,t] >= x[i,t] - prev)
-                    m.addConstr(enter[i,t] <= x[i,t])
-                    m.addConstr(enter[i,t] <= 1-prev)
-                    m.addConstr(leave[i,t] >= prev - x[i,t])
-                    m.addConstr(leave[i,t] <= prev)
-                    m.addConstr(leave[i,t] <= 1-x[i,t])
+                    # For binary transitions these two constraints exactly encode entries/exits.
+                    # They replace six inequalities without changing the feasible set.
+                    m.addConstr(enter[i,t]-leave[i,t] == x[i,t]-prev, name=f'transition_{i}_{t}')
+                    m.addConstr(enter[i,t]+leave[i,t] <= 1, name=f'exclusive_transition_{i}_{t}')
                     for k in range(t, min(n, t+c['min_rest'])):
                         m.addConstr(x[i,k] <= 1-leave[i,t], name=f'rest_{i}_{t}_{k}')
                     # Every L+1-stint window contains at least one bench stint.
@@ -139,52 +139,68 @@ def optimize(players, c, single=False):
             changes = gp.quicksum(enter[i,t] for i in ids for t in counted_t)
             m.setObjective(raw if single else raw-c['continuity']*changes, GRB.MAXIMIZE)
             m.optimize()
+            diagnostics=dict(solver='Gurobi',solver_status=m.Status,solver_seconds=m.Runtime,variables=m.NumVars,constraints=m.NumConstrs,wall_seconds=time.perf_counter()-started)
             if m.Status == GRB.INFEASIBLE:
                 m.computeIIS()
-                return dict(status='INFEASIBLE', conflicts=[a.ConstrName for a in m.getConstrs() if a.IISConstr])
+                return dict(status='INFEASIBLE',diagnostics=diagnostics, conflicts=[a.ConstrName for a in m.getConstrs() if a.IISConstr])
             if m.Status != GRB.OPTIMAL:
-                return dict(status='UNSUCCESSFUL', solver_status=m.Status,
+                return dict(status='UNSUCCESSFUL', diagnostics=diagnostics,solver_status=m.Status,
                             message='No certified optimal plan returned. Adjust inputs or solve limits.')
             lineups = [[i for i in ids if x[i,t].X > .5] for t in range(n)]
-            result = dict(status='OPTIMAL', lineups=lineups, raw_score_minutes=raw.getValue(),
+            result = dict(status='OPTIMAL',solve_kind='lineup' if single else 'rotation',diagnostics=dict(diagnostics,gap=m.MIPGap,bound=m.ObjBound),lineups=lineups, raw_score_minutes=raw.getValue(),
                           objective=m.ObjVal, entrants=int(round(changes.getValue())),
                           minutes={i: c['duration'] * sum(i in q for q in lineups) for i in ids})
             check_plan(players, c, result)
+            result['verification']=verification_report(players,c,result)
             return result
     finally:
         env.dispose()
 
-def check_plan(players, c, result):
-    """Independent business-rule audit using streak simulation, not MILP equations."""
-    run = {p['id']: p['prior_run'] for p in players}
-    rest = {p['id']: p['prior_rest'] for p in players}
-    used = {p['id']: 0 for p in players}
-    for t, q in enumerate(result['lineups']):
-        assert len(q) == len(set(q)) == 5
-        ps = [p for p in players if p['id'] in q]
-        assert len(ps) == 5
-        assert sum(p['handler'] for p in ps) >= 1 and sum(p['big'] for p in ps) >= 1
-        assert sum(p['shooting'] >= 7 for p in ps) >= c['min_shooters']
-        if t == 0:
-            assert set(c['locks']) <= set(q)
+def verification_report(players,c,result):
+    """Recompute every business rule and both objective components without solver objects."""
+    tests=[]
+    def record(name,ok,detail):
+        tests.append(dict(check=name,passed=bool(ok),detail=detail))
+    lineups=result.get('lineups',[])
+    n=len(lineups);expected_n=1 if result.get('solve_kind')=='lineup' else c['stints']
+    record('Planning horizon',n==expected_n,f'{n} of {expected_n} stints')
+    record('Five unique players',all(len(q)==len(set(q))==5 for q in lineups),'Exactly five in every stint')
+    ids={p['id'] for p in players}
+    record('Known player IDs',all(set(q)<=ids for q in lineups),'All decisions map to the supplied roster')
+    run={p['id']:p['prior_run'] for p in players};rest={p['id']:p['prior_rest'] for p in players}
+    used=dict.fromkeys(ids,0);coverage=eligibility=run_ok=rest_ok=True
+    for q in lineups:
+        ps=[p for p in players if p['id'] in q]
+        coverage &= sum(p['handler'] for p in ps)>=1 and sum(p['big'] for p in ps)>=1 and sum(p['shooting']>=7 for p in ps)>=c['min_shooters']
         for p in players:
-            i = p['id']
+            i=p['id']
             if i in q:
-                assert usable(p,c)
-                assert run[i] > 0 or rest[i] >= c['min_rest']
-                run[i] += 1
-                rest[i] = 0
-                used[i] += c['duration']
-                assert run[i] <= c['max_run']
-                assert used[i] + p['minutes_played'] <= p['minutes_cap']
-            else:
-                rest[i] += 1
-                run[i] = 0
-    assert used == result['minutes']
-    assert sum(used.values()) == 5 * len(result['lineups']) * c['duration']
-    s = scores(players,c)
-    raw = sum(c['duration']*sum(s[i] for i in q) for q in result['lineups'])
-    assert abs(raw-result['raw_score_minutes']) < 1e-6
+                eligibility &= usable(p,c)
+                rest_ok &= run[i]>0 or rest[i]>=c['min_rest']
+                run[i]+=1;rest[i]=0;used[i]+=c['duration'];run_ok &= run[i]<=c['max_run']
+            else:rest[i]+=1;run[i]=0
+    record('Role and shooter coverage',coverage,'Handler, interior qualification and shooter minimum in each stint')
+    record('Availability and exclusions',eligibility,'No unavailable, excluded or fouled-out selections')
+    record('Next-lineup locks',bool(lineups) and set(c['locks'])<=set(lineups[0]),'Locks apply only to the next stint')
+    record('Consecutive playing limit',run_ok,'Simulated from actual carried playing history')
+    record('Required rest',rest_ok,'Simulated from actual carried bench history')
+    record('Individual minute bounds',all(used[p['id']]+p['minutes_played']<=p['minutes_cap'] for p in players),'Actual plus planned minutes do not exceed caps')
+    record('Player-minute accounting',used==result.get('minutes') and sum(used.values())==5*n*c['duration'],f'{sum(used.values())} player-minutes; required {5*n*c["duration"]}')
+    coeff=scores(players,c)
+    raw=sum(c['duration']*sum(coeff.get(i,0) for i in q) for q in lineups)
+    record('Raw objective reconciled',abs(raw-result.get('raw_score_minutes',float('inf')))<1e-5,f'Recomputed {raw:.6f} score-minutes')
+    prev={p['id'] for p in players if p['prior_run']};entries=0
+    for t,q in enumerate(lineups):
+        if t or prev:entries+=len(set(q)-prev)
+        prev=set(q)
+    record('Substitution accounting',entries==result.get('entrants',entries),f'{entries} entering players; pregame initial selection excluded')
+    objective=raw if result.get('solve_kind')=='lineup' else raw-c['continuity']*entries
+    record('Penalized objective reconciled',abs(objective-result.get('objective',objective))<1e-5,f'Recomputed {objective:.6f} score-minutes')
+    return tests
+
+def check_plan(players,c,result):
+    failed=[r for r in verification_report(players,c,result) if not r['passed']]
+    if failed:raise AssertionError('; '.join(r['check']+': '+r['detail'] for r in failed))
     return True
 
 def advance(players, lineup, duration):

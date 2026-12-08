@@ -60,3 +60,13 @@ python cu_experiments.py
 ```
 
 Use a **new cache directory** to retrieve a fresh snapshot. Reusing a cache rebuilds the same saved source material. Record the cutoff and review all audit results; do not silently replace failed checks or turn missing records into zeros. A refresh updates source CSV/JSON, not the memo's prose, so revise written results after rerunning scenarios. `cu_provenance.json` records source retrieval and preparation times. Optional data preparation uses pandas and lxml; neither is called by the optimizer to fetch remote data at runtime.
+
+## Opponent game samples
+
+`data/matchups.json` contains opponent and CU team totals from the same nine official game box scores, including unattributed team rebounds/turnovers. Source links, game IDs and dates accompany every row; retrieval dates are inherited from the corresponding cached official source records in `cu_provenance.json`. `tools/build_matchups.py --cache-dir work/cu-refresh-YYYY-MM-DD` extracts total rows, verifies both scores against game scoring summaries, and reconciles aggregate CU counts with the official season snapshot. Each opponent has one game, not a season-wide profile.
+
+Effective field-goal percentage = 100*(FGM+0.5*3PM)/FGA. Three-point attempt share = 100*3PA/FGA. Offensive rebound percentage = 100*ORB/(ORB+opponent DRB), using team-attributed rebounds; steals per 40 = steals*200/team player-minutes. The same regulation games contain 200 team player-minutes apiece. No possession-based efficiency, national percentile or reliable opponent player interaction is inferred.
+
+The explicit Matchup response coaching rule compares opponent steals, three-point attempt share and offensive rebound percentage with the other eight opponent observations; it clamps each ratio to [0.75,1.50] and maps them to security, perimeter and rebounding weights. Shooting, creation and interior weights remain 1. This uncalibrated rule expresses a response hypothesis and is fully overrideable. Both defense ratings remain neutral until scouted. Other policies use manual weights; under them the selected opponent is contextual.
+
+Refresh order: run the official refresh script, rebuild matchups from that **same** cache and cutoff, inspect both audits, run tests and regenerate all experiments and memo. The runtime data fingerprint detects changed source files but cannot validate unsupported new data by itself. Respect source access/usage terms; public access alone is not an unrestricted license. The included derived counts are attributed to official sources; private scouting and credentials are excluded.
