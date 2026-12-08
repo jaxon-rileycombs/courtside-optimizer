@@ -3,17 +3,17 @@ V4  •  December 2026  |  1
 COURTSIDE OPTIMIZER
 Opponent-informed basketball rotation optimization
 MSBC 5680 • Optimization Modeling • Fall 2026 • Track B
- 
+
 Data snapshot: December 7, 2026 | Application version: V4
 1. Decision problem and managerial purpose
-A basketball coach must decide which five players should be on the court at any given time. The decision involves more 
-than selecting the highest-performing individuals: the coach must maintain ball-handling, shooting and interior coverage 
-while managing player availability, rest, playing time and substitution frequency. A lineup that is attractive for the next 
+A basketball coach must decide which five players should be on the court at any given time. The decision involves more
+than selecting the highest-performing individuals: the coach must maintain ball-handling, shooting and interior coverage
+while managing player availability, rest, playing time and substitution frequency. A lineup that is attractive for the next
 two minutes may leave the team with fewer feasible options later in the game.
-Courtside Optimizer addresses this problem for the University of Colorado men’s basketball team. Its intended users are 
+Courtside Optimizer addresses this problem for the University of Colorado men’s basketball team. Its intended users are
 collegiate coaches and basketball operations analysts. The application uses published basketball statistics and coach-
-defined priorities to generate feasible lineups and substitution schedules through mixed-integer linear programming 
-(MILP). It supports pregame planning and replanning during a game after actual playing time and rest history are 
+defined priorities to generate feasible lineups and substitution schedules through mixed-integer linear programming
+(MILP). It supports pregame planning and replanning during a game after actual playing time and rest history are
 recorded.
 Decision questions
 • Which five players should play in the next stint, and how should the remaining minutes be distributed?
@@ -21,23 +21,23 @@ Decision questions
 • What is the trade-off between player preference value and lineup continuity?
 How the decision-support application works
 Stage Coaching workflow
-Scout Inspect the opponent’s current tendencies, personnel and 
+Scout Inspect the opponent’s current tendencies, personnel and
 five-year program history.
-Configure Set strategic weights, player ratings, availability, role 
+Configure Set strategic weights, player ratings, availability, role
 qualifications, minutes limits and rest requirements.
-Optimize Solve the rotation model or the separate next-lineup model 
+Optimize Solve the rotation model or the separate next-lineup model
 using Gurobi.
-Compare Review the court, rotation timeline, individual minutes, 
+Compare Review the court, rotation timeline, individual minutes,
 objective, solver status and alternative scenarios.
-Adapt Lock or exclude players, record completed play and re-solve 
+Adapt Lock or exclude players, record completed play and re-solve
 the remaining horizon.
-The default planning horizon is 16 minutes, divided into eight two-minute stints, with 80 player-minutes to allocate. A 
-full 40-minute regulation plan allocates 200 player-minutes. The interactive React interface, served through Streamlit, 
-sends decisions to the Python optimization backend. Proposed changes require an explicit re-solve rather than 
+The default planning horizon is 16 minutes, divided into eight two-minute stints, with 80 player-minutes to allocate. A
+full 40-minute regulation plan allocates 200 player-minutes. The interactive React interface, served through Streamlit,
+sends decisions to the Python optimization backend. Proposed changes require an explicit re-solve rather than
 overwriting a verified solution.
-Principal finding. For the Colorado State (CSU) season-response case, the optimized rotation improves the modeled 
-preference objective by 7.65% over a feasible minutes-balancing benchmark. This is an improvement in the specified 
-objective, not a predicted increase in points or wins. The application supports coaching judgment rather than replacing 
+Principal finding. For the Colorado State (CSU) season-response case, the optimized rotation improves the modeled
+preference objective by 7.65% over a feasible minutes-balancing benchmark. This is an improvement in the specified
+objective, not a predicted increase in points or wins. The application supports coaching judgment rather than replacing
 it.
 Prepared by: Jaxon Riley Combs, James McKenzie, Bashar Alallawi
 
@@ -47,50 +47,50 @@ V4  •  December 2026  |  2
 2. Data, parameters and assumptions
 Observed data and validation
 Dataset Coverage and purpose
-Colorado player statistics Nine games through December 5; 14 published player-stat 
-rows, 1,800 player-minutes and 222 reconstructed historical 
-lineup stints. Nine players with at least 60 season minutes 
+Colorado player statistics Nine games through December 5; 14 published player-stat
+rows, 1,800 player-minutes and 222 reconstructed historical
+lineup stints. Nine players with at least 60 season minutes
 form the default candidate pool.
-Current-season opponent panel 12 accepted teams including CU; 170 team-player rows and 
-115 team-game records (not unique games). Team samples 
+Current-season opponent panel 12 accepted teams including CU; 170 team-player rows and
+115 team-game records (not unique games). Team samples
 contain 8–11 games.
-Historical scouting 13 program identities; 62 of 65 requested team-seasons 
-from 2021–22 through 2025–26, including 45 with full 
-advanced-metric coverage. The current partial season is 
+Historical scouting 13 program identities; 62 of 65 requested team-seasons
+from 2021–22 through 2025–26, including 45 with full
+advanced-metric coverage. The current partial season is
 displayed separately.
-Official university athletics statistics and ESPN supply team, player and game records. Reconciliation checks cover 
-counting identities, game totals, season dates and source hashes. Providence’s current season totals conflict (612 versus 
-613 field-goal attempts), so its disputed season profile is excluded and its verified one-game fallback is retained. Three 
-historical team-seasons are excluded; missing metrics are not imputed. Historical trends and opponent personnel 
+Official university athletics statistics and ESPN supply team, player and game records. Reconciliation checks cover
+counting identities, game totals, season dates and source hashes. Providence’s current season totals conflict (612 versus
+613 field-goal attempts), so its disputed season profile is excluded and its verified one-game fallback is retained. Three
+historical team-seasons are excluded; missing metrics are not imputed. Historical trends and opponent personnel
 profiles provide context only and do not change model coefficients.
 Colorado player ratings
-Six coach-editable ratings on a 1–10 scale represent shooting, creation, ball security, rebounding, perimeter defense and 
-interior defense. Shooting combines adjusted three-point accuracy and volume; creation and rebounding use adjusted 
-per-40-minute rates; security uses an adjusted assists-to-assists-plus-turnovers ratio. Count rates shrink toward pooled 
-CU rates using 100 prior minutes. Shooting accuracy uses 20 prior attempts and security uses 10 prior assist/turnover 
-events. Rating anchors and priors are modeling assumptions documented in DATA.md, not fitted predictive 
+Six coach-editable ratings on a 1–10 scale represent shooting, creation, ball security, rebounding, perimeter defense and
+interior defense. Shooting combines adjusted three-point accuracy and volume; creation and rebounding use adjusted
+per-40-minute rates; security uses an adjusted assists-to-assists-plus-turnovers ratio. Count rates shrink toward pooled
+CU rates using 100 prior minutes. Shooting accuracy uses 20 prior attempts and security uses 10 prior assist/turnover
+events. Rating anchors and priors are modeling assumptions documented in DATA.md, not fitted predictive
 parameters.
 Both defense ratings default to 5 because public statistics do not reliably measure defensive ability. Optional event-
-based preferences use adjusted steals per 40 for perimeter defense and a weighted combination of blocks and 
-defensive rebounds per 40 for interior defense. Coaches can instead provide their own scouting assessments. These 
+based preferences use adjusted steals per 40 for perimeter defense and a weighted combination of blocks and
+defensive rebounds per 40 for interior defense. Coaches can instead provide their own scouting assessments. These
 proxies do not measure containment or tactical assignments.
 Opponent-informed strategic weights
-Four current-season measures map to coaching priorities: three-point attempt share to perimeter defense; two-point 
-attempt share to interior defense; forced turnover rate to security; and offensive rebounding rate to rebounding. For 
+Four current-season measures map to coaching priorities: three-point attempt share to perimeter defense; two-point
+attempt share to interior defense; forced turnover rate to security; and offensive rebounding rate to rebounding. For
 each mapped attribute, the weight is:
 wa=clip[ 0.75,1.50) ( 1+ nn+5 ( OaBa−1)) .
-Here, n is games observed, Oa the opponent’s measure and Ba the equal-team mean of the ten other accepted 
-opponents, excluding CU and the selected team. Shooting and creation weights remain 1. Manual priorities can override 
-the rule. The bounds, mappings and five-game shrinkage are explicit coaching assumptions. Possessions are estimated 
-from field-goal attempts, offensive rebounds, turnovers and 0.475 times free-throw attempts, averaging team and 
+Here, n is games observed, Oa the opponent’s measure and Ba the equal-team mean of the ten other accepted
+opponents, excluding CU and the selected team. Shooting and creation weights remain 1. Manual priorities can override
+the rule. The bounds, mappings and five-game shrinkage are explicit coaching assumptions. Possessions are estimated
+from field-goal attempts, offensive rebounds, turnovers and 0.475 times free-throw attempts, averaging team and
 opponent estimates. Efficiency and pace are unadjusted for schedule strength.
 
 COURTSIDE OPTIMIZER  |  MSBC 5680
 V4  •  December 2026  |  3
 3. Mathematical formulation
-Let i∈ I denote candidate players, t∈ {0 ,…,T−1 } future stints and a∈ A the six attributes. Each stint lasts d=2 
+Let i∈ I denote candidate players, t∈ {0 ,…,T−1 } future stints and a∈ A the six attributes. Each stint lasts d=2
 minutes, with 1 ≤T≤20. Inputs are fixed when solving, so the objective and constraints are linear.
-Decision variables: xit∈ {0 ,1 } selects player i during stint t; eit,ℓit∈ {0 ,1 } indicate entry and exit. Let ria be a 
+Decision variables: xit∈ {0 ,1 } selects player i during stint t; eit,ℓit∈ {0 ,1 } indicate entry and exit. Let ria be a
 player’s rating and wa≥0 the strategy weight, with positive total weight. Define the player preference coefficient:
 si=
 ∑a∈ A waria
@@ -100,114 +100,114 @@ Objective: maximize total preference score-minutes less a penalty λ for each co
 maxZ=d∑i∈I ∑t=0
 T−1
 sixit−λ∑i∈I ∑t∈C eit.
-C contains all future stints for in-game replanning; pregame it excludes stint 0 because initial selections are not 
-substitutions. The default entry penalty is 1.5 preference score-minutes. The separate immediate-lineup solve 
+C contains all future stints for in-game replanning; pregame it excludes stint 0 because initial selections are not
+substitutions. The default entry penalty is 1.5 preference score-minutes. The separate immediate-lineup solve
 maximizes raw preference without the entry penalty.
-Lineup coverage and playing time. Let hi,bi,qi be binary handler, interior and shooter qualifications; qi=1 when 
-shooting rating is at least 7. Let K be the minimum shooters, Mi the total-game minute cap and mi actual minutes 
+Lineup coverage and playing time. Let hi,bi,qi be binary handler, interior and shooter qualifications; qi=1 when
+shooting rating is at least 7. Let K be the minimum shooters, Mi the total-game minute cap and mi actual minutes
 already played.
 ∑i xit=5 ,∑i hixit≥1 ,∑i bixit≥1 ,∑i qixit≥K( ∀ t)
 d∑t xit≤Mi−mi( ∀ i) .
-Unavailable or fouled-out players have xit=0 for every future stint. Next-stint locks impose xi0=1; next-stint 
+Unavailable or fouled-out players have xit=0 for every future stint. Next-stint locks impose xi0=1; next-stint
 exclusions impose xi0=0. Role qualifications may overlap.
-Substitution and workload constraints. With xi,−1 fixed by actual game history (zero pregame), exact entry and exit 
+Substitution and workload constraints. With xi,−1 fixed by actual game history (zero pregame), exact entry and exit
 accounting is enforced by:
 eit−ℓit=xit−xi,t−1 ,eit+ℓit≤1 .
-Let L be the maximum consecutive playing stints and R the minimum rest stints. Let Hit count actual consecutive 
+Let L be the maximum consecutive playing stints and R the minimum rest stints. Let Hit count actual consecutive
 playing stints inside the pre-horizon portion of the window. Then:
 ∑k=max( 0,t−L)
 t
 xik+ Hit≤L( ∀ i,t) ,
 xik≤1 −ℓit,t≤k≤min( T−1 ,t+ R−1) .
-Players already resting with fewer than R completed rest stints remain off until the requirement is met. Defaults are 
-T=8, L=3, R=1, K=2 and hypothetical 32-minute player caps. Actual game history is updated only after 
-confirmation of completed play. This formulation allocates simultaneous lineups rather than independently ranking 
+Players already resting with fewer than R completed rest stints remain off until the requirement is met. Defaults are
+T=8, L=3, R=1, K=2 and hypothetical 32-minute player caps. Actual game history is updated only after
+confirmation of completed play. This formulation allocates simultaneous lineups rather than independently ranking
 players or assigning physical court positions.
 
 COURTSIDE OPTIMIZER  |  MSBC 5680
 V4  •  December 2026  |  4
 4. Implementation, verification and experiments
 Implementation and verification
-The Python backend uses Gurobi 13 with one thread, a 30-second time limit and zero target relative gap. Only optimal 
-solutions passing the independent business-rule and objective checks are displayed as recommendations. Infeasible 
-cases return a named irreducible inconsistent subsystem; invalid inputs, failed solves and license failures return no 
-recommendation. The V4 development records report 48 passing Python tests and 10 frontend tests, exact enumeration 
-of small instances, regression checks and offline data replay. The V4 preservation manifest confirms that the V3 
+The Python backend uses Gurobi 13 with one thread, a 30-second time limit and zero target relative gap. Only optimal
+solutions passing the independent business-rule and objective checks are displayed as recommendations. Infeasible
+cases return a named irreducible inconsistent subsystem; invalid inputs, failed solves and license failures return no
+recommendation. The V4 development records report 48 passing Python tests and 10 frontend tests, exact enumeration
+of small instances, regression checks and offline data replay. The V4 preservation manifest confirms that the V3
 optimizer, policy, checker and saved experiment data remain unchanged.
 Experiment 1: Optimization versus a feasible benchmark
-The CSU season-response case uses nine candidates and eight stints. The saved result reports 216 binary variables, 329 
+The CSU season-response case uses nine candidates and eight stints. The saved result reports 216 binary variables, 329
 constraints and zero optimality gap.
 Evaluation (same inputs and objective) Value
 Feasible minutes-balancing benchmark 407.763
 Optimized rotation 438.976
 Absolute improvement 31.213
 Relative improvement 7.65%
-The optimized plan has raw preference value 455.476 and 11 counted entries, giving 455.476 − 1.5(11) = 438.976. The 
-comparison demonstrates that optimizing the allocation and transitions together improves the specified preference 
+The optimized plan has raw preference value 455.476 and 11 counted entries, giving 455.476 − 1.5(11) = 438.976. The
+comparison demonstrates that optimizing the allocation and transitions together improves the specified preference
 objective relative to a feasible alternative.
 Experiment 2: Defensive scouting assumptions
-For the same CSU case, opting all nine candidates into the event-based defensive preferences changes selected player 
+For the same CSU case, opting all nine candidates into the event-based defensive preferences changes selected player
 minutes:
 Player Neutral defense Event proxies Change
 Sanders 10 4 −6
 Holland 10 12 +2
 Feddersen 0 4 +4
-The proxy-based plan loses only 0.221 preference score-minutes when rescored under the neutral-defense reference. 
-This shows that a coach’s defensive assessment can change personnel decisions with a small loss under the original 
+The proxy-based plan loses only 0.221 preference score-minutes when rescored under the neutral-defense reference.
+This shows that a coach’s defensive assessment can change personnel decisions with a small loss under the original
 preference model. It does not establish that the alternate lineup would play better.
 Experiment 3: Stability and sensitivity
-Across 12 opponent-response cases, aggregate player minutes match the corresponding balanced-reference allocations 
-under neutral defense, although schedules may differ. Six CSU sensitivity cases (baseline, mapped weights ±15%, two 
-defense ratings of the highest-coefficient player ±1, and all caps reduced by two minutes) return the same aggregate 
-minutes but three distinct first fives. The cap stress is nonbinding. These findings support stability within the tested 
+Across 12 opponent-response cases, aggregate player minutes match the corresponding balanced-reference allocations
+under neutral defense, although schedules may differ. Six CSU sensitivity cases (baseline, mapped weights ±15%, two
+defense ratings of the highest-coefficient player ±1, and all caps reduced by two minutes) return the same aggregate
+minutes but three distinct first fives. The cap stress is nonbinding. These findings support stability within the tested
 assumptions, not uniqueness or a comprehensive robustness guarantee.
-A preserved V2 continuity sweep additionally illustrates the trade-off under its original one-game CSU policy: increasing 
-the entry penalty from 0 to 3 reduces entries from 13 to 10 and raw preference from 452.114 to 449.518. The sweep is 
-archival, not a new V4 season-response experiment. Raw preference is comparable within this sweep; penalized 
-objectives using different penalties or ratings are not directly comparable. The application rescales comparisons using a 
+A preserved V2 continuity sweep additionally illustrates the trade-off under its original one-game CSU policy: increasing
+the entry penalty from 0 to 3 reduces entries from 13 to 10 and raw preference from 452.114 to 449.518. The sweep is
+archival, not a new V4 season-response experiment. Raw preference is comparable within this sweep; penalized
+objectives using different penalties or ratings are not directly comparable. The application rescales comparisons using a
 common reference and checks feasibility.
 
 COURTSIDE OPTIMIZER  |  MSBC 5680
 V4  •  December 2026  |  5
 5. Managerial recommendations and limitations
 Recommendations
-Use optimization to plan rotations, not to replace scouting. The 7.65% benchmark improvement demonstrates the 
-value of structured player allocation under defined coaching preferences. Begin with an optimized baseline and inspect 
+Use optimization to plan rotations, not to replace scouting. The 7.65% benchmark improvement demonstrates the
+value of structured player allocation under defined coaching preferences. Begin with an optimized baseline and inspect
 the actual sequence of lineups, not merely total minutes.
-Prioritize defensible scouting assessments. Identical defensive ratings cannot distinguish stronger defenders. The 
-observed changes in Sanders, Holland and Feddersen’s allocations demonstrate that adding differentiated defensive 
+Prioritize defensible scouting assessments. Identical defensive ratings cannot distinguish stronger defenders. The
+observed changes in Sanders, Holland and Feddersen’s allocations demonstrate that adding differentiated defensive
 evidence can influence recommendations. A coach should review the assumptions and, where possible, provide film-
 based ratings rather than relying entirely on event proxies.
-Treat stable allocations as information. The tested matchup weights alone do not change aggregate minutes. Coaches 
-should investigate role coverage, rest and player rankings before assuming a different opponent requires a completely 
-different rotation. Use the continuity explorer to evaluate whether reducing entries is worth a loss in raw preference. 
+Treat stable allocations as information. The tested matchup weights alone do not change aggregate minutes. Coaches
+should investigate role coverage, rest and player rankings before assuming a different opponent requires a completely
+different rotation. Use the continuity explorer to evaluate whether reducing entries is worth a loss in raw preference.
 Compare candidate plans under a consistent evaluation reference.
-Use program history for preparation. Five completed seasons help identify changes in playing style, but roster turnover 
-and coaching changes limit their relevance to current tactics. The current-season optimization policy therefore remains 
+Use program history for preparation. Five completed seasons help identify changes in playing style, but roster turnover
+and coaching changes limit their relevance to current tactics. The current-season optimization policy therefore remains
 separate from historical context.
 Limitations
-The early-season peer panel is not nationally representative or schedule-strength adjusted. Source agreement is 
-corroboration, not proof against shared errors. Possessions are estimated, historical data coverage varies, and opponent 
-tendencies do not establish causal tactical effects. Additive ratings omit lineup chemistry, player movement, individual 
-matchup interactions and validated fatigue responses. Two-minute stints approximate substitution opportunities; actual 
-game updates are manual. No overtime planning, live feed, staff validation, predictive validation or claim of improved 
+The early-season peer panel is not nationally representative or schedule-strength adjusted. Source agreement is
+corroboration, not proof against shared errors. Possessions are estimated, historical data coverage varies, and opponent
+tendencies do not establish causal tactical effects. Additive ratings omit lineup chemistry, player movement, individual
+matchup interactions and validated fatigue responses. Two-minute stints approximate substitution opportunities; actual
+game updates are manual. No overtime planning, live feed, staff validation, predictive validation or claim of improved
 win probability is included. This is an independent course project, not a CU Athletics product or endorsement.
 Reproducibility and responsible AI use
-The submission includes source code, compiled frontend, datasets, raw response caches, manifests, 33 saved V3 
-scenario bundles and earlier experiments. Use Python 3.12, install requirements.txt with compatible Gurobi access 
-and launch python -m streamlit run app.py. Run python -m unittest discover -v, python v4_verify.py 
-and node --test frontend/src/domain.test.js frontend/src/scouting.test.js. Install requirements-data.txt 
+The submission includes source code, compiled frontend, datasets, raw response caches, manifests, 33 saved V3
+scenario bundles and earlier experiments. Use Python 3.12, install requirements.txt with compatible Gurobi access
+and launch python -m streamlit run app.py. Run python -m unittest discover -v, python v4_verify.py
+and node --test frontend/src/domain.test.js frontend/src/scouting.test.js. Install requirements-data.txt
 and follow REPLAY_DATA.txt for exact offline data reconstruction. The public application is available at courtside-
 optimizer.streamlit.app.
-OpenAI Codex assisted with formulation, data preparation, source reconciliation, implementation, interface 
-development, experiments, tests and documentation. ChatGPT assisted with project review, explanation and memo 
-refinement. Important outputs were checked through small-instance enumeration, data reconciliation, regression tests, 
-solution audits and saved numerical results. No language model generates recommendations inside the running 
-application. The submitting team remains responsible for reviewing the assumptions, verifying the work and explaining 
+OpenAI Codex assisted with formulation, data preparation, source reconciliation, implementation, interface
+development, experiments, tests and documentation. ChatGPT assisted with project review, explanation and memo
+refinement. Important outputs were checked through small-instance enumeration, data reconciliation, regression tests,
+solution audits and saved numerical results. No language model generates recommendations inside the running
+application. The submitting team remains responsible for reviewing the assumptions, verifying the work and explaining
 the model.
 Sources and supporting documentation
-Official CU Athletics: 2026–27 men’s basketball statistics; official opponent athletics archives; ESPN college basketball 
-team, roster and game records. Full source URLs, retrieval metadata and exclusions are in data/intelligence.json, 
-data/scouting.json and docs/V4_DATA_AUDIT.md. Formulation and ratings: MODEL.md, DATA.md; 
-experiment records: v3_results.json, v2_results.json; methods and verification: docs/V4_REPORT.md, 
+Official CU Athletics: 2026–27 men’s basketball statistics; official opponent athletics archives; ESPN college basketball
+team, roster and game records. Full source URLs, retrieval metadata and exclusions are in data/intelligence.json,
+data/scouting.json and docs/V4_DATA_AUDIT.md. Formulation and ratings: MODEL.md, DATA.md;
+experiment records: v3_results.json, v2_results.json; methods and verification: docs/V4_REPORT.md,
 v4_verification.json; solver reference: Gurobi documentation.

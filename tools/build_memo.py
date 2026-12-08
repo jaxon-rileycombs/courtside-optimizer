@@ -41,7 +41,7 @@ def main():
     text = "\n\n".join(page.extract_text() for page in PdfReader(output).pages)
     assert all(name in text for name in AUTHORS)
     assert "[Confirm" not in text
-    (ROOT / "technical-memo.txt").write_text(text + "\n")
+    (ROOT / "technical-memo.txt").write_text("\n".join(line.rstrip() for line in text.splitlines()) + "\n")
     print(f"Built {output} (5 pages) for {', '.join(AUTHORS)}")
 
 if __name__ == "__main__":
