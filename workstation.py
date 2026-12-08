@@ -1,7 +1,7 @@
 """Authoritative workstation actions. React proposes inputs; Python validates and solves."""
 import copy,json,hashlib
 from pathlib import Path
-from backend import ATTRS,settings,scores,load_roster,validate,lineup_ok,advance,verification_report
+from backend import ATTRS,settings,scores,load_roster,validate,lineup_ok,advance,verification_report,enumerate_lineups
 from cu_data import load_cu_roster,facts,evidence,read_json,historical_lineups
 from matchup import samples,scouting_weights,weight_evidence,metrics
 from decision import run,fingerprint,comparison,evaluate,data_version,MODEL_VERSION
@@ -54,12 +54,15 @@ def ranking(reference,records,criterion='score'):
         x['pareto']=not any(y['common_raw']>=x['common_raw']-1e-7 and y['entries']<=x['entries'] and (y['common_raw']>x['common_raw']+1e-7 or y['entries']<x['entries']) for y in usable)
     key={'score':lambda x:(-x['common_score'],x['entries']),'entries':lambda x:(x['entries'],-x['common_score']),'raw':lambda x:(-x['common_raw'],x['entries']),'workload':lambda x:(x['max_minutes'],-x['common_score']),'benchmark':lambda x:(-x.get('benchmark_gain',-float('inf')),x['entries'])}.get(criterion)
     if not key:raise ValueError('Unknown ranking criterion')
+    if criterion=='benchmark' and benchmark['status']!='FEASIBLE':
+        for row in usable:row['reason']='No complete feasible reference benchmark; choose a different ranking criterion.'
+        return rows
     ordered=sorted(usable,key=key)
     for i,x in enumerate(ordered):x['rank']=i+1
     return ordered+[x for x in rows if not x['comparable']]
 
 def presets(inputs):
-    inputs=copy.deepcopy(inputs);cases=[('Matchup baseline',inputs)]
+    inputs=copy.deepcopy(inputs);cases=[('Current-input baseline',inputs)]
     for name,weights in POLICIES.items():
         q=copy.deepcopy(inputs);q['config']['weights']=dict(zip(ATTRS,weights));q['context'].update(strategy=name,weight_policy=name);cases.append((name,q))
     q=copy.deepcopy(inputs);q['config']['continuity']=8;cases.append(('High continuity',q))
@@ -70,7 +73,9 @@ def presets(inputs):
 
 def solve(inputs,name):
     validate_inputs(inputs)
-    return run(inputs['players'],inputs['config'],inputs['context'],name)
+    result=run(inputs['players'],inputs['config'],inputs['context'],name)
+    result['next_lineups']=enumerate_lineups(inputs['players'],inputs['config'])[:5]
+    return result
 
 def new_state():return dict(inputs=initial_inputs(),records={},active=None,reference=None,revision=0,last_event=None,error=None,undo=[])
 def action(state,event,progress=None):

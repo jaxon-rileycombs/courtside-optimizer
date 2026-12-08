@@ -1,20 +1,20 @@
-# Suggested 12-minute live demonstration
+# Tested V2 demonstration workflow — about 12 minutes
 
-Use the live app or `python -m streamlit run app.py`. Start a fresh browser session with CU official statistics, nine candidates, Colorado St., Matchup response, 16 planning minutes, maximum run 3, rest 1, two shooters and continuity 1.5. Availability and caps are hypothetical. Explain preference score-minutes before discussing results. Leave time for actual solver runs; never narrate saved values as a live solve.
+Start a fresh session at the live app. The app computes an actual initial baseline, rather than loading a predetermined result. Defaults: Colorado St. sample, nine official CU candidates, Matchup response, sixteen minutes, run limit 3, rest 1, two shooters and entry penalty 1.5. The hypothetical state is not a report of actual availability. Explain preference score-minutes before interpreting numbers.
 
-| Time | Action and evidence |
+| Time | Actual interaction and explanation |
 |---|---|
-| 0:00–1:00 | Command center: identify the coach's allocation decision, 16 game minutes / 80 player-minutes, opponent and December 5 snapshot. |
-| 1:00–2:15 | Matchup scouting: compare observed percentages and show how shot mix, steals and offensive rebounding change bounded weights. Explain one-game sample and neutral defense. |
-| 2:15–3:45 | Model & verification / Formulation: explain binary player-by-stint choices, normalized score, continuity, five players, coverage, caps, carried run/rest. |
-| 3:45–5:15 | Click Run optimization. Return to Command center; identify certified gap and objective near 435.487, compared with 404.620 for the feasible minutes-balancing policy. Explain the 30.867 preference advantage. |
-| 5:15–6:45 | Court & rotation: select a planned stint and click a player marker; compare profile coefficient, planned minutes and benchmark. Inspect actual timeline and cap table. Explain illustrative coordinates. |
-| 6:45–8:45 | Scenario laboratory: click Run baseline + workload + continuity experiments. Compare Baseline with key-player cap: Neely 12→8 minutes; objective loss about 3.778 under common scoring. Select Continuity penalty 8: entrants 11→10; common-reference loss about 0.969. Own objectives use different penalties and cannot be compared directly. |
-| 8:45–9:30 | Model & verification / Current solution audit: show thirteen computed checks, actual model size/runtime/gap and coverage slack. Explain exact enumeration and small-instance regression tests from the repository. |
-| 9:30–10:15 | Court & rotation / configuration: lock six players, rerun and show infeasibility/conflict set; remove locks and solve again. Constraints are never silently relaxed. |
-| 10:15–11:00 | Optional: record the actual first two-minute stint and explicit confirmation. Show horizon 16→14 and preserved actual minutes; rerun. Clarify this is a hypothetical demo, not a claim those players played. |
-| 11:00–12:00 | Explain data/assumption limitations and practical recommendation: review role/shooter requirements and defensive scouting before use. Export the scenario library, show reproducibility commands, identify final team responsibilities. |
+| 0:00–1:00 | Introduce the coach's five-player/stint allocation decision. Point out the central court, candidate bench, objective, status and synchronized bottom timeline. The initial baseline is about 435.487 versus a 404.620 feasible benchmark. |
+| 1:00–2:00 | Matchup intelligence: one-game observations map to bounded weights. Explain that a 50% three-point attempt share changes perimeter emphasis, but neutral defense cannot distinguish defenders. |
+| 2:00–3:15 | Return to Coaching. Click a portrait; inspect planned/actual/benchmark minutes and weighted coefficient. Click a timeline cell and play/pause the rotation. Nothing becomes actual played time. |
+| 3:15–4:30 | Drag a bench player onto the court. Show the proposed next-stint lock and previous-snapshot label, then Re-optimize. Drag a player to the bench to propose sitting only the next stint. Undo or revise; click controls provide alternatives. |
+| 4:30–5:45 | Manual five: start from the baseline first five; replace Neely with Feddersen. Show immediate checks and submit the five. The reproduced exact case loses about 1.640331 under baseline scoring and has twelve rather than eleven entrants. Equal-score ties can change the initial five; use the actual five currently shown and describe actual results. |
+| 5:45–7:30 | Restore an unrestricted baseline. Strategy board: Generate & optimize strategies. Compare common-reference scores, changed assumptions and minute deltas. Sort by fewest entries. Explain why different own objectives are not comparable and why the unavailable-player case is conditional/unranked. Demonstrate duplicate, rename and inspect. |
+| 7:30–9:00 | Continuity explorer: run penalties 0, 1.5, 3, 5, 8, 10. These generate actual models. Entries reduce 13→11→10 in the reproduced case. Select the penalty-8 point and inspect its rotation. Explain own objective versus common-reference score; use exact evidence table for raw values. |
+| 9:00–10:15 | Model & evidence: show objective waterfall, per-player contributions, thirteen computed checks, actual solver dimensions/gap and full equations. Explain exact enumeration and independent small-instance regression tests. |
+| 10:15–11:00 | Infeasibility: request six next-stint locks (use Require next for six distinct players), Re-optimize and inspect the conflict set. Undo/restore a solved reference. No rules are silently relaxed. |
+| 11:00–12:00 | Explain observed/derived/assumed data, neutral defense, one-game opponent scope, approximate two-minute boundaries and lack of predictive/staff validation. Export the scenario library and identify the source, memo and AI disclosure. |
 
-A full-game demonstration can set Planning minutes to 40, solve and show 200 player-minutes. Return to a fresh 16-minute baseline before the three experiments. Do not apply a 40-minute remaining horizon after recording actual play unless deliberately modeling a new game state.
+Optional: game settings → explicitly confirm and record actual completed play. Use a hypothetical demonstration disclosure. Confirm ten new player-minutes and a two-minute reduction in remaining horizon; the final segment blocks further solves until a new horizon is chosen.
 
-The script is prepared and scenario configurations have been executed. The required **10–15-minute recording remains to be made by the team**. Add team identification, check microphone and screen legibility, record actual interaction and submit the file on Canvas with the project package.
+Local launch: install `requirements.txt` and compatible Gurobi access, then `python -m streamlit run app.py`. The built React frontend is included. Reproduce numerical cases with `python v2_experiments.py`. Team members must review the model, add identification, finalize AI disclosure, record 10–15 minutes of actual interaction and submit the files on Canvas. **The recording is not completed.**

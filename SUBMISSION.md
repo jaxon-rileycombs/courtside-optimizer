@@ -4,12 +4,12 @@ Track B is due on Canvas Thursday, December 10, 2026. Submit the app source, sav
 
 ## Prepared
 
-- Actual Streamlit/Gurobi application with coherent navigation, named-opponent response policy, selectable simultaneous-lineup court, rotation timeline, minutes comparisons and scenario exports.
-- Exact mathematical formulation, thirteen per-solution audit checks, 23 automated tests, original-objective regressions and browser QA.
+- Custom React coaching workstation served by Streamlit/Gurobi: direct player manipulation, manual five, synchronized playback/timeline, player profiles, common-reference strategy rankings and continuity sweeps. The original release remains recoverable.
+- Exact mathematical formulation, thirteen per-solution audit checks, 31 Python tests and four frontend reconciliation tests, original-objective regressions and browser QA.
 - Official CU counts through December 5, nine reconstructed games and one verified game sample per opponent, with sources and transformations.
 - Reproducible baseline, workload, continuity, opponent, regulation and infeasible experiments. Common-reference comparisons prevent invalid raw-objective claims.
 - Five-page technical memo draft in `technical-memo.pdf`, editable text and regeneration script.
-- [Rubric traceability](docs/RUBRIC_TRACEABILITY.md), [test evidence](docs/VERIFICATION.md), [numerical interpretation](docs/EXPERIMENTS.md), [12-minute demo script](docs/DEMO.md) and [AI-use disclosure](AI_USE.md).
+- [Rubric traceability](docs/RUBRIC_TRACEABILITY.md), [V2 test evidence](docs/V2_VERIFICATION.md), [V2 numerical interpretation](docs/V2_REPORT.md), [12-minute demo script](docs/DEMO.md) and [AI-use disclosure](AI_USE.md).
 
 ## Team actions still required
 

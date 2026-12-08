@@ -32,6 +32,9 @@ class WorkstationTests(unittest.TestCase):
         for r in rows:
             if r['status']=='OPTIMAL':
                 b=s['records'][r['id']];self.assertTrue(check_plan(b['inputs']['players'],b['inputs']['config'],b['result']))
+        reference_copy=copy.deepcopy(s['records'][s['reference']]);reference_copy['baseline']['status']='INFEASIBLE'
+        isolated=dict(s['records']);isolated[s['reference']]=reference_copy
+        self.assertTrue(all(r['rank'] is None for r in ranking(s['reference'],isolated,'benchmark')))
         count=len(s['records']);key=rows[0]['id']
         action(s,dict(id='dupe',revision=s['revision'],type='duplicate',key=key,name='Copy'))
         self.assertEqual(len(s['records']),count+1)
@@ -64,6 +67,15 @@ class WorkstationTests(unittest.TestCase):
         bad=copy.deepcopy(s['inputs']);bad['config']['weights']=dict.fromkeys(ATTRS,0)
         count=len(s['records']);action(s,dict(id='invalid',revision=1,type='solve',inputs=bad))
         self.assertTrue(s['error']);self.assertEqual(len(s['records']),count)
+    def test_json_numeric_roundtrip_preserves_solve_identity(self):
+        s=new_state();action(s,dict(id='base',revision=0,type='solve',name='Reference'))
+        before=s['records'][s['active']]['fingerprint']
+        wire=copy.deepcopy(s['inputs'])
+        wire['config']['weights']={k:int(v) if float(v).is_integer() else v for k,v in wire['config']['weights'].items()}
+        wire['config']['continuity']=float(wire['config']['continuity'])
+        self.assertEqual(before,fingerprint(wire['players'],wire['config'],wire['context']))
+        action(s,dict(id='apply',revision=1,type='apply',inputs=wire))
+        self.assertEqual(public_state(s)['fingerprint'],before)
     def test_custom_component_app_boots(self):
         a=AppTest.from_file(str(Path(__file__).with_name('app.py'))).run(timeout=30)
         self.assertFalse(a.exception)

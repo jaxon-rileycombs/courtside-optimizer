@@ -9,11 +9,11 @@ COURTSIDE OPTIMIZER supports a collegiate coach or basketball operations analyst
 Decision outputs
 The application chooses simultaneous five-player lineups in consecutive two-minute stints and sums their individual minute allocations. The default 16-minute horizon requires 80 player-minutes; a 40-minute regulation plan requires 200. An exact next-lineup model offers immediate alternatives, while the rotation model accounts for future run/rest and scarce minutes. A coach may override a recommendation and explicitly record actual completed play before replanning.
 
-One coherent workflow
-Five shared-state views organize the analysis: Command center, Matchup scouting, Court & rotation, Scenario laboratory, and Model & verification. A persistent header identifies opponent, roster, working scenario, horizon and solution freshness. Inputs are submitted with Run optimization. A changed input withholds previous recommendations until a new solve; all views refer to the same input fingerprint. Saved scenarios retain complete immutable inputs and solver evidence for export.
+Court-centered workflow
+A custom React workstation is served by Streamlit while Python remains authoritative for model inputs, solver results, audits and ranking. A compact navigation rail opens coaching, matchup, player, strategy, continuity and evidence workspaces. The initial baseline is actually solved once per session. Bench-to-court dragging proposes a next-stint lock; court-to-bench dragging proposes a next-stint exclusion. Unavailable-zone dragging changes horizon eligibility. Click controls provide equivalent actions. Proposals never overwrite a solved five: the user explicitly reoptimizes. Event IDs and revision tokens reject duplicate or stale operations.
 
-Visual decision support
-The court shows the actual simultaneous five in a selected optimized stint. Marker selection opens a numerical profile with coefficient, planned and benchmark minutes, qualifications, ratings and observed source counts. Court coordinates are illustrative, not optimized positions or tactical movement. A rotation timeline and allocation comparison expose temporal coverage and resource use. The laboratory compares alternatives under a common reference objective and checks reference feasibility.
+Direct analytical interaction
+Manual five mode supports drag-to-replace, immediate coverage/eligibility/history checks and a constrained next-five solve. Official roster portraits have initials fallbacks. Timeline cells coordinate player and stint selection; playback and scrubbing review actual computed rotations without recording future play as actual. The inspector separates observed counts, hypothetical restrictions and weighted coefficients. The strategy board creates actual alternative solves, ranks comparable plans and opens a selected plan on the court. A continuity explorer solves multiple entry penalties independently; curve points open their actual rotations. Court placement is illustrative, not an optimized tactical assignment.
 
 Interpretation
 The objective measures a weighted coaching preference, not predicted points, scoring margin or win probability. Mathematical optimality is conditional on disclosed assumptions. This independent course project is not affiliated with or endorsed by CU Athletics. The included five-page memo is a team-review draft: team identification, final human review, the required recording and Canvas submission remain outstanding.
@@ -44,7 +44,7 @@ Objective and units
 Define s_i=sum_a(w_a*r_ia)/sum_a(w_a). Maximize d*sum_it(s_i*x_it)-lambda*sum_it(e_it), in preference score-minutes. At pregame, initial selections are excluded from the entry sum; in-game changes from the current five count. Defaults are T=8, L=3, R=1, K=2 and lambda=1.5. The separate immediate-lineup solve maximizes raw preference without continuity, so its first five may differ from the horizon-wide plan.
 
 Coverage and resources
-For every stint, sum_i x_it=5; handler and interior-qualified counts are each >=1; sum_i shooter_i*x_it>=K, where shooter=1 if shooting rating >=7. Qualifications overlap and do not assign five exclusive positions. Unavailable, excluded or fouled-out players have x_it=0. Locks enforce x_i0=1 only for the next stint. For each player, d*sum_t x_it<=M_i-m_i. Thus total allocated player-minutes equals 5*d*T.
+For every stint, sum_i x_it=5; handler and interior-qualified counts are each >=1; sum_i shooter_i*x_it>=K, where shooting>=7 defines qualification. Roles overlap. Unavailable, excluded or fouled-out players have x_it=0 throughout. Locks enforce x_i0=1; sit-next requests enforce x_i0=0 only in the upcoming stint. A manual five adds five next-stint locks, retaining existing restrictions. Each player obeys d*sum_t x_it<=M_i-m_i. Total allocated player-minutes equals 5*d*T. The original model is preserved when the new next-stint exclusion list is empty.
 
 Exact transitions and carried history
 Binary constraints e_it-l_it=x_it-x_i,t-1 and e_it+l_it<=1 exactly distinguish entry, exit and unchanged status. They replace six equivalent inequalities, reducing model size without changing its feasible set or objective. Every L+1-stint window contains at most L playing assignments, including carried actual streaks. After exit at t, x_ik<=1-l_it for k=t,...,min(T-1,t+R-1). If prior bench rest is b<R, the first R-b future stints are off. Actual history is updated only after explicit completed-play confirmation; the remaining horizon then decreases by two minutes.
@@ -55,24 +55,24 @@ Local and deployed versions use the same Gurobi 13 formulation, one thread, a 30
 4. Verification and numerical experiments
 
 Executed verification
-Twenty-three automated tests pass across backend, official facts/reconstruction, scenarios and Streamlit interactions. Exact enumeration verifies immediate lineups; exhaustive enumeration verifies a seven-player/two-stint rotation. Four original CU profile objectives match pre-overhaul fixtures to six decimal places. Thirteen per-result checks independently reconcile horizon, unique known players, roles, eligibility, locks, run/rest, individual bounds, total minutes, raw preference, entrants and penalized objective. Deliberate objective/entry tampering fails. Checks remain enabled under Python -O.
+Thirty-one Python tests and four frontend reconciliation tests pass. Original profile objectives match saved fixtures, immediate lineups match enumeration, and a tiny rotation matches exhaustive enumeration. Thirteen per-result checks reconcile feasibility, history, minutes, raw preference, entrants and penalized objective; deliberate tampering fails even under Python -O. New tests cover real candidate generation, conditional ranking, event revisions/deduplication, scenario lifecycle, continuity solves, manual constraints and failures. Frontend coefficients and entry accounting reconcile to Python outputs. Numeric canonicalization keeps JSON values 1 and 1.0 equivalent for result freshness.
 
 Baseline and benchmark
 The default Colorado St. matchup case solves to 435.486607, compared with 404.619806 for an independently audited minutes-balancing rule using identical inputs. The optimizer gains 30.866801 preference score-minutes. The benchmark chooses the feasible next five with least accumulated minutes, breaking ties by immediate preference. If it cannot complete a feasible horizon, no improvement is claimed.
 
 Scenario results
-All values below come from actual solves in overhaul_results.json. Own objectives use each case's own weights and penalty; different penalties, opponents or horizons require common-reference evaluation.
+All values below come from actual solves in v2_results.json and preserved overhaul_results.json. Own objectives use each case's own weights and penalty; different penalties, opponents or horizons require common-reference evaluation.
 
 Baseline | 451.987 | 11 | 435.487
 Neely cap 8 | 448.209 | 11 | 431.709
 Continuity 8 | 449.518 | 10 | 369.518
-Opponent change | 456.519 | 11 | 440.019
-Regulation 40 | 1129.929 | 31 | 1083.429
-Tradeoffs
-Capping Neely at eight additional minutes changes his allocation from 12 to 8 and Feddersen's from 0 to 4, losing 3.777810 under baseline scoring. Raising continuity cost to 8 reduces entrants from 11 to 10; raw preference decreases by 2.468626, while the common-reference objective decreases only 0.968626 after crediting one fewer entrant. Both candidate plans remain feasible under baseline restrictions. The other-opponent case changes coefficients but has zero common-reference loss and unchanged aggregate minutes: a parameter change need not change the optimal decision.
+Entry penalty 0 | 452.114 | 13 | 452.114
+Coach next five | 451.846 | 12 | 433.846
+Tradeoffs and fair ranking
+The eight-minute Neely cap shifts four minutes to Feddersen and costs 3.777810 under baseline scoring. Forcing the baseline next five with Feddersen replacing Neely instead loses 1.640331, with twelve rather than eleven entrants. The continuity sweep at costs 0,1.5,3,5,8,10 yields entry counts 13,11,10,10,10,10. Moving from 1.5 to 3 sacrifices 2.468626 raw preference or 0.968626 under baseline penalized scoring. Ranking rescales every eligible plan using fixed reference ratings/weights/cost and checks reference feasibility. Changed availability, actual history, opponent, exclusions, horizon/pool or data version remain conditional and unranked. Pareto labels identify raw-preference/entry tradeoffs; they are not universal superiority claims.
 
-Accounting and infeasibility
-The full 40-minute plan allocates exactly 200 player-minutes. Six next-lineup locks are infeasible because exactly five must play. A stronger six-minute rest policy is also infeasible under the default qualifications; the system does not silently relax it. Local full-run times for the six new cases were approximately 0.009–0.264 seconds including benchmark/audit; cloud runtime varies. Browser testing covers real runs, navigation, scenarios, marker selection and representative desktop/smaller layouts.
+Accounting, browser checks and boundaries
+Full regulation allocates exactly 200 player-minutes. Six next-stint locks are infeasible; no restriction is silently relaxed. Actual browser tests exercise drag-to-lock/sit/unavailable, manual replacement, playback, timeline selection, real strategy generation and sorting, duplicate/rename/delete, continuity solves and curve-point rotation selection. The review corrected native drag behavior, post-drop click suppression and false numeric staleness. Batch runtime depends on the number of models and their 30-second limits. Mathematical checks establish implementation consistency, not basketball predictive validity.
 
 5. Recommendations, limitations and reproducibility
 
@@ -83,7 +83,7 @@ Limits of evidence
 The nine-game sample, shrinkage priors, rating anchors and opponent response are not externally calibrated. Scores are additive and omit chemistry, opposing lineups, possession context, uncertainty and learned tactical effects. Neutral defense needs scouting. Historical replay cannot establish the outcome of an unplayed lineup. Manual actual state and two-minute boundaries approximate substitution opportunities; partial endings and overtime are outside scope. No basketball staff or predictive validation has been performed.
 
 Reproduction and delivery
-Install requirements.txt in Python 3.12 with compatible Gurobi access, then run python -m streamlit run app.py. Install requirements-data.txt and run python -m unittest discover -v. Run python overhaul_experiments.py for the memo cases; cu_experiments.py and experiments.py retain original real-data and fictional cases. Complete JSON exports retain all scenario inputs and data/model versions. Cached fact processing is keyed by content; optimization results are never cached. README, MODEL.md, DATA.md and docs/ provide launch, audits, rubric traceability and a tested 12-minute walkthrough.
+Install requirements.txt in Python 3.12 with compatible Gurobi access, then run python -m streamlit run app.py. The compiled React component is included; no Node runtime or separate API is required to deploy. Frontend developers run npm ci and npm run build in frontend/. Install requirements-data.txt, run python -m unittest discover -v, and node --test frontend/src/domain.test.js. Run python v2_experiments.py to reproduce sixteen strategy/frontier/manual records; earlier scripts preserve original scenarios. Complete exports retain inputs, versions and actual diagnostics. The verified V1 is recoverable at tag courtside-v1-verified.
 
 Academic status and responsible AI
 Source, snapshots, experiment evidence, documentation and this five-page memo draft are prepared. The team must add identification, review assumptions and AI disclosure, record 10–15 minutes of actual app use and upload the package on Canvas by December 10, 2026. The recording is not completed. OpenAI Codex assisted with formulation, public-data preparation, code, visuals, tests and writing. Verification checks implementation and consistency; the team remains responsible for understanding results and accurate disclosure. No LLM runs inside the coaching app.

@@ -1,3 +1,7 @@
+# Historical V1 report
+
+The current V2 workstation is documented in [V2_REPORT.md](V2_REPORT.md). This file records the preceding verified release.
+
 # Courtside overhaul report
 
 The original application already had a working Gurobi binary rotation model, official CU data preparation, exact small-instance verification, carried actual history and reproducible experiments. Its weak points were presentation, contextual rather than named-opponent inputs, missing visual decision support, limited diagnostics, and no interactive saved-scenario comparison.

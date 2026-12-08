@@ -8,9 +8,16 @@ MODEL_VERSION='2.1'
 def data_version():
     root=Path(__file__).parent/'data'
     return hashlib.sha256(b''.join((root/p).read_bytes() for p in ['cu_player_stats.csv','cu_provenance.json','cu_verified_stints.json','matchups.json','players.csv'])).hexdigest()[:16]
+def canonical(value):
+    # JSON transports numbers without preserving Python's int/float distinction.
+    if isinstance(value,dict):return {k:canonical(v) for k,v in value.items()}
+    if isinstance(value,(list,tuple)):return [canonical(v) for v in value]
+    if isinstance(value,float) and value.is_integer():return int(value)
+    return value
+
 def fingerprint(players,config,context):
     payload=dict(players=players,config=config,context=context,model_version=MODEL_VERSION,data_version=data_version())
-    return hashlib.sha256(json.dumps(payload,sort_keys=True,allow_nan=False).encode()).hexdigest()
+    return hashlib.sha256(json.dumps(canonical(payload),sort_keys=True,allow_nan=False).encode()).hexdigest()
 def run(players,config,context,name='Current plan'):
     started=time.perf_counter()
     inputs=copy.deepcopy(dict(players=players,config=config,context=context))
