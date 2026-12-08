@@ -1,5 +1,7 @@
 # CourtSide Optimizer
 
+**[Open the live app](https://courtside-optimizer.streamlit.app/)** · Try the fictional roster, adjust coaching priorities, and compute new lineups and rotations in your browser.
+
 An explainable basketball lineup and rotation decision-support app for MSBC 5680, Track B.
 
 A coach can edit scouting ratings, choose an opponent-response profile, adjust minutes and rest restrictions, lock or exclude players, compare feasible five-player lineups, and solve a remaining-game rotation using Gurobi. After a completed stint, the coach can record the actual five and replan with updated minutes and play/rest history.
