@@ -316,7 +316,83 @@
         "P10": 12
       }
     },
-    "fixed_current_five": "INFEASIBLE: violates rotation business rules; no improvement percentage claimed"
+    "fixed_current_five": "INFEASIBLE: violates rotation business rules; no improvement percentage claimed",
+    "two_unit_policy": {
+      "lineups": [
+        [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05"
+        ],
+        [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05"
+        ],
+        [
+          "P06",
+          "P07",
+          "P08",
+          "P09",
+          "P10"
+        ],
+        [
+          "P06",
+          "P07",
+          "P08",
+          "P09",
+          "P10"
+        ],
+        [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05"
+        ],
+        [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05"
+        ],
+        [
+          "P06",
+          "P07",
+          "P08",
+          "P09",
+          "P10"
+        ],
+        [
+          "P06",
+          "P07",
+          "P08",
+          "P09",
+          "P10"
+        ]
+      ],
+      "minutes": {
+        "P01": 8,
+        "P02": 8,
+        "P03": 8,
+        "P04": 8,
+        "P05": 8,
+        "P06": 8,
+        "P07": 8,
+        "P08": 8,
+        "P09": 8,
+        "P10": 8
+      },
+      "raw_score_minutes": 501.3333333333333,
+      "status": "FEASIBLE",
+      "entrants": 15,
+      "objective": 478.8333333333333
+    }
   },
   "Pressure defense": {
     "inputs": {
@@ -635,7 +711,83 @@
         "P10": 12
       }
     },
-    "fixed_current_five": "INFEASIBLE: violates rotation business rules; no improvement percentage claimed"
+    "fixed_current_five": "INFEASIBLE: violates rotation business rules; no improvement percentage claimed",
+    "two_unit_policy": {
+      "lineups": [
+        [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05"
+        ],
+        [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05"
+        ],
+        [
+          "P06",
+          "P07",
+          "P08",
+          "P09",
+          "P10"
+        ],
+        [
+          "P06",
+          "P07",
+          "P08",
+          "P09",
+          "P10"
+        ],
+        [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05"
+        ],
+        [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05"
+        ],
+        [
+          "P06",
+          "P07",
+          "P08",
+          "P09",
+          "P10"
+        ],
+        [
+          "P06",
+          "P07",
+          "P08",
+          "P09",
+          "P10"
+        ]
+      ],
+      "minutes": {
+        "P01": 8,
+        "P02": 8,
+        "P03": 8,
+        "P04": 8,
+        "P05": 8,
+        "P06": 8,
+        "P07": 8,
+        "P08": 8,
+        "P09": 8,
+        "P10": 8
+      },
+      "raw_score_minutes": 512.0,
+      "status": "FEASIBLE",
+      "entrants": 15,
+      "objective": 489.5
+    }
   },
   "Interior scoring and rebounding": {
     "inputs": {
@@ -954,7 +1106,83 @@
         "P10": 12
       }
     },
-    "fixed_current_five": "INFEASIBLE: violates rotation business rules; no improvement percentage claimed"
+    "fixed_current_five": "INFEASIBLE: violates rotation business rules; no improvement percentage claimed",
+    "two_unit_policy": {
+      "lineups": [
+        [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05"
+        ],
+        [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05"
+        ],
+        [
+          "P06",
+          "P07",
+          "P08",
+          "P09",
+          "P10"
+        ],
+        [
+          "P06",
+          "P07",
+          "P08",
+          "P09",
+          "P10"
+        ],
+        [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05"
+        ],
+        [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05"
+        ],
+        [
+          "P06",
+          "P07",
+          "P08",
+          "P09",
+          "P10"
+        ],
+        [
+          "P06",
+          "P07",
+          "P08",
+          "P09",
+          "P10"
+        ]
+      ],
+      "minutes": {
+        "P01": 8,
+        "P02": 8,
+        "P03": 8,
+        "P04": 8,
+        "P05": 8,
+        "P06": 8,
+        "P07": 8,
+        "P08": 8,
+        "P09": 8,
+        "P10": 8
+      },
+      "raw_score_minutes": 475.20000000000005,
+      "status": "FEASIBLE",
+      "entrants": 15,
+      "objective": 452.70000000000005
+    }
   },
   "Spacing response to size": {
     "inputs": {
@@ -1273,7 +1501,83 @@
         "P10": 6
       }
     },
-    "fixed_current_five": "INFEASIBLE: violates rotation business rules; no improvement percentage claimed"
+    "fixed_current_five": "INFEASIBLE: violates rotation business rules; no improvement percentage claimed",
+    "two_unit_policy": {
+      "lineups": [
+        [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05"
+        ],
+        [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05"
+        ],
+        [
+          "P06",
+          "P07",
+          "P08",
+          "P09",
+          "P10"
+        ],
+        [
+          "P06",
+          "P07",
+          "P08",
+          "P09",
+          "P10"
+        ],
+        [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05"
+        ],
+        [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05"
+        ],
+        [
+          "P06",
+          "P07",
+          "P08",
+          "P09",
+          "P10"
+        ],
+        [
+          "P06",
+          "P07",
+          "P08",
+          "P09",
+          "P10"
+        ]
+      ],
+      "minutes": {
+        "P01": 8,
+        "P02": 8,
+        "P03": 8,
+        "P04": 8,
+        "P05": 8,
+        "P06": 8,
+        "P07": 8,
+        "P08": 8,
+        "P09": 8,
+        "P10": 8
+      },
+      "raw_score_minutes": 510.2222222222222,
+      "status": "FEASIBLE",
+      "entrants": 15,
+      "objective": 487.7222222222222
+    }
   },
   "Injury to Alex": {
     "inputs": {
@@ -1592,7 +1896,11 @@
         "P10": 12
       }
     },
-    "fixed_current_five": "INFEASIBLE: violates rotation business rules; no improvement percentage claimed"
+    "fixed_current_five": "INFEASIBLE: violates rotation business rules; no improvement percentage claimed",
+    "two_unit_policy": {
+      "status": "INFEASIBLE",
+      "message": "Two-unit rule violates current restrictions; no improvement percentage claimed."
+    }
   },
   "Higher continuity": {
     "inputs": {
@@ -1911,7 +2219,83 @@
         "P10": 10
       }
     },
-    "fixed_current_five": "INFEASIBLE: violates rotation business rules; no improvement percentage claimed"
+    "fixed_current_five": "INFEASIBLE: violates rotation business rules; no improvement percentage claimed",
+    "two_unit_policy": {
+      "lineups": [
+        [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05"
+        ],
+        [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05"
+        ],
+        [
+          "P06",
+          "P07",
+          "P08",
+          "P09",
+          "P10"
+        ],
+        [
+          "P06",
+          "P07",
+          "P08",
+          "P09",
+          "P10"
+        ],
+        [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05"
+        ],
+        [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05"
+        ],
+        [
+          "P06",
+          "P07",
+          "P08",
+          "P09",
+          "P10"
+        ],
+        [
+          "P06",
+          "P07",
+          "P08",
+          "P09",
+          "P10"
+        ]
+      ],
+      "minutes": {
+        "P01": 8,
+        "P02": 8,
+        "P03": 8,
+        "P04": 8,
+        "P05": 8,
+        "P06": 8,
+        "P07": 8,
+        "P08": 8,
+        "P09": 8,
+        "P10": 8
+      },
+      "raw_score_minutes": 501.3333333333333,
+      "status": "FEASIBLE",
+      "entrants": 15,
+      "objective": 381.3333333333333
+    }
   },
   "Impossible locks": {
     "inputs": {
@@ -2147,6 +2531,10 @@
         "next_lineup_lock_P06"
       ]
     },
-    "fixed_current_five": "INFEASIBLE: violates rotation business rules; no improvement percentage claimed"
+    "fixed_current_five": "INFEASIBLE: violates rotation business rules; no improvement percentage claimed",
+    "two_unit_policy": {
+      "status": "INFEASIBLE",
+      "message": "Two-unit rule violates current restrictions; no improvement percentage claimed."
+    }
   }
 }

@@ -1,0 +1,90 @@
+CourtSide Optimizer - Technical Memo
+Team-review draft
+
+1. Decision problem and project scope
+
+Purpose and intended user
+CourtSide Optimizer helps a basketball coach select a five-player lineup and plan a sequence of substitutions over a short remaining-game horizon. The coach supplies scouting priorities, availability, minutes limits, role qualifications, and actual play/rest history. The model recommends feasible assignments and displays their tradeoffs. This is a Track B optimization decision-support prototype for MSBC 5680, Fall 2026.
+
+Questions
+Which feasible five best match the stated priorities right now? How should remaining player minutes be allocated over the horizon? How do recommendations change against pressure, interior scoring, or a spacing strategy? What preference value must the coach trade for fewer substitutions? Can the plan be revised after actual play without resetting accumulated minutes or fatigue proxies?
+
+Scope
+The implementation uses fictional player data and manual updates. It solves a binary linear model with Gurobi, compares single-lineup solutions with exhaustive enumeration, and exposes the decisions through Streamlit. Historical data reconstruction, learned player interactions, automated live feeds, and review by basketball staff remain future work. No affiliation with or endorsement by CU Athletics is claimed.
+
+Managerial interpretation
+The score expresses a coaching preference, not predicted points, net rating, or win probability. Constraints represent decisions the coach considers mandatory. Weights represent preferences that may be traded. A coach can override the proposed five when recording a completed stint; the next solve uses the actual history. Recommendations remain conditional on the supplied data and assumptions.
+
+Deliverable status
+The source, data, experiments, tests, and launch instructions are included. This memo is a team-review draft. Before submission, the team should add its identification, review and understand the assumptions, verify local launch on the presentation computer, and record the required 10-15-minute demonstration. A repository link supplements rather than replaces the Canvas file submission.
+
+2. Data assumptions and matchup scoring
+
+Fictional roster
+Ten invented players have six ratings: shooting/spacing, offensive creation, ball security, perimeter defense, interior defense, and rebounding. Each uses a 1-10 scale: 1 very limited, 5 average in the fictional competitive setting, 10 exceptional. The roster deliberately distributes strengths across creators, shooters, defenders, and interior players. The ratings illustrate tradeoffs; they are not estimates for actual CU athletes or empirically calibrated measurements.
+
+Operational inputs
+Each player has a unique ID, handler and interior-role qualification flags, availability, a total-game minutes cap, actual minutes played, fouls, and a current playing or resting streak. Role qualifications are binary and can overlap. A shooter qualifies at a shooting rating of at least 7. Five or more fouls makes a player ineligible in this prototype; other foul-related decisions remain with the coach.
+
+State and time
+Planning uses two-minute stints, eight by default, for a 16-minute remaining horizon. The default maximum continuous run is three stints (six minutes); minimum rest is one stint (two minutes). These are coaching-policy assumptions, not medical claims. Historical run and rest inputs must use the same grid. The initial dataset includes five current players, each with one completed on-court stint. Actual total minutes are stored independently.
+
+Scoring definition
+Let r_ia be player i's attribute-a rating and w_a a nonnegative coach weight. The player score is s_i = sum_a(w_a r_ia)/sum_a(w_a), requiring a positive weight total. A lineup score sums its five player scores. Balanced uses equal weights. Pressure weights creation and security more heavily. Interior response weights interior defense and rebounding. An alternative response to size weights shooting and creation, allowing the coach to compare competing strategic hypotheses.
+
+Worked example
+Alex Reed has ratings (8,9,8,6,2,3), in the attribute order above. The balanced score is 36/6=6.000. Pressure weights (1,2,3,1,1,1) give (8+18+24+6+2+3)/9=6.778. This increase follows directly from the coaching priorities. It is not evidence that Alex scores more points against pressure. All values and profile definitions are supplied in MODEL.md and the reproducible input files.
+
+3. Mathematical formulation and implementation
+
+Decisions and objective
+Let x_it be binary: player i is on court in future stint t. Let e_it and l_it indicate entry and exit, and let x_i,-1 encode the actual current five. With stint duration d=2 minutes, maximize d*sum_it(s_i*x_it) - lambda*sum_it(e_it). The objective is measured in preference score-minutes, with lambda in score-minutes per entering player. At pregame, selecting the initial five is excluded from substitution penalties. In game, changes from the actual current five count.
+
+Coverage and eligibility
+For every stint t: sum_i x_it=5; sum_i handler_i*x_it>=1; sum_i big_i*x_it>=1; and sum_i shooter_i*x_it>=K, with K=2 by default. Set x_it=0 for unavailable, excluded, or fouled-out players. A locked player satisfies x_i0=1 only for the next lineup. A player can satisfy overlapping role requirements, because the model covers capabilities rather than assigning distinct positional slots.
+
+Minutes and continuity
+For each player: d*sum_t x_it <= cap_i - actual_minutes_i. Entry is linearized by e_it >= x_it-x_i,t-1, e_it<=x_it, and e_it<=1-x_i,t-1. Exit uses the corresponding reverse difference. A positive continuity penalty discourages unnecessary entering players without making continuity mandatory.
+
+Run and rest
+Every L+1 consecutive stints may contain at most L on-court assignments for a player; windows include the carried current run at the boundary. After an exit at t, force x_ik=0 for k=t,...,min(T-1,t+R-1). A player already resting for b<R stints is ineligible for the first R-b future stints. These rules preserve recent actual history during reoptimization. Rest after the end of the horizon is outside the plan.
+
+Backend and failure behavior
+The Python backend builds a Gurobi MILP and only returns a recommendation for certified OPTIMAL status. Infeasibility triggers an irreducible inconsistent subsystem (IIS), whose constraint names are displayed. An IIS is one conflict set, not necessarily the smallest repair or every conflict. Time-limit or other unsuccessful statuses produce no recommendation. Invalid inputs and license failures also display errors. The single-lineup model maximizes immediate scouting score; the rotation may select a different first lineup to protect future feasibility.
+
+4. Verification and numerical experiments
+
+Independent verification
+Seven automated backend tests pass. Next-lineup objectives match enumeration over all five-player combinations for each built-in profile. A separate seven-player, two-stint instance exhaustively enumerates all possible rotation pairs and matches the MILP objective. Additional checks cover impossible locks, injury and foul-out exclusions, zero weights and invalid history, carried rest and playing limits, and actual-state updates.
+
+Business-rule audit
+Every returned plan is independently audited by simulating player run/rest streaks rather than copying MILP equations. The audit checks five unique players, role coverage, shooter coverage, eligibility, next-lineup locks, minutes limits, and total player-minutes. The default 16-minute plan must contain exactly 80 player-minutes. A Streamlit AppTest also verifies initial render and a successful optimize interaction.
+
+Scenario results
+All feasible scenarios in the table below reached OPTIMAL status. Six forced next-lineup locks were infeasible. Each profile changes the preference function, so raw objective values across different profiles are not directly comparable measures of improvement. Complete inputs, lineups, minutes, and solver statuses are in results.json.
+
+Simple policy comparison
+A transparent benchmark alternates the first five and second five in two-stint blocks: A,A,B,B,A,A,B,B. The same independent audit verifies its feasibility. Under Balanced weights and lambda=1.5, its penalized objective is 478.833 versus 506.500 for optimization: a 5.78% improvement in the defined preference objective. This percentage has no interpretation as points or wins. A fixed current-five policy is infeasible because it violates continuous-run and minutes restrictions.
+
+Controlled continuity tradeoff
+Under unchanged Balanced ratings, increasing lambda from 1.5 to 8 reduces entering players from 13 to 11, while raw preference score-minutes fall from 526.000 to 518.333 (1.46%). Evaluate each solution using its own stated objective; penalized objectives at different lambda values are not directly comparable performance measures.
+
+5. Recommendations, limits, and reproducibility
+
+Recommendations
+Use the tool to expose the cost of coaching restrictions and compare alternative responses to a matchup. The pressure profile changes the immediate best five to P01/P03/P06/P09/P10; the interior profile changes it to P03/P04/P05/P07/P09. These are conditional recommendations under fictional ratings. Coaches should inspect skill tradeoffs rather than interpret a single weighted score as an objective truth about a player.
+
+Availability and feasibility
+Marking Alex unavailable remains feasible, with Balanced raw score-minutes of 525.333 versus 526.000 in the baseline. The small loss reflects redundancy in this fictional roster and does not establish that a real athlete is replaceable. Locking six players illustrates an impossible request: the app returns no lineup and displays a conflict set. The coach must revise restrictions; the app does not silently relax them.
+
+Limits
+The additive score omits player chemistry, uncertainty, possession context, and opponent lineup interactions. It does not infer strategy from score differential or game clock. Fouls below the exclusion threshold have no automatic utility effect. Two-minute stints approximate legal substitution opportunities and cannot represent a partial final stint. Scouting scales, minutes caps, and rest rules require human review. Historical replay would not establish counterfactual causal outcomes.
+
+Reproducibility
+Install requirements.txt in a Python environment with a compatible Gurobi license. Launch with python -m streamlit run app.py. Run python -m unittest -v test_backend.py and python experiments.py to reproduce verification and results. The app exports inputs and solutions as JSON. Dependency versions and launch steps are pinned in README.md. Equal-score ties can produce different optimal lineups without changing the objective.
+
+Responsible AI use and final team review
+OpenAI Codex assisted with formulation, fictional-data design, implementation, documentation, and numerical analysis. Code was checked by exhaustive small-instance comparisons, business-rule audits, and automated tests. The team must review and understand these checks, revise assumptions where needed, and describe its own work truthfully. Before Canvas submission on December 10, 2026, add team identification and record a live 10-15-minute demonstration showing modified inputs and newly solved outputs. Public deployment is not required.
+
+References
+Team Project Guidelines, MSBC 5680, Fall 2026 (provided course PDF). Gurobi Python Model Reference: https://docs.gurobi.com/projects/optimizer/en/current/reference/python/model.html. Streamlit data editor and AppTest documentation: https://docs.streamlit.io/develop/api-reference/data/st.data_editor and https://docs.streamlit.io/develop/api-reference/app-testing/st.testing.v1.apptest.

@@ -32,7 +32,19 @@ def run():
             fixed_status='FEASIBLE'
         except AssertionError:
             fixed_status='INFEASIBLE: violates rotation business rules; no improvement percentage claimed'
-        results[name]=dict(inputs=c,players=p,feasible_next_lineups=len(exact),best_next_lineup=exact[:1],single=one,rotation=rot,fixed_current_five=fixed_status)
+        # Simple planned two-unit rotation: A,A,B,B,A,A,B,B.
+        units=[[x['id'] for x in p[:5]],[x['id'] for x in p[5:]]]
+        plan=[units[(t//2)%2] for t in range(c['stints'])]
+        policy={'lineups':plan,'minutes':{x['id']:c['duration']*sum(x['id'] in q for q in plan) for x in p},'raw_score_minutes':c['duration']*sum(sum(s[i] for i in q) for q in plan)}
+        try:
+            check_plan(p,c,policy)
+            prev=set(fixed);entrants=0
+            for q in plan:
+                entrants+=len(set(q)-prev);prev=set(q)
+            policy.update(status='FEASIBLE',entrants=entrants,objective=policy['raw_score_minutes']-c['continuity']*entrants)
+        except AssertionError:
+            policy={'status':'INFEASIBLE','message':'Two-unit rule violates current restrictions; no improvement percentage claimed.'}
+        results[name]=dict(inputs=c,players=p,feasible_next_lineups=len(exact),best_next_lineup=exact[:1],single=one,rotation=rot,fixed_current_five=fixed_status,two_unit_policy=policy)
     out=Path(__file__).parent/'results.json'
     out.write_text(json.dumps(results,indent=2)+'\n')
     for name,r in results.items():
