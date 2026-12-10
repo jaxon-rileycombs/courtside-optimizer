@@ -1,0 +1,33 @@
+{
+  "checkpoint": "63448a0",
+  "unchanged_files": {
+    "backend.py": "50f77e090953ebe4ceb89c7fb38b61ab42cab319c23f1a6df521cb52a0b5cd55",
+    "decision.py": "1cc2339f6c0aeed700ed8065e12c87a62700804753724879c4cb84bcb663f924",
+    "workstation.py": "f11270f86d705d1fbe452e2de218fc31cb9876105919be83181fd2fc7947e2ec",
+    "experiment_history.py": "70f2c927dfba243afd46e42e18987e9b1879abe4a784777c3613ace87f488ad2",
+    "intelligence.py": "7b26fb9963441dc90a0ca1b234a2820e5beae7211de37c70c18640cd6a4f671b",
+    "scouting.py": "b13ad1e0a28acd86f54b074c8e30fb4f522eb636a0c3743ddea2bfd113f10995",
+    "MODEL.md": "725dc16c8efa3b5e3fb690c2515782cf7339a11f4dd1aab04841f4ce30816655",
+    "v2_results.json": "20a45ea31ab5002c5b5c2e082e62ec63e11f758ae4c39db3e71539da93d02e44",
+    "v3_results.json": "02fc51ddf32f7a503132ea9c17390ea80b99cf7a588665e26817c8538eaea338",
+    "v4_verification.json": "dc2cd1d104eea1a404f5ed4ef02b641ca368f0d8321da560d86ec988cac14e6e",
+    "data/cu_game_audit.json": "45726374a0c7628007092f5801eb1bbf05ac195ed3a770b95dc040bfb478ab5d",
+    "data/cu_player_stats.csv": "562e2d6703d116128388edaf8b03fbeb803553e06e07400722d7c7bd86d98b81",
+    "data/cu_provenance.json": "714d1bb9d70f5487a6c5b4ee7afdce83174b7ca2b30efe47b22a4ef8ef3a62d9",
+    "data/cu_substitutions.csv": "3ed58800db9b326f38d377003d6f6a6bea329bdd38c02b55f5b7dba0fed2b407",
+    "data/cu_verified_stints.json": "22b4a4b49b5d4bdc3268ebbb7dd1e874daa94646b66d6670406823ee145a98c3",
+    "data/intelligence.json": "35d649c055ae4b7593acd86b460e5fe4143592a6520553832c617018c030b148",
+    "data/intelligence_sources.json": "336bce690c41dff693d8f04e045b04808016e960065ed3ee249a6f64bfcddffa",
+    "data/matchups.json": "d5204c30f5e2192608c755b4cd96030496904dee9a561d590f68cfc946a6b7ff",
+    "data/player_identity.json": "e80dec0278d060d140f3a66c8077e98d0b17c90251c8830784fe45f8ef5c5931",
+    "data/players.csv": "f2a625c30a7af0a593e75c9d154442d722bd17a53ac65ad3794cd5632393cf72",
+    "data/scouting.json": "ea3ae56ccbc3570ec4e81532cdc904768b1b8553d747e4f660e6d6ad9e3dad10"
+  },
+  "exported_optimal_plans": [
+    {
+      "name": "Matchup baseline",
+      "objective": 438.97613899980036,
+      "minutes": 80
+    }
+  ]
+}

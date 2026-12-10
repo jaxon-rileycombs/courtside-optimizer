@@ -107,3 +107,11 @@ Strategy now shows the latest coaching-strategy batch. Identical repeated experi
 ## Coaching clock and interpretation
 
 Use Full game for 40 regulation minutes or First half for 20; the original 16-minute default remains reproducible. Actual half countdown, elapsed/remaining regulation and preview intervals are separate. Confirmed play advances actual history; playback does not. Halftime has no additional modeled recovery; overtime is unsupported. Strategy cards explain purposes and measured trade-offs before mathematical details. See [targeted refinement evidence](docs/COACHING_REFINEMENT.md).
+
+## Research-informed coaching presentation
+
+The Coaching court shows CU's five beside an explicitly estimated opponent five from accepted season-minute leaders. Opponent profiles and threat cards are scouting context; positions, defensive assignments and substitutions are not optimized. No starts field is accepted, and disputed season profiles never produce invented starters.
+
+Matchup intelligence adds offensive and defensive Four Factors with exact definitions, denominators, dates and sources. New turnover and free-throw production rates remain separate from frozen V3 optimization metrics. Review a coaching purpose, inspect proposed weights or entry penalty, apply it, then Re-optimize. Existing controls and Strategy rankings remain authoritative.
+
+Read [research and course boundaries](docs/BASKETBALL_RESEARCH.md) and [proposed workload alternatives](docs/WORKLOAD_EXTENSIONS.md). No mathematical extension is active. Accepted release `63448a0` is preserved as `courtside-submission-63448a0`; its ZIP and memo are retained in the workspace checkpoint folder.

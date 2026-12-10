@@ -1,0 +1,25 @@
+✔ Four Factors reconcile every frozen offensive and defensive count without changing V3 data (1.571916ms)
+✔ opponent switching selects accepted minutes leaders and never fabricates starters (22.609792ms)
+✔ coaching proposals preserve pending restrictions, history, caps and unrelated settings (0.378583ms)
+✔ regulation clocks and planning windows reconcile without advancing actual history (0.622667ms)
+✔ budget reconciles actual future and unused capacity including stale over-cap plans (1.183625ms)
+✔ takeaways describe actual allocation and sequence differences rather than invented basketball gains (2.393625ms)
+✔ full regulation scrubber separates planned completed unplanned and final time (0.2065ms)
+✔ JS matchup coefficients reproduce every saved Python policy (0.783542ms)
+✔ JS preference decomposition reconciles actual backend raw objectives (0.230125ms)
+✔ manual proposal catches cardinality and next-stint exclusion conflicts (1.031917ms)
+✔ timeline entry accounting matches independently audited Python result (0.274916ms)
+✔ V3 server-provided policies and every actual raw result reconcile in the browser (1.250584ms)
+✔ five completed seasons and partial current season remain separate (1.18425ms)
+✔ missing and rejected historical metrics are omitted rather than plotted as zero (0.2165ms)
+✔ roster profiles join only accepted statistical identities (0.60875ms)
+✔ tiny samples never displace qualified observed personnel leaders (0.203792ms)
+✔ historical inspection leaves current model inputs and counts immutable (1.386833ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 118.061041

@@ -32,3 +32,13 @@ Local launch: install `requirements.txt` and compatible Gurobi access, then `pyt
 ## Coaching clarity demonstration
 
 Keep the original 16-minute objective example separate from the new Full game demonstration (1092.177410; 200 player-minutes). Show Full game, first/second-half countdown labels and halftime. Explain that halftime adds no rest in the model and overtime is unsupported. Inspect a workload budget and a strategy purpose/takeaway, then expand the reference formula and original metrics. Previewing never changes actual time; only confirmed completed play does.
+
+## Focused final presentation sequence (retain the 10–15-minute requirement)
+
+1. Coaching: distinguish actual clock from inspected stint. Show CU's interactive five and estimated opponent five, the season-minute selection and context-only boundary. Open an opponent portrait and threat card.
+2. Matchup → Team brief: compare Four Factors and switch to Defensive allowances. State sample sizes, dates, the 0.44 turnover denominator and FTM/FGA production definition. These are descriptive; V3's 0.475 possession policy and FTA/FGA measure are unchanged.
+3. Coaching response: review a purpose and exact input changes, Apply as unsolved proposal, show the warning, then Re-optimize and inspect actual minutes, entries and rotation. Do not promise a different allocation.
+4. Generate strategies and explain common-reference differences; repeat generation to demonstrate reuse. Workload/fouls use existing cap/history/availability controls. Closing play uses remaining/custom windows and next-stint locks. Lead/comeback preferences are manual heuristics.
+5. Model & evidence: show the independent audit and actual course concepts. Workload exceptions remain unimplemented proposals. End with limitations and the reproducible submission.
+
+Court slider: demonstrate a 16-minute plan at elapsed minute 38 (no scheduled CU five), then select Full game and Re-optimize. The slider now shows the actual final planned stint at H2 2:00. Actual elapsed time remains zero until explicitly recording play.

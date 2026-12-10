@@ -23,3 +23,7 @@ Strategy cards now lead with purpose and deterministic numerical takeaways, then
 Targeted regression: 19 Python tests covering game planning plus existing workstation/history flows; 13 JavaScript tests including clock/preset, budget, percentage, takeaway and existing numerical/scouting checks. Existing source acquisition/audits were reused, not repeated. Local browser verified a 40-minute OPTIMAL solve (540 binaries, 809 constraints, zero gap) and actual full-game strategy interpretations, with no console error. The previously verified core model and data files remain unchanged.
 
 Example: “Max min 30” becomes “Most minutes by one player,” with explicit planned minutes and budgets. “Own objective” is “Original optimization score,” while the exact comparable calculation shows reference raw value minus counted entries times the reference penalty. The reference selector still preserves pending edits and experiment batches still deduplicate.
+
+## December 10 full-regulation court scrubber
+
+The court slider spans elapsed 0–40 minutes on the two-minute grid, including halftime and final. Gold marks the displayed solve's future window, blue completed time and gray unplanned time. Outside that solve's window no Colorado lineup or role coverage is fabricated; completed time does not reconstruct a historical five. Returning to a planned stint restores the actual selected plan. Full-game solving makes all 20 intervals inspectable. Preview never commits play or changes minutes, and completed-play recording is disabled for an unscheduled preview.

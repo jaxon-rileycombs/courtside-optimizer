@@ -171,46 +171,51 @@ objectives using different penalties or ratings are not directly comparable. The
 common reference and checks feasibility.
 
 COURTSIDE OPTIMIZER  |  MSBC 5680
-V4  •  December 2026  |  5
+V4  |  December 2026  |  5
 5. Managerial recommendations and limitations
 Recommendations
-Use optimization to plan rotations, not to replace scouting. The 7.65% benchmark improvement demonstrates the
-value of structured player allocation under defined coaching preferences. Begin with an optimized baseline and inspect
-the actual sequence of lineups, not merely total minutes.
-Prioritize defensible scouting assessments. Identical defensive ratings cannot distinguish stronger defenders. The
-observed changes in Sanders, Holland and Feddersen’s allocations demonstrate that adding differentiated defensive
-evidence can influence recommendations. A coach should review the assumptions and, where possible, provide film-
-based ratings rather than relying entirely on event proxies.
-Treat stable allocations as information. The tested matchup weights alone do not change aggregate minutes. Coaches
-should investigate role coverage, rest and player rankings before assuming a different opponent requires a completely
-different rotation. Use the continuity explorer to evaluate whether reducing entries is worth a loss in raw preference.
-Compare candidate plans under a consistent evaluation reference.
-Use program history for preparation. Five completed seasons help identify changes in playing style, but roster turnover
-and coaching changes limit their relevance to current tactics. The current-season optimization policy therefore remains
-separate from historical context.
+Use optimization to plan rotations, not replace scouting. The verified 7.65% benchmark improvement measures
+preference-model value under the stated inputs, not points or wins. Inspect the actual stint sequence and
+common-reference trade-offs, including unchanged allocations.
+The head-to-head court preserves Colorado's interactive five and adds an explicitly estimated opponent five: the
+highest accepted total season minutes. No starts field is available; unavailable season counts never produce
+invented starters. Player profiles and opposing placements are scouting context, not optimized assignments or
+substitutions.
+Four Factors organize preparation: shooting, possession security, offensive rebounding and free-throw
+production. Review observed rates, then explicitly apply coaching priorities and re-optimize. Neutral defensive
+ratings cannot identify stronger defenders; film-based assessments would be preferable to unsupported proxies.
+Historical program trends remain context.
+Mathematical and course boundaries
+The verified binary MILP, six-rating objective, entry penalty, hard workload caps, play/rest rules and role coverage
+are unchanged. Genuine course concepts include integer decisions, logical implications, capacity bounds and
+exact transition linking. Enumeration is not column generation. No flow formulation, binary-continuous linking,
+either/or Big-M disjunction, nonlinear optimization or piecewise workload penalty is implemented.
+Fixed workload-exception, per-minute excess and increasing marginal penalties are proposed in
+docs/WORKLOAD_EXTENSIONS.md. They require independent hard maxima, defined penalty units, new
+feasibility/reference checks and separate authorization. No fatigue, injury, chemistry or defensive-matchup
+coefficients are invented.
 Limitations
-The early-season peer panel is not nationally representative or schedule-strength adjusted. Source agreement is
-corroboration, not proof against shared errors. Possessions are estimated, historical data coverage varies, and opponent
-tendencies do not establish causal tactical effects. Additive ratings omit lineup chemistry, player movement, individual
-matchup interactions and validated fatigue responses. Two-minute stints approximate substitution opportunities; actual
-game updates are manual. No overtime planning, live feed, staff validation, predictive validation or claim of improved
-win probability is included. This is an independent course project, not a CU Athletics product or endorsement.
+Early-season comparisons use different schedules and are unadjusted. Possessions are estimated and source
+agreement is corroboration, not proof. Additive ratings omit chemistry, movement and validated fatigue effects.
+Two-minute stints approximate legal opportunities; actual updates are manual, halftime adds no modeled rest and
+overtime is unsupported. Lead protection and comeback are discretionary preferences, not validated policies. No
+staff or predictive validation is claimed. Independent course project; no CU Athletics endorsement.
 Reproducibility and responsible AI use
-The submission includes source code, compiled frontend, datasets, raw response caches, manifests, 33 saved V3
-scenario bundles and earlier experiments. Use Python 3.12, install requirements.txt with compatible Gurobi access
-and launch python -m streamlit run app.py. Run python -m unittest discover -v, python v4_verify.py
-and node --test frontend/src/domain.test.js frontend/src/scouting.test.js. Install requirements-data.txt
-and follow REPLAY_DATA.txt for exact offline data reconstruction. The public application is available at courtside-
-optimizer.streamlit.app.
-OpenAI Codex assisted with formulation, data preparation, source reconciliation, implementation, interface
-development, experiments, tests and documentation. ChatGPT assisted with project review, explanation and memo
-refinement. Important outputs were checked through small-instance enumeration, data reconciliation, regression tests,
-solution audits and saved numerical results. No language model generates recommendations inside the running
-application. The submitting team remains responsible for reviewing the assumptions, verifying the work and explaining
-the model.
+Source, compiled frontend, frozen datasets, raw caches and experiments are included. Install requirements.txt
+with Python 3.12 and compatible Gurobi access; run python -m streamlit run app.py. Checks: python -m unittest
+discover -v; python v4_verify.py; node --test frontend/src/*.test.js. See REPLAY_DATA.txt for offline replay.
+Release 63448a0 remains recoverable; its mathematical inputs and results are preserved.
+OpenAI Codex assisted with formulation, implementation, research, data, experiments, tests and documentation;
+ChatGPT assisted with review. Checks include enumeration, independent solution audits, source reconciliation
+and regression tests. No language model generates recommendations inside the app. The team remains
+responsible for verification and explanation.
 Sources and supporting documentation
-Official CU Athletics: 2026–27 men’s basketball statistics; official opponent athletics archives; ESPN college basketball
-team, roster and game records. Full source URLs, retrieval metadata and exclusions are in data/intelligence.json,
-data/scouting.json and docs/V4_DATA_AUDIT.md. Formulation and ratings: MODEL.md, DATA.md;
-experiment records: v3_results.json, v2_results.json; methods and verification: docs/V4_REPORT.md,
-v4_verification.json; solver reference: Gurobi documentation.
+Official CU/opponent athletics and ESPN: frozen counts, identities and history; source URLs and hashes in data/intelligence.json and
+data/scouting.json. MODEL.md and DATA.md define the model; docs/BASKETBALL_RESEARCH.md separates research, rules,
+heuristics and assumptions.
+Oliver / Basketball Reference: Four Factors: eFG, TO/(FGA+0.44FTA+TO), ORB/(ORB+opposing DRB), FTM/FGA. These display
+definitions do not replace V3's paired 0.475 possession estimate or FTA/FGA metric.
+Conte et al. (2018), Biology of Sport 35:137-143, doi:10.5114/biolsport.2018.71602 (20 close NCAA games); Gómez et al. (2017), J
+Sports Sci 35:247-254, doi:10.1080/02640414.2016.1161217 (substitution context). Neither validates our objective coefficients.
+Official NCAA men's rules supply the regulatory reference. Additional bounded research review and future-work limits are
+documented.
