@@ -38,6 +38,8 @@ These have different decision inputs and are not like-for-like performance impro
 
 ## Run locally
 
+**Reviewers:** use **Code → Download ZIP** on GitHub (or `git clone`), unzip, and run the commands below from the project folder. The welcome card explains the app; click **Enter the workstation** to start. A Gurobi 13 license is needed (academic licenses work); `pip install` provides `gurobipy`.
+
 Python 3.12 and compatible Gurobi 13 access are required. The compiled React frontend is included; Node is unnecessary for normal use.
 
 ```sh

@@ -1,1 +1,4 @@
+# Store and check out every file byte-for-byte: data and source files are hash-verified,
+# so Windows line-ending conversion must never alter them.
+* -text
 *.pdf binary
