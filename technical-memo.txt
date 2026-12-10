@@ -1,48 +1,42 @@
 COURTSIDE OPTIMIZER  |  MSBC 5680
-V4  •  December 2026  |  1
+V4  |  December 2026  |  1
 COURTSIDE OPTIMIZER
 Opponent-informed basketball rotation optimization
-MSBC 5680 • Optimization Modeling • Fall 2026 • Track B
-
+MSBC 5680 - Optimization Modeling - Fall 2026 - Track B
+Prepared by: Jaxon Riley Combs, James McKenzie, Bashar Alallawi
 Data snapshot: December 7, 2026 | Application version: V4
 1. Decision problem and managerial purpose
-A basketball coach must decide which five players should be on the court at any given time. The decision involves more
-than selecting the highest-performing individuals: the coach must maintain ball-handling, shooting and interior coverage
-while managing player availability, rest, playing time and substitution frequency. A lineup that is attractive for the next
-two minutes may leave the team with fewer feasible options later in the game.
-Courtside Optimizer addresses this problem for the University of Colorado men’s basketball team. Its intended users are
-collegiate coaches and basketball operations analysts. The application uses published basketball statistics and coach-
-defined priorities to generate feasible lineups and substitution schedules through mixed-integer linear programming
-(MILP). It supports pregame planning and replanning during a game after actual playing time and rest history are
-recorded.
+A basketball coach must decide which five players should be on court at any given time. The coach must
+maintain ball-handling, shooting and interior coverage while managing availability, rest, playing time and
+substitution frequency. An attractive next five can leave fewer feasible options later.
+Courtside Optimizer supports Colorado basketball preparation through published statistics, coach-defined
+priorities and mixed-integer linear programming. It supports pregame planning and replanning after actual
+minutes and play/rest history are recorded. It is intended for coaches and basketball operations analysts.
 Decision questions
-• Which five players should play in the next stint, and how should the remaining minutes be distributed?
-• How do opponent tendencies, player availability and scouting assessments affect the recommended rotation?
-• What is the trade-off between player preference value and lineup continuity?
+- Which five should play next, and how should remaining minutes be allocated?
+- How do opponent tendencies, availability and scouting assessments affect the rotation?
+- What is the trade-off between player preference value and lineup continuity?
 How the decision-support application works
-Stage Coaching workflow
-Scout Inspect the opponent’s current tendencies, personnel and
-five-year program history.
-Configure Set strategic weights, player ratings, availability, role
-qualifications, minutes limits and rest requirements.
-Optimize Solve the rotation model or the separate next-lineup model
-using Gurobi.
-Compare Review the court, rotation timeline, individual minutes,
-objective, solver status and alternative scenarios.
-Adapt Lock or exclude players, record completed play and re-solve
-the remaining horizon.
-The default planning horizon is 16 minutes, divided into eight two-minute stints, with 80 player-minutes to allocate. A
-full 40-minute regulation plan allocates 200 player-minutes. The interactive React interface, served through Streamlit,
-sends decisions to the Python optimization backend. Proposed changes require an explicit re-solve rather than
-overwriting a verified solution.
-Principal finding. For the Colorado State (CSU) season-response case, the optimized rotation improves the modeled
-preference objective by 7.65% over a feasible minutes-balancing benchmark. This is an improvement in the specified
-objective, not a predicted increase in points or wins. The application supports coaching judgment rather than replacing
-it.
-Full game plans 40 regulation minutes; First half plans 20. The 16-minute baseline is preserved.
-Confirmed play advances actual time; preview does not. Halftime adds no modeled rest. No overtime.
-Refinement: 19 targeted Python tests, 13 frontend tests; unchanged model and reference evaluation.
-Prepared by: Jaxon Riley Combs, James McKenzie, Bashar Alallawi
+Stage
+Coaching workflow
+Scout
+Inspect current tendencies, Four Factors, estimated opponent personnel and five-year program history.
+Configure
+Review priorities and set ratings, availability, qualifications, minute caps and play/rest rules.
+Optimize
+Solve the rotation or immediate five with Gurobi; proposed edits require a verified solve.
+Compare
+Inspect the court, timeline, workload, entries, common-reference scores and feasible benchmark.
+Adapt
+Lock/sit players next stint; record actual play and re-solve the remaining horizon. Undo restores history.
+The workstation opens a full 40-minute regulation plan: twenty two-minute stints and 200 player-minutes.
+First half and Second half run complete period previews, including pregame second-half projections.
+Playback never advances actual minutes. Custom and remaining-game planning remain available; actual
+history changes only after explicit completed-play confirmation.
+Principal study finding. The preserved 16-minute CSU case uses eight stints and 80 player-minutes. It
+improves the modeled preference objective by 7.65% over a feasible minutes-balancing benchmark. The
+study inputs and numerical results remain unchanged; this is preference improvement, not predicted points
+or wins. The application supports coaching judgment rather than replacing it.
 
 
 COURTSIDE OPTIMIZER  |  MSBC 5680

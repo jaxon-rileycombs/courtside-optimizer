@@ -1,8 +1,8 @@
-"""Preserve the approved analytical pages and update the five-page named memo.
+"""Preserve the approved data/model/experiment pages and update the named memo.
 
 The team-approved PDF layout is the document source. Edit that layout for prose
 or equation changes. This script supplies the author line and rebuilds only the
-managerial/source page, preserving the analytical pages and searchable mathematics.
+opening and managerial/source pages, preserving the data/model/experiment pages.
 """
 from io import BytesIO
 from pathlib import Path
@@ -11,14 +11,44 @@ import reportlab
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen.canvas import Canvas
-from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer
+from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle
 from reportlab.lib.styles import ParagraphStyle
 
 ROOT = Path(__file__).resolve().parents[1]
 AUTHORS = ("Jaxon Riley Combs", "James McKenzie", "Bashar Alallawi")
 
+def opening_page():
+    """Keep the study's 16-minute evidence distinct from full-game product startup."""
+    output=BytesIO()
+    body=ParagraphStyle('OpeningBody',fontName='Helvetica',fontSize=10.5,leading=13,spaceAfter=10,textColor='#30312b')
+    h=ParagraphStyle('OpeningHeading',parent=body,fontName='Helvetica-Bold',fontSize=12,leading=15,spaceBefore=4,spaceAfter=8)
+    title=ParagraphStyle('OpeningTitle',parent=h,fontSize=26,leading=30,spaceAfter=12)
+    section=ParagraphStyle('OpeningSection',parent=h,fontSize=18,leading=22,spaceBefore=14,spaceAfter=12)
+    small=ParagraphStyle('OpeningSmall',parent=body,fontSize=9,leading=11,spaceAfter=5)
+    def chrome(canvas,doc):
+        canvas.setFont('Helvetica',8);canvas.setFillColorRGB(.38,.35,.27)
+        canvas.drawString(49,766,'COURTSIDE OPTIMIZER  |  MSBC 5680')
+        canvas.drawRightString(563,28,'V4  |  December 2026  |  1')
+    flow=[Paragraph('COURTSIDE OPTIMIZER',title),Paragraph('<b>Opponent-informed basketball rotation optimization</b><br/>MSBC 5680 - Optimization Modeling - Fall 2026 - Track B',body),Paragraph('Prepared by: '+', '.join(AUTHORS),small),Paragraph('Data snapshot: December 7, 2026 | Application version: V4',small),Paragraph('1. Decision problem and managerial purpose',section)]
+    for text in [
+      'A basketball coach must decide which five players should be on court at any given time. The coach must maintain ball-handling, shooting and interior coverage while managing availability, rest, playing time and substitution frequency. An attractive next five can leave fewer feasible options later.',
+      'Courtside Optimizer supports Colorado basketball preparation through published statistics, coach-defined priorities and mixed-integer linear programming. It supports pregame planning and replanning after actual minutes and play/rest history are recorded. It is intended for coaches and basketball operations analysts.'
+    ]:flow.append(Paragraph(text,body))
+    flow.append(Paragraph('Decision questions',h))
+    for text in ['Which five should play next, and how should remaining minutes be allocated?','How do opponent tendencies, availability and scouting assessments affect the rotation?','What is the trade-off between player preference value and lineup continuity?']:
+        flow.append(Paragraph('- '+text,body))
+    flow.append(Paragraph('How the decision-support application works',h))
+    table=[['Stage','Coaching workflow'],['Scout','Inspect current tendencies, Four Factors, estimated opponent personnel and five-year program history.'],['Configure','Review priorities and set ratings, availability, qualifications, minute caps and play/rest rules.'],['Optimize','Solve the rotation or immediate five with Gurobi; proposed edits require a verified solve.'],['Compare','Inspect the court, timeline, workload, entries, common-reference scores and feasible benchmark.'],['Adapt','Lock/sit players next stint; record actual play and re-solve the remaining horizon. Undo restores history.']]
+    cells=[[Paragraph(c,small) for c in row] for row in table]
+    grid=Table(cells,colWidths=[90,424]);grid.setStyle(TableStyle([('BACKGROUND',(0,0),(-1,0),'#ded8c8'),('ROWBACKGROUNDS',(0,1),(-1,-1),['#f2f0e9','#ffffff']),('VALIGN',(0,0),(-1,-1),'TOP'),('TOPPADDING',(0,0),(-1,-1),6),('BOTTOMPADDING',(0,0),(-1,-1),5)]));flow.extend([grid,Spacer(1,12)])
+    flow.append(Paragraph('The workstation opens a full 40-minute regulation plan: twenty two-minute stints and 200 player-minutes. First half and Second half run complete period previews, including pregame second-half projections. Playback never advances actual minutes. Custom and remaining-game planning remain available; actual history changes only after explicit completed-play confirmation.',body))
+    flow.append(Paragraph('<b>Principal study finding.</b> The preserved 16-minute CSU case uses eight stints and 80 player-minutes. It improves the modeled preference objective by 7.65% over a feasible minutes-balancing benchmark. The study inputs and numerical results remain unchanged; this is preference improvement, not predicted points or wins. The application supports coaching judgment rather than replacing it.',body))
+    SimpleDocTemplate(output,pagesize=(612,792),leftMargin=49,rightMargin=49,topMargin=49,bottomMargin=49).build(flow,onFirstPage=chrome,onLaterPages=chrome)
+    output.seek(0);assert len(PdfReader(output).pages)==1;output.seek(0)
+    return output
+
 def research_page():
-    """Revise only the managerial/source page; retain four approved analytical pages."""
+    """Revise the managerial/source page; preserve the approved model and experiments."""
     output=BytesIO()
     body=ParagraphStyle('Body',fontName='Helvetica',fontSize=10,leading=11.7,spaceAfter=5,textColor='#30343a')
     heading=ParagraphStyle('Heading',parent=body,fontName='Helvetica-Bold',fontSize=11,leading=12,spaceBefore=4,spaceAfter=4)
@@ -70,7 +100,8 @@ def main():
     assert len(source.pages) == 5
     source.pages[0].merge_page(PdfReader(overlay).pages[0])
     writer = PdfWriter()
-    for page in source.pages[:4]:
+    writer.add_page(PdfReader(opening_page()).pages[0])
+    for page in source.pages[1:4]:
         writer.add_page(page)
     writer.add_page(PdfReader(research_page()).pages[0])
     writer.add_metadata({"/Title": "Courtside Optimizer - Final Technical Memo",

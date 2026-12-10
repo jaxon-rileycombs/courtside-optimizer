@@ -1,0 +1,20 @@
+test_custom_component_app_boots (test_workstation.WorkstationTests.test_custom_component_app_boots) ... 2026-12-10 09:46:51.998 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-10 09:46:52.147 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-12-10 09:46:52.147 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-12-10 09:46:52.147 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-12-10 09:46:52.148 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-12-10 09:46:52.248 DEBUG   streamlit.runtime.caching.cache_resource_api: Creating new ResourceCache (key=2f88f9e1aff7733115c275240a527bc1)
+2026-12-10 09:46:52.249 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: 748ccbc32363512090eee93ba39e74c5
+COURTSIDE RELEASE 86aa1e230d4240bc254a79b45de1884057e2d494
+2026-12-10 09:46:52.513 DEBUG   streamlit.runtime.caching.cache_data_api: Creating new DataCache (key=24e3f9445b85e8beae0e10c2e2f61e61, persist=None, max_entries=None, max_size_bytes=None, ttl=None)
+2026-12-10 09:46:52.514 DEBUG   streamlit.runtime.caching.cache_utils: Cache key: dcf21e31b1c04ccfd54a713512ca0250
+2026-12-10 09:46:52.514 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache MISS: dcf21e31b1c04ccfd54a713512ca0250
+2026-12-10 09:46:52.514 DEBUG   streamlit.runtime.caching.storage.in_memory_cache_storage_wrapper: Memory cache MISS: dcf21e31b1c04ccfd54a713512ca0250
+2026-12-10 09:46:53.116 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-12-10 09:46:53.116 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 1.124s
+
+OK

@@ -5,6 +5,12 @@ export function regulationInspection(elapsed,stints,minute){
  const planned=minute>=elapsed&&minute<Math.min(40,elapsed+2*stints);
  return {minute,index:planned?(minute-elapsed)/2:null,phase:minute===40?'End of regulation':minute<elapsed?'Completed time':planned?'Planned interval':'Outside planning window'};
 }
+export function halfPlayback(half,elapsed,stints){
+ if(!['first','second'].includes(half)||!Number.isInteger(elapsed)||elapsed%2||elapsed<0||elapsed>=40)return null;
+ const start=Math.max(elapsed,half==='first'?0:20),end=half==='first'?20:40;
+ if(start>=end)return null;
+ return {start:(start-elapsed)/2,end:(end-elapsed)/2-1,covered:elapsed+2*stints>=end,label:half==='first'?'First-half preview':'Second-half preview'};
+}
 export function workload(player,planned){const before=player.minutes_cap-player.minutes_played;return {actual:player.minutes_played,planned,before,after:planned==null?null:before-planned};}
 export const percentage=(delta,base)=>Number.isFinite(delta)&&Number.isFinite(base)&&base>1e-6?100*delta/base:null;
 export function strategyPurpose(name){if(name.includes('Workload cap'))return 'Test a lower playing-time budget for the named player.';if(name.includes('Unavailable'))return 'Find a rotation without the named player.';if(name.includes('Entry penalty'))return 'Explore the trade-off between player preference value and counted entries at this penalty.';if(name.includes('continuity'))return 'Favor fewer counted player entries by increasing their modeled cost.';if(name.includes('Rebounding'))return 'Give rebounding ratings greater priority; this is not a prediction of rebounds.';if(name.includes('Shooting'))return 'Prioritize shooting and shot creation ratings.';if(name.includes('security'))return 'Prioritize creation and possession-security ratings.';if(name.includes('protection'))return 'Increase the stated defensive scouting priority; neutral ratings cannot distinguish defenders.';return 'Test this allocation under the stated coaching priorities and restrictions.';}

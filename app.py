@@ -38,7 +38,10 @@ else:
     def get_catalog(version):return catalog()
     if 'workstation' not in st.session_state:
         value=new_state()
-        action(value,dict(id='initial',revision=0,type='solve',name='Matchup baseline'))
+        # Open regulation in the product; preserved 16-minute study fixtures stay unchanged.
+        value['inputs']['config']['stints']=20
+        value['inputs']['context']['game_elapsed']=0
+        action(value,dict(id='initial',revision=0,type='solve',name='Full regulation baseline'))
         st.session_state.workstation=value
     state=st.session_state.workstation
     component=components.declare_component('courtside_workstation',path=str(Path(__file__).parent/'frontend'/'dist'))

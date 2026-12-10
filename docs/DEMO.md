@@ -42,3 +42,5 @@ Keep the original 16-minute objective example separate from the new Full game de
 5. Model & evidence: show the independent audit and actual course concepts. Workload exceptions remain unimplemented proposals. End with limitations and the reproducible submission.
 
 Court slider: demonstrate a 16-minute plan at elapsed minute 38 (no scheduled CU five), then select Full game and Re-optimize. The slider now shows the actual final planned stint at H2 2:00. Actual elapsed time remains zero until explicitly recording play.
+
+Half playback: the initial plan now covers all 40 minutes. Click First half to run H1 20:00 → H1 0:00 (Halftime), then Second half for H2 20:00 → H2 0:00 (Final). These are projected rotations, not recorded game history. The half buttons automatically obtain a covering solve from an old/custom short plan; no manual first-half history is needed to preview H2. The preserved 16-minute study remains available through the custom horizon and saved experiments.

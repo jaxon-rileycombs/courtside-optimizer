@@ -27,3 +27,7 @@ Example: “Max min 30” becomes “Most minutes by one player,” with explici
 ## December 10 full-regulation court scrubber
 
 The court slider spans elapsed 0–40 minutes on the two-minute grid, including halftime and final. Gold marks the displayed solve's future window, blue completed time and gray unplanned time. Outside that solve's window no Colorado lineup or role coverage is fabricated; completed time does not reconstruct a historical five. Returning to a planned stint restores the actual selected plan. Full-game solving makes all 20 intervals inspectable. Preview never commits play or changes minutes, and completed-play recording is disabled for an unscheduled preview.
+
+## Complete half playback
+
+The original 16-minute startup ended its preview with four minutes of H1 unplanned; the old Second half planning preset also required actual H1 history. The product now opens a full 40-minute solve. First half previews stints 1–10 and ends at H1 0:00; Second half previews stints 11–20 and ends at H2 0:00, without claiming projected H1 minutes actually occurred. If the available solve does not cover the requested period, a full remaining-regulation solve runs first with the current draft restrictions. Infeasible/failed solves never start an old preview. Actual recorded minutes still drive caps and play/rest history; the mathematical formulation and original 16-minute study fixtures remain unchanged.
