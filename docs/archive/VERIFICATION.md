@@ -1,3 +1,5 @@
+> Historical record. Use the [current documentation](../README.md) and [latest objective review](../OBJECTIVE_REVIEW.md) for current defaults, tests and submission instructions.
+
 # Executed verification evidence
 
 Verified December 7, 2026 with Python 3.12, Gurobi 13.0.3, Streamlit 1.68.0 and Plotly 6.9.0. These results describe executed checks, not promised future validation. Runtime is environment-specific.

@@ -1,3 +1,5 @@
+> Historical record. Use the [current documentation](../README.md) and [latest objective review](../OBJECTIVE_REVIEW.md) for current defaults, tests and submission instructions.
+
 # Historical V1 report
 
 The current V2 workstation is documented in [V2_REPORT.md](V2_REPORT.md). This file records the preceding verified release.

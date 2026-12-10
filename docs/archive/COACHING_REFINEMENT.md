@@ -1,3 +1,5 @@
+> Historical record. Use the [current documentation](../README.md) and [latest objective review](../OBJECTIVE_REVIEW.md) for current defaults, tests and submission instructions.
+
 # Coaching clarity refinement — December 8, 2026
 
 Recoverable accepted checkpoint: `courtside-v4-accepted`, commit 9b905cd. No new data, predictive model, changed Gurobi formulation or automatic halftime-rest allowance.

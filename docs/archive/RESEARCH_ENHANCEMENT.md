@@ -1,3 +1,5 @@
+> Historical record. Use the [current documentation](../README.md) and [latest objective review](../OBJECTIVE_REVIEW.md) for current defaults, tests and submission instructions.
+
 # Final focused coaching enhancement — December 10, 2026
 
 ## Release protection
@@ -43,4 +45,4 @@ The four-minute H1 gap was the original 16-minute startup horizon. Second half h
 
 ## Final objective/roster review
 
-The subsequent [objective review](OBJECTIVE_REVIEW.md) is the current acceptance record:59 Python tests,21 frontend tests,35 model cases plus a full14-player solve, and216 enumerated sequences. Startup/reset now use14 players/full40; the nine-player study remains frozen. Whole-plan score scope, foul-out presentation and roster-switch history retention were corrected. The five-page memo clarifies the changed product defaults without changing the original mathematical formulation or experimental results.
+The subsequent [objective review](../OBJECTIVE_REVIEW.md) is the current acceptance record:59 Python tests,21 frontend tests,35 model cases plus a full14-player solve, and216 enumerated sequences. Startup/reset now use14 players/full40; the nine-player study remains frozen. Whole-plan score scope, foul-out presentation and roster-switch history retention were corrected. The five-page memo clarifies the changed product defaults without changing the original mathematical formulation or experimental results.

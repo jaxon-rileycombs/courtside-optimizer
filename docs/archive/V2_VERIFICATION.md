@@ -1,3 +1,5 @@
+> Historical record. Use the [current documentation](../README.md) and [latest objective review](../OBJECTIVE_REVIEW.md) for current defaults, tests and submission instructions.
+
 # V2 verification evidence
 
 Executed with Python 3.12, Gurobi 13.0.3, Streamlit 1.68.0, React 18.3.1, Vite 6.4.1, Node 26.7.0 and npm 11.19.0.

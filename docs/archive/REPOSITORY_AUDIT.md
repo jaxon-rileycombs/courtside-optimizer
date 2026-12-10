@@ -1,3 +1,5 @@
+> Historical record. Use the [current documentation](../README.md) and [latest objective review](../OBJECTIVE_REVIEW.md) for current defaults, tests and submission instructions.
+
 # Pre-overhaul audit
 
 Audited the Python entry point, Gurobi backend, data transformations, refresh/reconstruction pipeline, fictional and CU experiments, tests, README, data notes, mathematical documentation, five-page memo and generator, and the supplied MSBC 5680 Track B guidelines. The working tree was clean. The existing Streamlit deployment uses app.py from main with Python 3.12.
