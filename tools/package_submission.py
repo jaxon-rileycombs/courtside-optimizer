@@ -48,7 +48,7 @@ Compare each output SHA-256 with the corresponding data/*.json entry in PACKAGE_
 The raw caches include disputed sources for audit; disputed values remain excluded.
 
 Run python -m unittest discover -v and python v4_verify.py.
-Run node --test frontend/src/domain.test.js frontend/src/scouting.test.js.
+Run node --test frontend/src/*.test.js.
 Launch with python -m streamlit run app.py using compatible Gurobi access.
 The compiled React build is included; Node is not required to launch the app.
 Linked portraits/logos require network access and have text fallbacks.

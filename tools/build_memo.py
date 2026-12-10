@@ -1,8 +1,8 @@
-"""Personalize the approved five-page memo layout and export searchable text.
+"""Preserve the approved analytical pages and update the five-page named memo.
 
 The team-approved PDF layout is the document source. Edit that layout for prose
-or equation changes; this script supplies the author line without flattening the
-mathematics, hyperlinks, tables or searchable text.
+or equation changes. This script supplies the author line and rebuilds only the
+managerial/source page, preserving the analytical pages and searchable mathematics.
 """
 from io import BytesIO
 from pathlib import Path
