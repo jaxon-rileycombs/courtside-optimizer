@@ -29,58 +29,63 @@ Compare
 Inspect the court, timeline, workload, entries, common-reference scores and feasible benchmark.
 Adapt
 Lock/sit players next stint; record actual play and re-solve the remaining horizon. Undo restores history.
-The workstation opens a full 40-minute regulation plan: twenty two-minute stints and 200 player-minutes.
-First half and Second half run complete period previews, including pregame second-half projections.
-Playback never advances actual minutes. Custom and remaining-game planning remain available; actual
-history changes only after explicit completed-play confirmation.
-Principal study finding. The preserved 16-minute CSU case uses eight stints and 80 player-minutes. It
-improves the modeled preference objective by 7.65% over a feasible minutes-balancing benchmark. The
-study inputs and numerical results remain unchanged; this is preference improvement, not predicted points
-or wins. The application supports coaching judgment rather than replacing it.
+The workstation opens all 14 published Colorado players and a full 40-minute regulation plan: twenty
+two-minute stints and 200 player-minutes. First half and Second half run complete period previews, including
+pregame second-half projections. Playback never advances actual minutes. Custom and remaining-game
+planning remain available; actual history changes only after explicit completed-play confirmation.
+Principal study finding. The preserved nine-player, 16-minute CSU case uses eight stints and 80
+player-minutes. It improves the modeled preference objective by 7.65% over a feasible minutes-balancing
+benchmark. The study inputs and numerical results remain unchanged; this is preference improvement, not
+predicted points or wins. The application supports coaching judgment rather than replacing it.
 
 
 COURTSIDE OPTIMIZER  |  MSBC 5680
-V4  •  December 2026  |  2
+V4  |  December 2026  |  2
 2. Data, parameters and assumptions
 Observed data and validation
-Dataset Coverage and purpose
-Colorado player statistics Nine games through December 5; 14 published player-stat
-rows, 1,800 player-minutes and 222 reconstructed historical
-lineup stints. Nine players with at least 60 season minutes
-form the default candidate pool.
-Current-season opponent panel 12 accepted teams including CU; 170 team-player rows and
-115 team-game records (not unique games). Team samples
-contain 8–11 games.
-Historical scouting 13 program identities; 62 of 65 requested team-seasons
-from 2021–22 through 2025–26, including 45 with full
-advanced-metric coverage. The current partial season is
-displayed separately.
-Official university athletics statistics and ESPN supply team, player and game records. Reconciliation checks cover
-counting identities, game totals, season dates and source hashes. Providence’s current season totals conflict (612 versus
-613 field-goal attempts), so its disputed season profile is excluded and its verified one-game fallback is retained. Three
-historical team-seasons are excluded; missing metrics are not imputed. Historical trends and opponent personnel
-profiles provide context only and do not change model coefficients.
+Dataset
+Coverage and purpose
+Colorado player statistics
+Nine games through December 5; 14 published stat rows, 1,800 player-minutes and
+222 reconstructed historical stints. The workstation defaults to all 14; the preserved
+study uses nine players with at least 60 observed minutes.
+Current opponent panel
+12 accepted teams including CU; 170 team-player rows and 115 team-game
+records (not unique games). Samples contain 8-11 games.
+Historical scouting
+13 program identities; 62 of 65 requested team-seasons from 2021-22 to 2025-26,
+including 45 with full advanced metrics. Partial 2026-27 appears separately.
+Official athletics and ESPN supply records. Checks reconcile counting identities, game totals, dates and source
+hashes. Providence season sources conflict (612 versus 613 field-goal attempts), so disputed totals remain
+excluded and its verified one-game fallback is retained. Missing historical metrics are not imputed. Personnel and
+program history are context, not model coefficients.
+All 14 published players can be selected by default; the nine-player study filter remains available. Five have fewer
+than 60 season minutes. Their rating estimates rely strongly on priors, and including them can materially change
+allocations. Coaches should review ratings, role qualifications and hypothetical minute caps; adding candidates
+does not establish stronger basketball performance.
 Colorado player ratings
-Six coach-editable ratings on a 1–10 scale represent shooting, creation, ball security, rebounding, perimeter defense and
-interior defense. Shooting combines adjusted three-point accuracy and volume; creation and rebounding use adjusted
-per-40-minute rates; security uses an adjusted assists-to-assists-plus-turnovers ratio. Count rates shrink toward pooled
-CU rates using 100 prior minutes. Shooting accuracy uses 20 prior attempts and security uses 10 prior assist/turnover
-events. Rating anchors and priors are modeling assumptions documented in DATA.md, not fitted predictive
-parameters.
-Both defense ratings default to 5 because public statistics do not reliably measure defensive ability. Optional event-
-based preferences use adjusted steals per 40 for perimeter defense and a weighted combination of blocks and
-defensive rebounds per 40 for interior defense. Coaches can instead provide their own scouting assessments. These
-proxies do not measure containment or tactical assignments.
+Six editable 1-10 ratings represent shooting, creation, ball security, perimeter defense, interior defense and
+rebounding. Shooting combines adjusted three-point accuracy and volume; creation and rebounding use adjusted
+per-40-minute rates; security uses an adjusted assists-to-assists-plus-turnovers ratio. Count rates shrink toward
+pooled CU rates with 100 prior minutes. Shooting accuracy uses 20 prior attempts and security 10 prior
+assist/turnover events. Anchors and priors are documented modeling assumptions, not fitted predictions.
+Both defensive ratings default to 5: public box statistics do not reliably measure complete defensive ability.
+Optional, explicitly selected event proxies use adjusted steals for perimeter defense and a weighted combination
+of blocks and defensive rebounds for interior defense. Film-based coaching assessments may replace them; no
+containment or tactical-assignment rating is inferred.
 Opponent-informed strategic weights
-Four current-season measures map to coaching priorities: three-point attempt share to perimeter defense; two-point
-attempt share to interior defense; forced turnover rate to security; and offensive rebounding rate to rebounding. For
-each mapped attribute, the weight is:
-wa=clip[ 0.75,1.50) ( 1+ nn+5 ( OaBa−1)) .
-Here, n is games observed, Oa the opponent’s measure and Ba the equal-team mean of the ten other accepted
-opponents, excluding CU and the selected team. Shooting and creation weights remain 1. Manual priorities can override
-the rule. The bounds, mappings and five-game shrinkage are explicit coaching assumptions. Possessions are estimated
-from field-goal attempts, offensive rebounds, turnovers and 0.475 times free-throw attempts, averaging team and
-opponent estimates. Efficiency and pace are unadjusted for schedule strength.
+The preserved current-season policy maps three-point attempt share to perimeter defense; two-point share to
+interior defense; forced turnovers per estimated possession to ball security; and offensive rebound share to
+rebounding. Each mapped weight is:
+w = clip[0.75, 1.50](1 + n/(n+5) (observation / peer mean - 1))
+n is games observed. The peer mean equally weights other accepted opponents, excluding Colorado and the
+selected opponent. Shooting and creation weights remain 1. The bounds and five-game shrinkage are coaching
+assumptions; manual priorities can override them. Possessions average the team and opposing estimates FGA -
+ORB + TO + 0.475 FTA. Efficiency and pace are unadjusted for schedule strength.
+Four Factors use separately labeled display definitions: eFG; TO/(FGA+0.44FTA+TO); ORB/(ORB+opposing
+DRB); and FTM/FGA. The last differs from existing FTA/FGA attempt generation. These displays do not change
+frozen optimization inputs or original experiments.
+
 
 COURTSIDE OPTIMIZER  |  MSBC 5680
 V4  •  December 2026  |  3
@@ -120,6 +125,9 @@ Players already resting with fewer than R completed rest stints remain off until
 T=8, L=3, R=1, K=2 and hypothetical 32-minute player caps. Actual game history is updated only after
 confirmation of completed play. This formulation allocates simultaneous lineups rather than independently ranking
 players or assigning physical court positions.
+Study defaults above: 9 candidates and T=8. Product startup: 14 candidates and T=20 (40 minutes).
+L=3, R=1, K=2 and the verified formulation are unchanged; actual minutes remain separate.
+
 
 COURTSIDE OPTIMIZER  |  MSBC 5680
 V4  •  December 2026  |  4

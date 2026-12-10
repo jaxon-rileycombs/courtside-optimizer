@@ -1,6 +1,18 @@
 export const ATTRS=['shooting','creation','security','perimeter','interior','rebounding'];
 export const LABELS={shooting:'Shooting',creation:'Creation',security:'Ball security',perimeter:'Perimeter defense',interior:'Interior defense',rebounding:'Rebounding'};
 export const copy=x=>JSON.parse(JSON.stringify(x));
+// Full-horizon availability only; workload, rest and role checks remain separate.
+export function playerAvailability(p,c){return p.fouls>=5?'Fouled out':!p.available?'Unavailable':c.exclusions.includes(p.id)?'Excluded':'Available';}
+export function changeRosterPool(inputs,incoming,roster,includeLimited){
+ const ids=new Set(incoming.map(p=>p.id)),prior=new Map(inputs.players.map(p=>[p.id,p]));
+ const blocked=inputs.players.filter(p=>!ids.has(p.id)&&(p.minutes_played>0||p.prior_run>0||inputs.config.locks.includes(p.id)));
+ if(blocked.length)throw new Error(`Cannot remove ${blocked.map(p=>p.name).join(', ')}: recorded play or a next-stint lock must be retained. Keep this roster and mark players unavailable, or remove a proposed lock first.`);
+ const next=copy(inputs);
+ next.players=incoming.map(p=>({...p,...(prior.get(p.id)||{})}));
+ next.context.roster=roster;next.context.include_limited=includeLimited;
+ for(const key of ['locks','exclusions','next_exclusions'])next.config[key]=(next.config[key]||[]).filter(id=>ids.has(id));
+ return next;
+}
 export const coefficient=(p,c)=>ATTRS.reduce((v,a)=>v+p[a]*c.weights[a],0)/Object.values(c.weights).reduce((a,b)=>a+b,0);
 export function assess(inputs,q){
  const c=inputs.config,rows=inputs.players.filter(p=>q.includes(p.id));

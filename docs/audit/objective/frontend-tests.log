@@ -1,0 +1,29 @@
+✔ Four Factors reconcile every frozen offensive and defensive count without changing V3 data (2.053791ms)
+✔ opponent switching selects accepted minutes leaders and never fabricates starters (21.951916ms)
+✔ coaching proposals preserve pending restrictions, history, caps and unrelated settings (0.274208ms)
+✔ regulation clocks and planning windows reconcile without advancing actual history (0.767417ms)
+✔ budget reconciles actual future and unused capacity including stale over-cap plans (1.171083ms)
+✔ takeaways describe actual allocation and sequence differences rather than invented basketball gains (1.566541ms)
+✔ full regulation scrubber separates planned completed unplanned and final time (0.120709ms)
+✔ half preview covers complete periods without inventing recorded game history (0.120791ms)
+✔ JS matchup coefficients reproduce every saved Python policy (0.838833ms)
+✔ JS preference decomposition reconciles actual backend raw objectives (0.18725ms)
+✔ manual proposal catches cardinality and next-stint exclusion conflicts (1.307334ms)
+✔ timeline entry accounting matches independently audited Python result (0.224ms)
+✔ V3 server-provided policies and every actual raw result reconcile in the browser (0.956583ms)
+✔ availability presentation matches foul-out and exclusion eligibility without changing coach flags (0.191ms)
+✔ roster expansion preserves actual history pending caps ratings and restrictions (0.237334ms)
+✔ roster reduction cannot discard recorded players or proposed locks (0.318417ms)
+✔ five completed seasons and partial current season remain separate (0.941667ms)
+✔ missing and rejected historical metrics are omitted rather than plotted as zero (0.174708ms)
+✔ roster profiles join only accepted statistical identities (0.323833ms)
+✔ tiny samples never displace qualified observed personnel leaders (0.093459ms)
+✔ historical inspection leaves current model inputs and counts immutable (1.094708ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 97.034125

@@ -41,8 +41,38 @@ def opening_page():
     table=[['Stage','Coaching workflow'],['Scout','Inspect current tendencies, Four Factors, estimated opponent personnel and five-year program history.'],['Configure','Review priorities and set ratings, availability, qualifications, minute caps and play/rest rules.'],['Optimize','Solve the rotation or immediate five with Gurobi; proposed edits require a verified solve.'],['Compare','Inspect the court, timeline, workload, entries, common-reference scores and feasible benchmark.'],['Adapt','Lock/sit players next stint; record actual play and re-solve the remaining horizon. Undo restores history.']]
     cells=[[Paragraph(c,small) for c in row] for row in table]
     grid=Table(cells,colWidths=[90,424]);grid.setStyle(TableStyle([('BACKGROUND',(0,0),(-1,0),'#ded8c8'),('ROWBACKGROUNDS',(0,1),(-1,-1),['#f2f0e9','#ffffff']),('VALIGN',(0,0),(-1,-1),'TOP'),('TOPPADDING',(0,0),(-1,-1),6),('BOTTOMPADDING',(0,0),(-1,-1),5)]));flow.extend([grid,Spacer(1,12)])
-    flow.append(Paragraph('The workstation opens a full 40-minute regulation plan: twenty two-minute stints and 200 player-minutes. First half and Second half run complete period previews, including pregame second-half projections. Playback never advances actual minutes. Custom and remaining-game planning remain available; actual history changes only after explicit completed-play confirmation.',body))
-    flow.append(Paragraph('<b>Principal study finding.</b> The preserved 16-minute CSU case uses eight stints and 80 player-minutes. It improves the modeled preference objective by 7.65% over a feasible minutes-balancing benchmark. The study inputs and numerical results remain unchanged; this is preference improvement, not predicted points or wins. The application supports coaching judgment rather than replacing it.',body))
+    flow.append(Paragraph('The workstation opens all 14 published Colorado players and a full 40-minute regulation plan: twenty two-minute stints and 200 player-minutes. First half and Second half run complete period previews, including pregame second-half projections. Playback never advances actual minutes. Custom and remaining-game planning remain available; actual history changes only after explicit completed-play confirmation.',body))
+    flow.append(Paragraph('<b>Principal study finding.</b> The preserved nine-player, 16-minute CSU case uses eight stints and 80 player-minutes. It improves the modeled preference objective by 7.65% over a feasible minutes-balancing benchmark. The study inputs and numerical results remain unchanged; this is preference improvement, not predicted points or wins. The application supports coaching judgment rather than replacing it.',body))
+    SimpleDocTemplate(output,pagesize=(612,792),leftMargin=49,rightMargin=49,topMargin=49,bottomMargin=49).build(flow,onFirstPage=chrome,onLaterPages=chrome)
+    output.seek(0);assert len(PdfReader(output).pages)==1;output.seek(0)
+    return output
+
+def data_page():
+    """Clarify the all-player product default without changing historical study data."""
+    output=BytesIO()
+    body=ParagraphStyle('DataBody',fontName='Helvetica',fontSize=10,leading=12,spaceAfter=7,textColor='#30312b')
+    h=ParagraphStyle('DataHeading',parent=body,fontName='Helvetica-Bold',fontSize=11.5,leading=14,spaceAfter=7,spaceBefore=4)
+    title=ParagraphStyle('DataTitle',parent=h,fontSize=18,leading=22,spaceAfter=15)
+    cell=ParagraphStyle('DataCell',parent=body,fontSize=9.2,leading=11.4,spaceAfter=0)
+    def chrome(canvas,doc):
+        canvas.setFont('Helvetica',8);canvas.setFillColorRGB(.38,.35,.27)
+        canvas.drawString(49,766,'COURTSIDE OPTIMIZER  |  MSBC 5680')
+        canvas.drawRightString(563,28,'V4  |  December 2026  |  2')
+    rows=[['Dataset','Coverage and purpose'],['Colorado player statistics','Nine games through December 5; 14 published stat rows, 1,800 player-minutes and 222 reconstructed historical stints. The workstation defaults to all 14; the preserved study uses nine players with at least 60 observed minutes.'],['Current opponent panel','12 accepted teams including CU; 170 team-player rows and 115 team-game records (not unique games). Samples contain 8-11 games.'],['Historical scouting','13 program identities; 62 of 65 requested team-seasons from 2021-22 to 2025-26, including 45 with full advanced metrics. Partial 2026-27 appears separately.']]
+    table=Table([[Paragraph(c,cell) for c in row] for row in rows],colWidths=[160,354]);table.setStyle(TableStyle([('BACKGROUND',(0,0),(-1,0),'#ded8c8'),('ROWBACKGROUNDS',(0,1),(-1,-1),['#f2f0e9','#ffffff']),('VALIGN',(0,0),(-1,-1),'TOP'),('TOPPADDING',(0,0),(-1,-1),7),('BOTTOMPADDING',(0,0),(-1,-1),7)]))
+    flow=[Paragraph('2. Data, parameters and assumptions',title),Paragraph('Observed data and validation',h),table,Spacer(1,12)]
+    for text in [
+      'Official athletics and ESPN supply records. Checks reconcile counting identities, game totals, dates and source hashes. Providence season sources conflict (612 versus 613 field-goal attempts), so disputed totals remain excluded and its verified one-game fallback is retained. Missing historical metrics are not imputed. Personnel and program history are context, not model coefficients.',
+      'All 14 published players can be selected by default; the nine-player study filter remains available. Five have fewer than 60 season minutes. Their rating estimates rely strongly on priors, and including them can materially change allocations. Coaches should review ratings, role qualifications and hypothetical minute caps; adding candidates does not establish stronger basketball performance.'
+    ]:flow.append(Paragraph(text,body))
+    flow.append(Paragraph('Colorado player ratings',h))
+    flow.append(Paragraph('Six editable 1-10 ratings represent shooting, creation, ball security, perimeter defense, interior defense and rebounding. Shooting combines adjusted three-point accuracy and volume; creation and rebounding use adjusted per-40-minute rates; security uses an adjusted assists-to-assists-plus-turnovers ratio. Count rates shrink toward pooled CU rates with 100 prior minutes. Shooting accuracy uses 20 prior attempts and security 10 prior assist/turnover events. Anchors and priors are documented modeling assumptions, not fitted predictions.',body))
+    flow.append(Paragraph('Both defensive ratings default to 5: public box statistics do not reliably measure complete defensive ability. Optional, explicitly selected event proxies use adjusted steals for perimeter defense and a weighted combination of blocks and defensive rebounds for interior defense. Film-based coaching assessments may replace them; no containment or tactical-assignment rating is inferred.',body))
+    flow.append(Paragraph('Opponent-informed strategic weights',h))
+    flow.append(Paragraph('The preserved current-season policy maps three-point attempt share to perimeter defense; two-point share to interior defense; forced turnovers per estimated possession to ball security; and offensive rebound share to rebounding. Each mapped weight is:',body))
+    flow.append(Paragraph('<b>w = clip[0.75, 1.50](1 + n/(n+5) (observation / peer mean - 1))</b>',body))
+    flow.append(Paragraph('n is games observed. The peer mean equally weights other accepted opponents, excluding Colorado and the selected opponent. Shooting and creation weights remain 1. The bounds and five-game shrinkage are coaching assumptions; manual priorities can override them. Possessions average the team and opposing estimates FGA - ORB + TO + 0.475 FTA. Efficiency and pace are unadjusted for schedule strength.',body))
+    flow.append(Paragraph('Four Factors use separately labeled display definitions: eFG; TO/(FGA+0.44FTA+TO); ORB/(ORB+opposing DRB); and FTM/FGA. The last differs from existing FTA/FGA attempt generation. These displays do not change frozen optimization inputs or original experiments.',body))
     SimpleDocTemplate(output,pagesize=(612,792),leftMargin=49,rightMargin=49,topMargin=49,bottomMargin=49).build(flow,onFirstPage=chrome,onLaterPages=chrome)
     output.seek(0);assert len(PdfReader(output).pages)==1;output.seek(0)
     return output
@@ -99,9 +129,16 @@ def main():
     source = PdfReader(ROOT / "tools/memo-layout.pdf")
     assert len(source.pages) == 5
     source.pages[0].merge_page(PdfReader(overlay).pages[0])
+    # The original formulation's defaults describe the preserved academic study.
+    note=BytesIO();canvas=Canvas(note,pagesize=(612,792))
+    canvas.setFont('Helvetica',8.5);canvas.setFillColorRGB(.39,.33,.20)
+    canvas.drawString(49,105,'Study defaults above: 9 candidates and T=8. Product startup: 14 candidates and T=20 (40 minutes).')
+    canvas.drawString(49,93,'L=3, R=1, K=2 and the verified formulation are unchanged; actual minutes remain separate.')
+    canvas.save();note.seek(0);source.pages[2].merge_page(PdfReader(note).pages[0])
     writer = PdfWriter()
     writer.add_page(PdfReader(opening_page()).pages[0])
-    for page in source.pages[1:4]:
+    writer.add_page(PdfReader(data_page()).pages[0])
+    for page in source.pages[2:4]:
         writer.add_page(page)
     writer.add_page(PdfReader(research_page()).pages[0])
     writer.add_metadata({"/Title": "Courtside Optimizer - Final Technical Memo",

@@ -36,18 +36,24 @@ else:
     log_release(release_revision())
     @st.cache_data(show_spinner=False)
     def get_catalog(version):return catalog()
-    if 'workstation' not in st.session_state:
-        value=new_state()
-        # Open regulation in the product; preserved 16-minute study fixtures stay unchanged.
+    def regulation_defaults(value):
+        # Product defaults are separate from the preserved nine-player study inputs.
+        value['inputs']['players']=[dict(p) for p in get_catalog(data_version()+presentation_version())['rosters']['all']]
         value['inputs']['config']['stints']=20
-        value['inputs']['context']['game_elapsed']=0
+        value['inputs']['context'].update(game_elapsed=0,include_limited=True)
+        return value
+    if 'workstation' not in st.session_state:
+        value=regulation_defaults(new_state())
         action(value,dict(id='initial',revision=0,type='solve',name='Full regulation baseline'))
         st.session_state.workstation=value
     state=st.session_state.workstation
     component=components.declare_component('courtside_workstation',path=str(Path(__file__).parent/'frontend'/'dist'))
     event=component(state=public_state(state),catalog=get_catalog(data_version()+presentation_version()),key='coaching-workstation',default=None)
     if event and event.get('id')!=state.get('last_event'):
-        try:action(state,event)
+        try:
+            action(state,event)
+            if event.get('type')=='reset' and not state.get('error'):
+                regulation_defaults(state)
         except Exception as e:
             state['error']=str(e);state['last_event']=event.get('id');state['revision']+=1
         st.rerun()

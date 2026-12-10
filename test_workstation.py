@@ -106,6 +106,7 @@ class WorkstationTests(unittest.TestCase):
         a=AppTest.from_file(str(Path(__file__).with_name('app.py'))).run(timeout=30)
         self.assertFalse(a.exception)
         s=a.session_state['workstation'];self.assertEqual(s['records'][s['active']]['result']['status'],'OPTIMAL')
+        self.assertEqual(len(s['inputs']['players']),14);self.assertTrue(s['inputs']['context']['include_limited'])
         self.assertEqual(s['inputs']['config']['stints'],20);self.assertEqual(s['inputs']['context']['game_elapsed'],0)
         self.assertEqual(sum(s['records'][s['active']]['result']['minutes'].values()),200)
         exposed=public_state(s);self.assertNotIn('undo',exposed);self.assertEqual(len(exposed['boards']['score']),1)

@@ -40,3 +40,7 @@ No predicted win model, individual defensive assignment, synergy model or worklo
 ## Final user-reported half playback correction
 
 The four-minute H1 gap was the original 16-minute startup horizon. Second half had been gated on actual history. The workstation now opens a full 40-minute regulation plan; both half buttons run complete period previews and can obtain a covering solve from a short/stale plan. No actual history is invented. Browser proof: First half completed at H1 0:00/Halftime, Second half at H2 0:00/Final, both with actual elapsed 0. A fresh solved 16-minute case (438.98) automatically expanded to an OPTIMAL 40-minute plan (1092.18, 200 player-minutes) and began H2 20:00 after Second half was clicked. No console errors. Startup regression verifies 20 stints, 200 player-minutes and actual elapsed 0. Core optimizer and original study inputs are unchanged.
+
+## Final objective/roster review
+
+The subsequent [objective review](OBJECTIVE_REVIEW.md) is the current acceptance record:59 Python tests,21 frontend tests,35 model cases plus a full14-player solve, and216 enumerated sequences. Startup/reset now use14 players/full40; the nine-player study remains frozen. Whole-plan score scope, foul-out presentation and roster-switch history retention were corrected. The five-page memo clarifies the changed product defaults without changing the original mathematical formulation or experimental results.
